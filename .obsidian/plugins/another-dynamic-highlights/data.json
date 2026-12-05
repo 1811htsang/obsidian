@@ -265,9 +265,28 @@
         "highlighterEnabled": true,
         "tag": "#unsorted",
         "tagEnabled": true
+      },
+      "RMB": {
+        "class": "RMB",
+        "staticColor": "#E879F9",
+        "staticDecoration": "color",
+        "staticCss": {
+          "fontWeight": "400",
+          "color": "#E879F9"
+        },
+        "colorIconSnippet": "font-weight: 400; color: #E879F9",
+        "regex": false,
+        "query": "RMB",
+        "mark": [
+          "match"
+        ],
+        "highlighterEnabled": true,
+        "tag": "#unsorted",
+        "tagEnabled": true
       }
     },
     "queryOrder": [
+      "RMB",
       "LINK",
       "SECTION",
       "REVIEW",

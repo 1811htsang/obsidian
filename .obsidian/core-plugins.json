@@ -9,10 +9,10 @@
   "tag-pane": true,
   "footnotes": true,
   "properties": true,
-  "page-preview": true,
-  "daily-notes": true,
+  "page-preview": false,
+  "daily-notes": false,
   "templates": true,
-  "note-composer": true,
+  "note-composer": false,
   "command-palette": true,
   "slash-command": true,
   "editor-status": true,
@@ -27,6 +27,6 @@
   "file-recovery": true,
   "publish": false,
   "sync": false,
-  "bases": true,
+  "bases": false,
   "webviewer": true
 }

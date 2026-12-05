@@ -4,5 +4,6 @@
   "tabSize": 2,
   "spellcheck": false,
   "propertiesInDocument": "source",
-  "readableLineLength": false
+  "readableLineLength": false,
+  "alwaysUpdateLinks": true
 }

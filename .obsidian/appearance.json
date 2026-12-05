@@ -9,5 +9,6 @@
   "monospaceFontFamily": "Consolas",
   "enabledCssSnippets": [
     "comments"
-  ]
+  ],
+  "baseFontSizeAction": true
 }
