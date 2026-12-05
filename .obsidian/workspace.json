@@ -11,10 +11,12 @@
             "id": "2199d0b051ca55c4",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "pdf",
+              "state": {
+                "file": "ce124/[DOCS] - Chương 6 - Mạch khuếch đại thuật toán Opamp - next 2.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "[DOCS] - Chương 6 - Mạch khuếch đại thuật toán Opamp - next 2"
             }
           }
         ]
@@ -192,8 +194,19 @@
       "bases:Create new base": false
     }
   },
-  "active": "2199d0b051ca55c4",
+  "active": "fd849c386590a3cc",
   "lastOpenFiles": [
+    "ce124/[DOCS] - Chương 6 - Mạch khuếch đại thuật toán Opamp - next 2.pdf",
+    "ce124/[DOCS] - Chương 6 - Mạch khuếch đại thuật toán Opamp - next 3.pdf",
+    "ce224/C7.pdf",
+    "ce224/C4.pdf",
+    "ce224/C9.pdf",
+    "ce224/C8.pdf",
+    "ce224/C5.pdf",
+    "ce224/C6.pdf",
+    "ce224/C1.pdf",
+    "ce224/C3.pdf",
+    "ce224/C0.pdf",
     "Untitled.canvas"
   ]
 }
