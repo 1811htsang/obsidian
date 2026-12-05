@@ -4,19 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "2b55c9e3d5dd4e61",
+        "id": "9e62a21a5a592888",
         "type": "tabs",
         "children": [
           {
-            "id": "2199d0b051ca55c4",
+            "id": "ce1f5c112ac597fa",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
-                "file": "ce124/[DOCS] - Chương 6 - Mạch khuếch đại thuật toán Opamp - next 2.pdf"
+                "file": "ce224/pdf/C0.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "[DOCS] - Chương 6 - Mạch khuếch đại thuật toán Opamp - next 2"
+              "title": "C0"
             }
           }
         ]
@@ -194,19 +194,20 @@
       "bases:Create new base": false
     }
   },
-  "active": "fd849c386590a3cc",
+  "active": "005c93f6373fcbe7",
   "lastOpenFiles": [
+    "ce224/note",
+    "file:C:/Users/ADMIN/Downloads/[ZIP] - 494a8801-5760-4355-be18-737de42b67a6_ExportBlock-f6ff9f53-2aed-46f2-8e6c-4488accba474/CE224 Cross-Platform 3fac6b8ae1f5801883edd9f7986b78d5.md",
+    "ce224/pdf",
+    "Untitled",
     "ce124/[DOCS] - Chương 6 - Mạch khuếch đại thuật toán Opamp - next 2.pdf",
+    "ce124/[DOCS] - TestGK.pdf",
     "ce124/[DOCS] - Chương 6 - Mạch khuếch đại thuật toán Opamp - next 3.pdf",
-    "ce224/C7.pdf",
-    "ce224/C4.pdf",
-    "ce224/C9.pdf",
-    "ce224/C8.pdf",
-    "ce224/C5.pdf",
-    "ce224/C6.pdf",
-    "ce224/C1.pdf",
-    "ce224/C3.pdf",
-    "ce224/C0.pdf",
+    "ce224/pdf/C7.pdf",
+    "ce224/pdf/C4.pdf",
+    "ce224/pdf/C9.pdf",
+    "ce224/pdf/C8.pdf",
+    "ce224/pdf/C5.pdf",
     "Untitled.canvas"
   ]
 }
