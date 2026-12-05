@@ -1,3 +1,8 @@
 {
-  "livePreview": false
+  "livePreview": false,
+  "showLineNumber": true,
+  "tabSize": 2,
+  "spellcheck": false,
+  "propertiesInDocument": "source",
+  "readableLineLength": false
 }

@@ -3,5 +3,8 @@
   "accentColor": "#5c96f5",
   "cssTheme": "GitHub Theme",
   "showViewHeader": true,
-  "nativeMenus": true
+  "nativeMenus": true,
+  "interfaceFontFamily": "Consolas",
+  "textFontFamily": "Consolas",
+  "monospaceFontFamily": "Consolas"
 }
