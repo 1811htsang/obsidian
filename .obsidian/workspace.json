@@ -4,7 +4,7 @@
     "type": "split",
     "children": [
       {
-        "id": "24865e4f2deab2aa",
+        "id": "b658a2495d0803e8",
         "type": "split",
         "children": [
           {
@@ -19,7 +19,7 @@
                   "state": {
                     "file": "ce224/note.md",
                     "mode": "source",
-                    "source": true
+                    "source": false
                   },
                   "icon": "lucide-file",
                   "title": "note"
@@ -28,11 +28,11 @@
             ]
           },
           {
-            "id": "e428558873765b91",
+            "id": "e32b5007c4682897",
             "type": "tabs",
             "children": [
               {
-                "id": "876142f610b2751b",
+                "id": "c102134acdfc1b8d",
                 "type": "leaf",
                 "pinned": true,
                 "state": {

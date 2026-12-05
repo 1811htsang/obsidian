@@ -1,0 +1,295 @@
+{
+  "selectionHighlighter": {
+    "highlightWordAroundCursor": true,
+    "highlightSelectedText": true,
+    "maxMatches": 100,
+    "minSelectionLength": 3,
+    "highlightDelay": 200,
+    "ignoredWords": "about, after, all, also, and, any, as, at, back, be, because, before, but, by, can, come, could, day, do, down, each, even, find, first, for, from, get, give, go, good, great, have, he, I, if, in, into, it, just, know, like, long, look, make, man, many, may, more, most, much, must, new, no, not, now, of, on, one, only, or, other, out, over, own, people, say, see, she, should, so, some, state, such, take, than, that, the, then, there, these, they, think, this, through, time, to, up, use, way, we, well, what, when, where, which, who, will, with, work, would, year, you",
+    "selectionColor": "#5C96F50A",
+    "selectionDecoration": "default",
+    "css": "text-decoration: underline dotted var(--text-accent)"
+  },
+  "staticHighlighter": {
+    "showInReadingMode": true,
+    "debugMode": true,
+    "queries": {
+      "anchor-ambi": {
+        "class": "anchor-ambi",
+        "staticColor": "#FB7185",
+        "staticDecoration": "color",
+        "staticCss": {
+          "fontWeight": "400",
+          "color": "#FB7185"
+        },
+        "colorIconSnippet": "font-weight: 400; color: #FB7185",
+        "regex": false,
+        "query": "AMBI",
+        "mark": [
+          "match"
+        ],
+        "highlighterEnabled": true,
+        "tag": "#unsorted",
+        "tagEnabled": true
+      },
+      "TID": {
+        "class": "TID",
+        "staticColor": "#818CF8",
+        "staticDecoration": "color",
+        "staticCss": {
+          "fontWeight": "400",
+          "color": "#818CF8"
+        },
+        "colorIconSnippet": "font-weight: 400; color: #818CF8",
+        "regex": false,
+        "query": "TID",
+        "mark": [
+          "match"
+        ],
+        "highlighterEnabled": true,
+        "tag": "#unsorted",
+        "tagEnabled": true
+      },
+      "DEPRECATED": {
+        "class": "DEPRECATED",
+        "staticColor": "#94A3B8",
+        "staticDecoration": "color",
+        "staticCss": {
+          "fontWeight": "400",
+          "color": "#94A3B8"
+        },
+        "colorIconSnippet": "font-weight: 400; color: #94A3B8",
+        "regex": false,
+        "query": "DEPRECATED",
+        "mark": [
+          "match"
+        ],
+        "highlighterEnabled": true,
+        "tag": "#unsorted",
+        "tagEnabled": true
+      },
+      "CRITICAL": {
+        "class": "CRITICAL",
+        "staticColor": "#FF3B30",
+        "staticDecoration": "color",
+        "staticCss": {
+          "fontWeight": "400",
+          "color": "#FF3B30"
+        },
+        "colorIconSnippet": "font-weight: 400; color: #FF3B30",
+        "regex": false,
+        "query": "CRITICAL",
+        "mark": [
+          "match"
+        ],
+        "highlighterEnabled": true,
+        "tag": "#unsorted",
+        "tagEnabled": true
+      },
+      "DOCS": {
+        "class": "DOCS",
+        "staticColor": "#06B6D4",
+        "staticDecoration": "color",
+        "staticCss": {
+          "fontWeight": "400",
+          "color": "#06B6D4"
+        },
+        "colorIconSnippet": "font-weight: 400; color: #06B6D4",
+        "regex": false,
+        "query": "DOCS",
+        "mark": [
+          "match"
+        ],
+        "highlighterEnabled": true,
+        "tag": "#unsorted",
+        "tagEnabled": true
+      },
+      "TASK": {
+        "class": "TASK",
+        "staticColor": "#3B82F6",
+        "staticDecoration": "color",
+        "staticCss": {
+          "fontWeight": "400",
+          "color": "#3B82F6"
+        },
+        "colorIconSnippet": "font-weight: 400; color: #3B82F6",
+        "regex": false,
+        "query": "TASK",
+        "mark": [
+          "match"
+        ],
+        "highlighterEnabled": true,
+        "tag": "#unsorted",
+        "tagEnabled": true
+      },
+      "STATUS": {
+        "class": "STATUS",
+        "staticColor": "#FACC15",
+        "staticDecoration": "color",
+        "staticCss": {
+          "fontWeight": "400",
+          "color": "#FACC15"
+        },
+        "colorIconSnippet": "font-weight: 400; color: #FACC15",
+        "regex": false,
+        "query": "STATUS",
+        "mark": [
+          "match"
+        ],
+        "highlighterEnabled": true,
+        "tag": "#unsorted",
+        "tagEnabled": true
+      },
+      "ANCHOR": {
+        "class": "ANCHOR",
+        "staticColor": "#A3E635",
+        "staticDecoration": "color",
+        "staticCss": {
+          "fontWeight": "400",
+          "color": "#A3E635"
+        },
+        "colorIconSnippet": "font-weight: 400; color: #A3E635",
+        "regex": false,
+        "query": "ANCHOR",
+        "mark": [
+          "match"
+        ],
+        "highlighterEnabled": true,
+        "tag": "#unsorted",
+        "tagEnabled": true
+      },
+      "FIXME": {
+        "class": "FIXME",
+        "staticColor": "#FF6D00",
+        "staticDecoration": "color",
+        "staticCss": {
+          "fontWeight": "400",
+          "color": "#FF6D00"
+        },
+        "colorIconSnippet": "font-weight: 400; color: #FF6D00",
+        "regex": false,
+        "query": "FIXME",
+        "mark": [
+          "match"
+        ],
+        "highlighterEnabled": true,
+        "tag": "#unsorted",
+        "tagEnabled": true
+      },
+      "STUB": {
+        "class": "STUB",
+        "staticColor": "#D4A373",
+        "staticDecoration": "color",
+        "staticCss": {
+          "fontWeight": "400",
+          "color": "#D4A373"
+        },
+        "colorIconSnippet": "font-weight: 400; color: #D4A373",
+        "regex": false,
+        "query": "STUB",
+        "mark": [
+          "match"
+        ],
+        "highlighterEnabled": true,
+        "tag": "#unsorted",
+        "tagEnabled": true
+      },
+      "NOTE": {
+        "class": "NOTE",
+        "staticColor": "#FFB300",
+        "staticDecoration": "color",
+        "staticCss": {
+          "fontWeight": "400",
+          "color": "#FFB300"
+        },
+        "colorIconSnippet": "font-weight: 400; color: #FFB300",
+        "regex": false,
+        "query": "NOTE",
+        "mark": [
+          "match"
+        ],
+        "highlighterEnabled": true,
+        "tag": "#unsorted",
+        "tagEnabled": true
+      },
+      "REVIEW": {
+        "class": "REVIEW",
+        "staticColor": "#22C55E",
+        "staticDecoration": "color",
+        "staticCss": {
+          "fontWeight": "400",
+          "color": "#22C55E"
+        },
+        "colorIconSnippet": "font-weight: 400; color: #22C55E",
+        "regex": false,
+        "query": "REVIEW",
+        "mark": [
+          "match"
+        ],
+        "highlighterEnabled": true,
+        "tag": "#unsorted",
+        "tagEnabled": true
+      },
+      "SECTION": {
+        "class": "SECTION",
+        "staticColor": "#A855F7",
+        "staticDecoration": "color",
+        "staticCss": {
+          "fontWeight": "400",
+          "color": "#A855F7"
+        },
+        "colorIconSnippet": "font-weight: 400; color: #A855F7",
+        "regex": false,
+        "query": "SECTION",
+        "mark": [
+          "match"
+        ],
+        "highlighterEnabled": true,
+        "tag": "#unsorted",
+        "tagEnabled": true
+      },
+      "LINK": {
+        "class": "LINK",
+        "staticColor": "#14B8A6",
+        "staticDecoration": "color",
+        "staticCss": {
+          "fontWeight": "400",
+          "color": "#14B8A6"
+        },
+        "colorIconSnippet": "font-weight: 400; color: #14B8A6",
+        "regex": false,
+        "query": "LINK",
+        "mark": [
+          "match"
+        ],
+        "highlighterEnabled": true,
+        "tag": "#unsorted",
+        "tagEnabled": true
+      }
+    },
+    "queryOrder": [
+      "LINK",
+      "SECTION",
+      "REVIEW",
+      "NOTE",
+      "STUB",
+      "FIXME",
+      "ANCHOR",
+      "STATUS",
+      "TASK",
+      "DOCS",
+      "CRITICAL",
+      "DEPRECATED",
+      "TID",
+      "anchor-ambi"
+    ],
+    "tagOrder": [],
+    "expandedTags": [
+      "#unsorted"
+    ],
+    "toggleable": [
+      "#unsorted"
+    ],
+    "onOffSwitch": true
+  }
+}

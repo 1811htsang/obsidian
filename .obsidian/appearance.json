@@ -6,5 +6,8 @@
   "nativeMenus": true,
   "interfaceFontFamily": "Consolas",
   "textFontFamily": "Consolas",
-  "monospaceFontFamily": "Consolas"
+  "monospaceFontFamily": "Consolas",
+  "enabledCssSnippets": [
+    "comments"
+  ]
 }

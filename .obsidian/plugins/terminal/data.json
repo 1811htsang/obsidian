@@ -176,6 +176,7 @@
       "platforms": {
         "win32": true
       },
+      "preset": "powershellIntegrated",
       "pythonExecutable": "",
       "restoreHistory": false,
       "rightClickAction": "copyPaste",
@@ -188,8 +189,7 @@
         "documentOverride": null
       },
       "type": "integrated",
-      "win32Backend": "conpty",
-      "preset": "powershellIntegrated"
+      "win32Backend": "conpty"
     }
   },
   "defaultProfile": null,

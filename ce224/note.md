@@ -99,7 +99,6 @@ Kiến trúc phân khúc trung bình
 
 - CPU 16-bit
 
-
 ## Chapter 7
 
 Tính toán so sánh lõi CPU
