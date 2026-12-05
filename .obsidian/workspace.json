@@ -233,6 +233,10 @@
   },
   "active": "3a936f56ddb28dc8",
   "lastOpenFiles": [
+    "data/undone.csv",
+    "data/deprecated.csv",
+    "data/gantrack.csv",
+    "data",
     "ce224/note/C2-N.md",
     "templates/inj.md",
     "ce224/note/C1-N.md",
@@ -250,9 +254,6 @@
     "markdownlint-config.json",
     "ce224/note",
     "file:C:/Users/ADMIN/Downloads/[ZIP] - 494a8801-5760-4355-be18-737de42b67a6_ExportBlock-f6ff9f53-2aed-46f2-8e6c-4488accba474/CE224 Cross-Platform 3fac6b8ae1f5801883edd9f7986b78d5.md",
-    "ce224/pdf",
-    "ce124/[DOCS] - Chương 6 - Mạch khuếch đại thuật toán Opamp - next 2.pdf",
-    "ce124/[DOCS] - TestGK.pdf",
     "Untitled.canvas"
   ]
 }

@@ -1,0 +1,7 @@
+﻿Name,Blocked by,Blocking,Date,Note,Tags,Urgency
+CE224 - Project,"CE201 - M5, CE201 - CE224 - Model training completion",CE201 - M3,2026-11-26 → 2026-12-17,,CE224,Critical
+CE201 - M4,"CE201 - M3, CE224 - CE201 - uEDP implementation",CE201 - M5,2026-11-29 → 2026-12-03,,,High
+CE201 - M5,"CE201 - M4, CE201 - CE224 - Model training completion",CE224 - Project,2026-12-03 → 2026-12-13,,CE201,Medium
+CE201 - CE224 - Model training completion,,"CE224 - Project, CE201 - M5",2026-11-29 → 2026-12-09,,"CE224, CE201",High
+CE224 - CE201 - uEDP implementation,"CE224 - CE201 - I2S implementation config, CE224 - CE201 - Yd propose review",CE201 - M4,2026-11-29 → 2026-12-03,Cân nhắc cập nhật các change từ Rv1.1.8 lên repo này,"CE224, CE201",Medium
+uEDP - proto integration,,,2026-12-02 → 2026-12-04,,uEDP,Medium
