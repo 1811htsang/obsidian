@@ -17,7 +17,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "ce224/note/C3-N.md",
+                    "file": "README.md",
                     "mode": "source",
                     "source": true,
                     "backlinks": true,
@@ -32,7 +32,7 @@
                     }
                   },
                   "icon": "lucide-file",
-                  "title": "C3-N"
+                  "title": "README"
                 }
               }
             ]
@@ -310,9 +310,10 @@
       "cmdr:Web viewer": false
     }
   },
-  "active": "0438099d8fe59900",
+  "active": "5e4b3a4ce8536aee",
   "lastOpenFiles": [
     "ce224/note/C3-N.md",
+    "README.md",
     "ce224/pdf/C3.pdf",
     "ce224/note/C2-N.md",
     "templates/lcmt.md",
