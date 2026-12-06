@@ -4,21 +4,31 @@
     "type": "split",
     "children": [
       {
-        "id": "2b78111dc0fa12b3",
+        "id": "5c238ff9da20474b",
         "type": "tabs",
         "children": [
           {
-            "id": "3a936f56ddb28dc8",
+            "id": "5e4b3a4ce8536aee",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ce224/note/C2-N.md",
+                "file": "ce224/note/C3-N.md",
                 "mode": "source",
-                "source": true
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
               },
               "icon": "lucide-file",
-              "title": "C2-N"
+              "title": "C3-N"
             }
           }
         ]
@@ -83,7 +93,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 306.95802307128906
   },
   "right": {
     "id": "c651174154ae47d8",
@@ -99,6 +109,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "ce224/note/C3-N.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -117,6 +128,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "ce224/note/C3-N.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -168,16 +180,6 @@
             }
           },
           {
-            "id": "fd849c386590a3cc",
-            "type": "leaf",
-            "state": {
-              "type": "git-view",
-              "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
-            }
-          },
-          {
             "id": "0921406bd5ae628b",
             "type": "leaf",
             "state": {
@@ -210,9 +212,29 @@
               "icon": "bot-message-square",
               "title": "Copilot Chat"
             }
+          },
+          {
+            "id": "fd849c386590a3cc",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          },
+          {
+            "id": "9693377c42b0f0e9",
+            "type": "leaf",
+            "state": {
+              "type": "git-history-view",
+              "state": {},
+              "icon": "history",
+              "title": "History"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 8
       }
     ],
     "direction": "horizontal",
@@ -231,28 +253,66 @@
       "cmdr:Web viewer": false
     }
   },
-  "active": "3a936f56ddb28dc8",
+  "floating": {
+    "id": "9ba990d09fcda1e7",
+    "type": "floating",
+    "children": [
+      {
+        "id": "d1b950f11e2cb045",
+        "type": "window",
+        "children": [
+          {
+            "id": "0773b7171a2dac0b",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "fefa526b295855b2",
+                "type": "leaf",
+                "state": {
+                  "type": "pdf",
+                  "state": {
+                    "file": "ce224/pdf/C3.pdf"
+                  },
+                  "icon": "lucide-file-text",
+                  "title": "C3"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": 32,
+        "y": -946,
+        "width": 1152,
+        "height": 922,
+        "maximize": false,
+        "zoom": -0.5
+      }
+    ]
+  },
+  "active": "fd849c386590a3cc",
   "lastOpenFiles": [
+    "ce224/note/C2-N.md",
+    "templates/lcmt.md",
+    "templates/iurl.md",
+    "templates/eurl.md",
+    "templates/inj.md",
+    "ce224/note/C3-N.md",
+    "ce224/pdf/C3.pdf",
+    "templates/goto.md",
     "data/undone.csv",
     "data/deprecated.csv",
     "data/gantrack.csv",
     "data",
-    "ce224/note/C2-N.md",
-    "templates/inj.md",
     "ce224/note/C1-N.md",
     "ce224/pdf/C2.pdf",
     "ce224/pdf/C0.pdf",
-    "templates/eurl.md",
-    "templates/iurl.md",
     "templates/scmt.md",
-    "templates/lcmt.md",
     "Untitled.base",
     "ce224/note",
     "Untitled.md",
     "templates",
     "ce224/note.md",
-    "markdownlint-config.json",
-    "ce224/note",
     "file:C:/Users/ADMIN/Downloads/[ZIP] - 494a8801-5760-4355-be18-737de42b67a6_ExportBlock-f6ff9f53-2aed-46f2-8e6c-4488accba474/CE224 Cross-Platform 3fac6b8ae1f5801883edd9f7986b78d5.md",
     "Untitled.canvas"
   ]
