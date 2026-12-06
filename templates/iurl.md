@@ -1,1 +1,1 @@
-[[<% tp.file.cursor(1) %>]]
+LINK [[<% tp.file.cursor(1) %>]]

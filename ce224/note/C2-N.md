@@ -59,11 +59,11 @@ DRAM dùng cho xa CPU
 ## 4. Điều chế Công suất (PWM) & Cách ly điện (Opto-isolator)
 
 - Bộ điều chế độ rộng xung (PWM - Pulse Width Modulation):
-    - Mục đích: Giải quyết bài toán CPU số chỉ xuất \(0\text{V}\) hoặc \(5\text{V}\) nhưng cần điều khiển mượt mà độ sáng LED hay tốc độ quay động cơ.
+    - Mục đích: Giải quyết bài toán CPU số chỉ xuất 0V hoặc 5V nhưng cần điều khiển mượt mà độ sáng LED hay tốc độ quay động cơ.
     - Các thông số toán học: |CRITICAL| >
         - Chu kỳ (Period): Thời gian lặp lại của xung.
-        - Độ rộng xung (Pulse Width - \(T_{on}\)): Thời gian tín hiệu ở mức cao.
-        - Chu kỳ nhiệm vụ (Duty Cycle): Tỷ lệ phần trăm mức cao trên tổng chu kỳ: \(\text{Duty Cycle} = \frac{T_{on}}{\text{Period}} \times 100%\).
+        - Độ rộng xung (Pulse Width - T_on): Thời gian tín hiệu ở mức cao.
+        - Chu kỳ nhiệm vụ (Duty Cycle): Tỷ lệ phần trăm mức cao trên tổng chu kỳ: |FORMULAR| > `Duty Cycle = T_{on} / Period * 100`.
 - Kỹ thuật Cách ly điện (Opto-isolator):
     - Mục đích: Tách biệt điện áp/dòng điện giữa vùng điều khiển số (điện áp thấp, nhạy cảm) và vùng tải công suất (điện áp/dòng điện cao).
     - Nguyên lý: Truyền tín hiệu bằng ánh sáng hồng ngoại từ LED phát sáng (bên điều khiển) sang Phototransistor thu sáng (bên công suất).
@@ -72,6 +72,8 @@ DRAM dùng cho xa CPU
 ```ascii
 GPIO > Điện trở hạn dòng > Opto-isolator > Driver / Relay > Tải công suất
 ```
+
+<!-- RMB - LED hồng ngoại +  -->
 
 ---
 
@@ -104,3 +106,7 @@ GPIO > Điện trở hạn dòng > Opto-isolator > Driver / Relay > Tải công 
 - Công cụ Debugger & Debug Phần cứng:
     - Debugger: Công cụ cho phép chạy từng bước (Step-by-step), đặt điểm dừng (Breakpoint) và soi trực tiếp các thanh ghi/biến.
     - Debug Probe & Cổng JTAG/SWD: Mạch nạp/gỡ lỗi phần cứng kết nối máy tính (chạy IDE/GDB) với vi điều khiển qua cổng JTAG (IEEE 1149.1) hoặc SWD để can thiệp trực tiếp vào lõi phần cứng.
+
+<!-- RMB
+JTAG/SWD ở phía phần cứng kết nối và IDE ở phía phần mềm phát triển. Tuy nhiên, câu trả lời còn thiếu chi tiết quan trọng là JTAG/SWD trực tiếp can thiệp vào lõi CPU và các thanh ghi, trong khi IDE cung cấp giao diện để lập trình viên đặt điểm dừng (breakpoint) và theo dõi biến.
+-->
