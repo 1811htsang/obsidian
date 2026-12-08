@@ -12,13 +12,13 @@
             "type": "tabs",
             "children": [
               {
-                "id": "5e4b3a4ce8536aee",
+                "id": "d3bd15bfff6bc33b",
                 "type": "leaf",
                 "state": {
-                  "type": "graph",
+                  "type": "empty",
                   "state": {},
-                  "icon": "lucide-git-fork",
-                  "title": "Graph view"
+                  "icon": "lucide-file",
+                  "title": "New tab"
                 }
               }
             ]

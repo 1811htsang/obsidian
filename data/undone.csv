@@ -5,4 +5,6 @@ CE201 - CE224 - Model training completion,,"CE224 - Project, CE201 - M5",2026-11
 Bugfix v2 for Rv1.1.7,,Setup regression testobj-v0 for Rv1.1.7-bf1-i0,2026-12-06 → 2026-12-08,,uEDP,High
 Setup regression testobj-v0 for Rv1.1.7-bf1-i0,Bugfix v2 for Rv1.1.7,Update policy for ensuring test coverage of regression and integration,2026-12-07 → 2026-12-09,,uEDP,Medium
 Update policy for ensuring test coverage of regression and integration,Setup regression testobj-v0 for Rv1.1.7-bf1-i0,,2026-12-08 → 2026-12-11,,uEDP,Low
-Why preemption must exists with event-driven,,,2026-12-07,,Obsidian,High
+Control must be higher priority than Handler,,,2026-12-08,,Obsidian,Medium
+Event-driven vs Co-routines,,,2026-12-08,,Obsidian,Medium
+Mapping P ISR into core API,,,2026-12-08 → 2026-12-10,,"uEDP, Obsidian",Medium
