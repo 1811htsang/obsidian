@@ -1,3 +1,11 @@
+---
+tags:
+  - urtos
+  - uEDP
+  - event-driven
+  - coroutines
+---
+
 # Event-Driven vs. Co-routines: Why Co-routines Are Rejected Globally While `proto` (`subframe`) Is Accepted for Non-FSM/TSM Tasks
 
 ## 1. Architectural Distinction: Event-Driven vs. Co-routines

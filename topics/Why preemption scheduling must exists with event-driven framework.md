@@ -1,3 +1,9 @@
+---
+tags:
+  - urtos
+  - uEDP
+---
+
 # Introduction to the idea
 
 This topic is mentioned as the first data for the second brain, as the context dives in the intersection of uEDP and RTOS (urtos) in preparation for uE-OS.

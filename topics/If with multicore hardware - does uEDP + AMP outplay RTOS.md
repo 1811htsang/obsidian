@@ -1,3 +1,10 @@
+---
+tags:
+  - urtos
+  - uEDP
+  - amp
+---
+
 # In general
 
 This section is an extension of LINK [[Why preemption scheduling must exists with event-driven framework]].

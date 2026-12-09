@@ -1,3 +1,10 @@
+---
+tags:
+  - urtos
+  - uEDP
+  - os_task_design
+---
+
 # Control Must Be Higher Priority Than Handler
 
 ## Architectural Principle
