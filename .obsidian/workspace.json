@@ -11,10 +11,10 @@
             "id": "baf42a965ef477ed",
             "type": "leaf",
             "state": {
-              "type": "empty",
+              "type": "graph",
               "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ]
@@ -235,13 +235,14 @@
       "cmdr:Web viewer": false
     }
   },
-  "active": "baf42a965ef477ed",
+  "active": "38279aa085aad445",
   "lastOpenFiles": [
-    "data/events.csv",
     "topics/Why preemption scheduling must exists with event-driven framework.md",
-    "topics/Event-Driven vs Co-routines.md",
+    "topics/Linux Kernel Version Control.md",
     "topics/If with multicore hardware - does uEDP + AMP outplay RTOS.md",
+    "topics/Event-Driven vs Co-routines.md",
     "topics/Control Must Be Higher Priority Than Handler.md",
+    "data/events.csv",
     "topics",
     "os-idea/If with multicore hardware - does uEDP + AMP outplay RTOS.md",
     "os-idea/Why preemption scheduling must exists with event-driven framework.md",
@@ -263,7 +264,6 @@
     "ce224/pdf/C2.pdf",
     "ce224/pdf/C0.pdf",
     "templates/scmt.md",
-    "Untitled.base",
     "Untitled.md",
     "ce224/note.md",
     "file:C:/Users/ADMIN/Downloads/[ZIP] - 494a8801-5760-4355-be18-737de42b67a6_ExportBlock-f6ff9f53-2aed-46f2-8e6c-4488accba474/CE224 Cross-Platform 3fac6b8ae1f5801883edd9f7986b78d5.md",
