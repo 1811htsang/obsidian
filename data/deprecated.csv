@@ -12,4 +12,4 @@ Update policy for ensuring test coverage of regression and integration,Setup reg
 Why preemption must exists with event-driven,,,2026-12-07,,Obsidian,Deprecated
 Control must be higher priority than Handler,,,2026-12-08,,Obsidian,Deprecated
 Event-driven vs Co-routines,,,2026-12-08,,Obsidian,Deprecated
-Mapping P ISR into core API,,,2026-12-08 → 2026-12-10,,"uEDP, Obsidian",Deprecated
+Mapping P ISR into core API,,Merge window slide for feature in each intergration,2026-12-08 → 2026-12-10,,"uEDP, Obsidian",Deprecated

@@ -4,81 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "eb08c56a8909f410",
-        "type": "split",
+        "id": "070f05221bf72b4b",
+        "type": "tabs",
         "children": [
           {
-            "id": "5c238ff9da20474b",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "d3bd15bfff6bc33b",
-                "type": "leaf",
-                "state": {
-                  "type": "split-diff-view",
-                  "state": {
-                    "aFile": ".obsidian/workspace.json",
-                    "bFile": ".obsidian/workspace.json",
-                    "aRef": ""
-                  },
-                  "icon": "diff",
-                  "title": "Diff: workspace.json  (Working Tree)"
-                }
-              }
-            ]
-          },
-          {
-            "id": "4c95ddb34f153933",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "0438099d8fe59900",
-                "type": "leaf",
-                "pinned": true,
-                "state": {
-                  "type": "terminal:terminal",
-                  "state": {
-                    "terminal:terminal": {
-                      "cwd": "C:\\Users\\ADMIN\\Documents\\vault",
-                      "focus": false,
-                      "profile": {
-                        "args": [],
-                        "environment": [],
-                        "executable": "powershell",
-                        "followTheme": true,
-                        "name": "",
-                        "platforms": {
-                          "win32": true
-                        },
-                        "preset": "powershellIntegrated",
-                        "pythonExecutable": "",
-                        "restoreHistory": false,
-                        "rightClickAction": "copyPaste",
-                        "successExitCodes": [
-                          "0",
-                          "SIGINT",
-                          "SIGTERM"
-                        ],
-                        "terminalOptions": {
-                          "documentOverride": null
-                        },
-                        "type": "integrated",
-                        "win32Backend": "conpty"
-                      },
-                      "profileSourceId": "f8f44963-acc7-41c6-afa0-881a9282e02c",
-                      "serial": null,
-                      "userTitle": ""
-                    }
-                  },
-                  "pinned": true,
-                  "icon": "terminal:tab-bezel",
-                  "title": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"
-                }
-              }
-            ]
+            "id": "baf42a965ef477ed",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
           }
-        ],
-        "direction": "horizontal"
+        ]
       }
     ],
     "direction": "vertical"
@@ -296,8 +235,9 @@
       "cmdr:Web viewer": false
     }
   },
-  "active": "d3bd15bfff6bc33b",
+  "active": "baf42a965ef477ed",
   "lastOpenFiles": [
+    "data/events.csv",
     "topics/Why preemption scheduling must exists with event-driven framework.md",
     "topics/Event-Driven vs Co-routines.md",
     "topics/If with multicore hardware - does uEDP + AMP outplay RTOS.md",
