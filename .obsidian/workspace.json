@@ -15,10 +15,14 @@
                 "id": "d3bd15bfff6bc33b",
                 "type": "leaf",
                 "state": {
-                  "type": "empty",
-                  "state": {},
-                  "icon": "lucide-file",
-                  "title": "New tab"
+                  "type": "split-diff-view",
+                  "state": {
+                    "aFile": ".obsidian/workspace.json",
+                    "bFile": ".obsidian/workspace.json",
+                    "aRef": ""
+                  },
+                  "icon": "diff",
+                  "title": "Diff: workspace.json  (Working Tree)"
                 }
               }
             ]
@@ -292,8 +296,13 @@
       "cmdr:Web viewer": false
     }
   },
-  "active": "fd849c386590a3cc",
+  "active": "d3bd15bfff6bc33b",
   "lastOpenFiles": [
+    "topics/Why preemption scheduling must exists with event-driven framework.md",
+    "topics/Event-Driven vs Co-routines.md",
+    "topics/If with multicore hardware - does uEDP + AMP outplay RTOS.md",
+    "topics/Control Must Be Higher Priority Than Handler.md",
+    "topics",
     "os-idea/If with multicore hardware - does uEDP + AMP outplay RTOS.md",
     "os-idea/Why preemption scheduling must exists with event-driven framework.md",
     "README.md",
@@ -315,7 +324,6 @@
     "ce224/pdf/C0.pdf",
     "templates/scmt.md",
     "Untitled.base",
-    "ce224/note",
     "Untitled.md",
     "ce224/note.md",
     "file:C:/Users/ADMIN/Downloads/[ZIP] - 494a8801-5760-4355-be18-737de42b67a6_ExportBlock-f6ff9f53-2aed-46f2-8e6c-4488accba474/CE224 Cross-Platform 3fac6b8ae1f5801883edd9f7986b78d5.md",
