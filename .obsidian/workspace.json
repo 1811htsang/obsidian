@@ -186,16 +186,6 @@
             }
           },
           {
-            "id": "c06dd703fa7ba9c1",
-            "type": "leaf",
-            "state": {
-              "type": "github-copilot-chat-view",
-              "state": {},
-              "icon": "bot-message-square",
-              "title": "Copilot Chat"
-            }
-          },
-          {
             "id": "fd849c386590a3cc",
             "type": "leaf",
             "state": {
@@ -216,7 +206,7 @@
             }
           }
         ],
-        "currentTab": 8
+        "currentTab": 7
       }
     ],
     "direction": "horizontal",
@@ -235,7 +225,7 @@
       "cmdr:Web viewer": false
     }
   },
-  "active": "38279aa085aad445",
+  "active": "baf42a965ef477ed",
   "lastOpenFiles": [
     "topics/Why preemption scheduling must exists with event-driven framework.md",
     "topics/Linux Kernel Version Control.md",
