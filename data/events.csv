@@ -4,18 +4,19 @@ Blocking: Merge window slide for feature in each intergration [013D9402]
 Blocked: (Không có)
 Note: 
 Deadline: 2026-12-10"
-60c14e95e8fa4e8ead71ccc2c9be9f40,uEDP - Bugfix v2 for Rv1.1.7,2026-12-10,10:00,10:30,Project Engagement,Bugfix v2 for Rv1.1.7,"Hex ID: 9B520930
+60c14e95e8fa4e8ead71ccc2c9be9f40,uEDP - Bugfix v2 for Rv1.1.7,2026-12-10,14:00,14:30,Project Engagement,Bugfix v2 for Rv1.1.7,"Hex ID: 9B520930
 Blocking: Setup regression testobj-v0 for Rv1.1.7-bf1-i0 [2F5FEE86], Merge window slide for feature in each intergration [013D9402]
 Blocked: (Không có)
 Note: 
 Deadline: 2026-12-08"
-a9d284a10d9c404fb4d52e2839d7b06c,uEDP - Merge window slide for feature in each intergration,2026-12-10,09:30,10:00,Tasks,Merge window slide for feature in each intergration,"Hex ID: 013D9402
+a9d284a10d9c404fb4d52e2839d7b06c,uEDP - Merge window slide for feature in each intergration,2026-12-10,13:30,14:00,Tasks,Merge window slide for feature in each intergration,"Hex ID: 013D9402
 Blocking: (Không có)
 Blocked: Bugfix v2 for Rv1.1.7 [9B520930], Mapping P ISR into core API [60DB90CF]
 Note: 
 Deadline: 2026-12-11"
-0276c108fa684feb8b1db81620ab0796,Tools - Update matrxasen,2026-12-10,10:30,11:00,Tasks,Update matrxasen,"Hex ID: B119433D
+0276c108fa684feb8b1db81620ab0796,Tools - Update matrxasen,2026-12-10,14:30,15:00,Tasks,Update matrxasen,"Hex ID: B119433D
 Blocking: (Không có)
 Blocked: (Không có)
 Note: 
 Deadline: 2026-12-11"
+39bf8478357040d9a7a9644480e49144,CE201 - pre-M5 meeting,2026-12-10,10:00,11:00,Major Courses & Office Hours,,
