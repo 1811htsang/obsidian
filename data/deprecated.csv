@@ -13,3 +13,5 @@ Why preemption must exists with event-driven,,,2026-12-07,,Obsidian,Deprecated
 Control must be higher priority than Handler,,,2026-12-08,,Obsidian,Deprecated
 Event-driven vs Co-routines,,,2026-12-08,,Obsidian,Deprecated
 Mapping P ISR into core API,,Merge window slide for feature in each intergration,2026-12-08 → 2026-12-10,,"uEDP, Obsidian",Deprecated
+Merge window slide for feature in each intergration,"Bugfix v2 for Rv1.1.7, Mapping P ISR into core API",,2026-12-09 → 2026-12-11,,uEDP,Deprecated
+Update matrxasen,,,2026-12-10 → 2026-12-11,,Tools,Deprecated
