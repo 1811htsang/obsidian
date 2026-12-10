@@ -1,19 +1,19 @@
 ﻿Name,Blocked by,Blocking,Date,Note,Tags,Urgency
 CE224 - Project,"CE201 - M5, CE201 - CE224 - Model training completion",CE201 - M3,2026-11-26 → 2026-12-17,,CE224,Critical
-CE201 - M3,"CE224 - Project, CE201 - M3 submit",CE201 - M4,2026-11-29,,CE201,Low
-CE201 - M4,"CE201 - M3, CE224 - CE201 - uEDP implementation",CE201 - M5,2026-11-29 → 2026-12-06,,,Low
+CE201 - M3,"CE224 - Project, CE201 - M3 submit",CE201 - M4,2026-11-29,,CE201,Deprecated
+CE201 - M4,"CE201 - M3, CE224 - CE201 - uEDP implementation",CE201 - M5,2026-11-29 → 2026-12-06,,CE201,Deprecated
 CE201 - M5,"CE201 - M4, CE201 - CE224 - Model training completion",CE224 - Project,2026-12-03 → 2026-12-13,,CE201,Medium
-CE224 - Lab 3,,,2026-11-29,,CE224,Low
-CE201 - CE224 - Model training completion,,"CE224 - Project, CE201 - M5",2026-11-29 → 2026-12-08,,"CE224, CE201",High
-CE224 - CE201 - uEDP implementation,"CE224 - CE201 - I2S implementation config, CE224 - CE201 - Yd propose review",CE201 - M4,2026-11-29 → 2026-12-03,Đã hoàn thành,"CE224, CE201",Low
-CE201 - M3 submit,,CE201 - M3,2026-11-29,,CE201,Low
-CE224 - CE201 - Yd propose review,,"CE224 - CE201 - I2S implementation config, CE224 - CE201 - uEDP implementation",2026-11-29,,"CE224, CE201",Low
-CE224 - CE201 - I2S implementation config,CE224 - CE201 - Yd propose review,CE224 - CE201 - uEDP implementation,2026-11-30 → 2026-12-01,,"CE224, CE201",Low
-uEDP - proto integration,,,2026-12-02 → 2026-12-04,,uEDP,Low
+CE224 - Lab 3,,,2026-11-29,,CE224,Deprecated
+CE201 - CE224 - Model training completion,,"CE224 - Project, CE201 - M5",2026-11-29 → 2026-12-10,,"CE224, CE201",High
+CE224 - CE201 - uEDP implementation,"CE224 - CE201 - I2S implementation config, CE224 - CE201 - Yd propose review",CE201 - M4,2026-11-29 → 2026-12-03,Đã hoàn thành,"CE224, CE201",Deprecated
+CE201 - M3 submit,,CE201 - M3,2026-11-29,,CE201,Deprecated
+CE224 - CE201 - Yd propose review,,"CE224 - CE201 - I2S implementation config, CE224 - CE201 - uEDP implementation",2026-11-29,,"CE224, CE201",Deprecated
+CE224 - CE201 - I2S implementation config,CE224 - CE201 - Yd propose review,CE224 - CE201 - uEDP implementation,2026-11-30 → 2026-12-01,,"CE224, CE201",Deprecated
+uEDP - proto integration,,,2026-12-02 → 2026-12-04,,uEDP,Deprecated
 Bugfix v2 for Rv1.1.7,,Setup regression testobj-v0 for Rv1.1.7-bf1-i0,2026-12-06 → 2026-12-08,,uEDP,High
-Setup regression testobj-v0 for Rv1.1.7-bf1-i0,Bugfix v2 for Rv1.1.7,Update policy for ensuring test coverage of regression and integration,2026-12-07 → 2026-12-09,,uEDP,Medium
-Update policy for ensuring test coverage of regression and integration,Setup regression testobj-v0 for Rv1.1.7-bf1-i0,,2026-12-08 → 2026-12-11,,uEDP,Low
+Setup regression testobj-v0 for Rv1.1.7-bf1-i0,Bugfix v2 for Rv1.1.7,Update policy for ensuring test coverage of regression and integration,2026-12-07 → 2026-12-09,,uEDP,Deprecated
+Update policy for ensuring test coverage of regression and integration,Setup regression testobj-v0 for Rv1.1.7-bf1-i0,,2026-12-08 → 2026-12-11,,uEDP,Deprecated
 Why preemption must exists with event-driven,,,2026-12-07,,Obsidian,Deprecated
-Control must be higher priority than Handler,,,2026-12-08,,Obsidian,Medium
-Event-driven vs Co-routines,,,2026-12-08,,Obsidian,Medium
-Mapping P ISR into core API,,,2026-12-08 → 2026-12-10,,"uEDP, Obsidian",Medium
+Control must be higher priority than Handler,,,2026-12-08,,Obsidian,Deprecated
+Event-driven vs Co-routines,,,2026-12-08,,Obsidian,Deprecated
+Mapping P ISR into core API,,,2026-12-08 → 2026-12-10,,"uEDP, Obsidian",Deprecated
