@@ -4,20 +4,79 @@
     "type": "split",
     "children": [
       {
-        "id": "070f05221bf72b4b",
-        "type": "tabs",
+        "id": "6a8721a9eb754f42",
+        "type": "split",
         "children": [
           {
-            "id": "baf42a965ef477ed",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
+            "id": "d45db4911dd6bb81",
+            "type": "tabs",
+            "dimension": 78.90127388535032,
+            "children": [
+              {
+                "id": "344b8216433f8e22",
+                "type": "leaf",
+                "state": {
+                  "type": "graph",
+                  "state": {},
+                  "icon": "lucide-git-fork",
+                  "title": "Graph view"
+                }
+              }
+            ]
+          },
+          {
+            "id": "053cc5bccbee1fd5",
+            "type": "tabs",
+            "dimension": 21.098726114649683,
+            "children": [
+              {
+                "id": "b776dd1d64f7f4d7",
+                "type": "leaf",
+                "pinned": true,
+                "state": {
+                  "type": "terminal:terminal",
+                  "state": {
+                    "terminal:terminal": {
+                      "cwd": "C:\\Users\\ADMIN\\Documents\\vault",
+                      "focus": false,
+                      "profile": {
+                        "args": [],
+                        "environment": [],
+                        "executable": "powershell",
+                        "followTheme": true,
+                        "name": "",
+                        "platforms": {
+                          "win32": true
+                        },
+                        "preset": "powershellIntegrated",
+                        "pythonExecutable": "",
+                        "restoreHistory": false,
+                        "rightClickAction": "copyPaste",
+                        "successExitCodes": [
+                          "0",
+                          "SIGINT",
+                          "SIGTERM"
+                        ],
+                        "terminalOptions": {
+                          "documentOverride": null
+                        },
+                        "type": "integrated",
+                        "win32Backend": "conpty"
+                      },
+                      "profileSourceId": "f8f44963-acc7-41c6-afa0-881a9282e02c",
+                      "serial": null,
+                      "userTitle": ""
+                    }
+                  },
+                  "pinned": true,
+                  "icon": "terminal:tab-bezel",
+                  "title": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"
+                }
+              }
+            ]
           }
-        ]
+        ],
+        "direction": "horizontal"
       }
     ],
     "direction": "vertical"
@@ -225,38 +284,44 @@
       "cmdr:Web viewer": false
     }
   },
-  "active": "baf42a965ef477ed",
+  "active": "344b8216433f8e22",
   "lastOpenFiles": [
+    "topics/politize/Rủi ro hệ thống và Nguyên tắc phòng ngừa.md",
+    "topics/technical/Why preemption scheduling must exists with event-driven framework.md",
+    "topics/technical/Linux Kernel Version Control.md",
+    "topics/technical/If with multicore hardware - does uEDP + AMP outplay RTOS.md",
+    "topics/technical/Event-Driven vs Co-routines.md",
+    "topics/technical/Control Must Be Higher Priority Than Handler.md",
+    "topics/technical",
+    "topics/politize/Đặt vấn đề và Phạm vi.md",
+    "topics/politize/Ánh xạ Tha hóa Kỹ trị sang Cá nhân.md",
+    "topics/politize/Ánh xạ Quốc gia sang Cá nhân.md",
+    "topics/politize/Thể chế - Hiến pháp.md",
+    "topics/politize/Năng lực thực thi và Phòng vệ.md",
+    "topics/politize/Nguồn lực và Hạ tầng.md",
+    "topics/politize/Mô hình Quản trị Bản thân - Tổng quan.md",
+    "topics/politize/Nguyên tắc Phòng ngừa Tha hóa Cá nhân.md",
+    "topics/politize/Chủ quyền.md",
+    "topics/politize/Kiến trúc Vận hành Đa tầng.md",
+    "topics/politize/Case Study - Chuyển giao Quyền lực và Tha hóa Kỹ trị.md",
+    "topics/politize",
+    "topics/philosophy/Đạo gia - Vô vi.md",
+    "topics/philosophy/Pháp gia - Pháp Thuật Thế.md",
+    "topics/philosophy/Pháp gia - Luật Bất Mâu Thuẫn.md",
+    "topics/philosophy/Pháp gia - Hình Danh Tham Đồng.md",
+    "topics/philosophy/Nho gia - Đức trị.md",
+    "topics/philosophy/Mặc gia - Thực dụng.md",
+    "topics/philosophy",
+    "topics/Control Must Be Higher Priority Than Handler.md",
     "topics/Why preemption scheduling must exists with event-driven framework.md",
     "topics/Linux Kernel Version Control.md",
-    "topics/If with multicore hardware - does uEDP + AMP outplay RTOS.md",
-    "topics/Event-Driven vs Co-routines.md",
-    "topics/Control Must Be Higher Priority Than Handler.md",
     "data/events.csv",
     "topics",
-    "os-idea/If with multicore hardware - does uEDP + AMP outplay RTOS.md",
-    "os-idea/Why preemption scheduling must exists with event-driven framework.md",
-    "README.md",
     "os-idea",
-    "ce224/note/C3-N.md",
     "ce224/pdf/C3.pdf",
-    "ce224/note/C2-N.md",
-    "templates/lcmt.md",
-    "templates/iurl.md",
-    "templates/eurl.md",
-    "templates/inj.md",
-    "templates/goto.md",
     "data/undone.csv",
     "data/deprecated.csv",
     "data/gantrack.csv",
-    "data",
-    "ce224/note/C1-N.md",
-    "ce224/pdf/C2.pdf",
-    "ce224/pdf/C0.pdf",
-    "templates/scmt.md",
-    "Untitled.md",
-    "ce224/note.md",
-    "file:C:/Users/ADMIN/Downloads/[ZIP] - 494a8801-5760-4355-be18-737de42b67a6_ExportBlock-f6ff9f53-2aed-46f2-8e6c-4488accba474/CE224 Cross-Platform 3fac6b8ae1f5801883edd9f7986b78d5.md",
     "Untitled.canvas"
   ]
 }

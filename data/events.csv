@@ -4,7 +4,11 @@ Blocking: Merge window slide for feature in each intergration [013D9402]
 Blocked: (Không có)
 Note: 
 Deadline: 2026-12-10"
+<<<<<<< HEAD
+60c14e95e8fa4e8ead71ccc2c9be9f40,uEDP - Bugfix v2 for Rv1.1.7,2026-12-10,14:00,14:30,Project Engagement,Bugfix v2 for Rv1.1.7,"Hex ID: 9B520930
+=======
 60c14e95e8fa4e8ead71ccc2c9be9f40,uEDP - Bugfix v2 for Rv1.1.7,2026-12-10,17:00,18:15,Project Engagement,Bugfix v2 for Rv1.1.7,"Hex ID: 9B520930
+>>>>>>> origin/main
 Blocking: Setup regression testobj-v0 for Rv1.1.7-bf1-i0 [2F5FEE86], Merge window slide for feature in each intergration [013D9402]
 Blocked: (Không có)
 Note: 
@@ -14,11 +18,18 @@ Blocking: (Không có)
 Blocked: Bugfix v2 for Rv1.1.7 [9B520930], Mapping P ISR into core API [60DB90CF]
 Note: 
 Deadline: 2026-12-11"
+<<<<<<< HEAD
+0276c108fa684feb8b1db81620ab0796,Tools - Update matrxasen,2026-12-10,14:30,15:00,Tasks,Update matrxasen,"Hex ID: B119433D
+=======
 0276c108fa684feb8b1db81620ab0796,Tools - Update matrxasen,2026-12-10,18:15,18:45,Tasks,Update matrxasen,"Hex ID: B119433D
+>>>>>>> origin/main
 Blocking: (Không có)
 Blocked: (Không có)
 Note: 
 Deadline: 2026-12-11"
 39bf8478357040d9a7a9644480e49144,CE201 - pre-M5 meeting,2026-12-10,10:00,11:00,Major Courses & Office Hours,,
+<<<<<<< HEAD
+=======
 99c29c2ef4fa4ef9804264b8979f4efc,uEDP - update PR-13 for v1.1.7-bf1 release,2026-12-10,14:00,17:00,Project Engagement,,
 6ed49331f62a4fddb26d402a1e6c13a9,CE201 - refactor testbench,2026-12-11,18:00,19:00,Project Engagement,,Đục lỗ và rỉ
+>>>>>>> origin/main
