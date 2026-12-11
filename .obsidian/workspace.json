@@ -10,7 +10,7 @@
           {
             "id": "d45db4911dd6bb81",
             "type": "tabs",
-            "dimension": 78.90127388535032,
+            "dimension": 60.98726114649682,
             "children": [
               {
                 "id": "344b8216433f8e22",
@@ -27,7 +27,7 @@
           {
             "id": "053cc5bccbee1fd5",
             "type": "tabs",
-            "dimension": 21.098726114649683,
+            "dimension": 39.01273885350319,
             "children": [
               {
                 "id": "b776dd1d64f7f4d7",
@@ -284,7 +284,7 @@
       "cmdr:Web viewer": false
     }
   },
-  "active": "344b8216433f8e22",
+  "active": "b776dd1d64f7f4d7",
   "lastOpenFiles": [
     "topics/politize/Rủi ro hệ thống và Nguyên tắc phòng ngừa.md",
     "topics/technical/Why preemption scheduling must exists with event-driven framework.md",

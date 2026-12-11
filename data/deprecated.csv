@@ -7,18 +7,12 @@ CE201 - M3 submit,,CE201 - M3,2026-11-29,,CE201,Deprecated
 CE224 - CE201 - Yd propose review,,"CE224 - CE201 - I2S implementation config, CE224 - CE201 - uEDP implementation",2026-11-29,,"CE224, CE201",Deprecated
 CE224 - CE201 - I2S implementation config,CE224 - CE201 - Yd propose review,CE224 - CE201 - uEDP implementation,2026-11-30 → 2026-12-01,,"CE224, CE201",Deprecated
 uEDP - proto integration,,,2026-12-02 → 2026-12-04,,uEDP,Deprecated
-<<<<<<< HEAD
-=======
-Bugfix v2 for Rv1.1.7,,"Setup regression testobj-v0 for Rv1.1.7-bf1-i0, Merge window slide for feature in each intergration",2026-12-06 → 2026-12-08,,uEDP,Deprecated
->>>>>>> origin/main
+Bugfix v2 for Rv1.1.7,,Setup regression testobj-v0 for Rv1.1.7-bf1-i0,2026-12-06 → 2026-12-08,,uEDP,Deprecated
 Setup regression testobj-v0 for Rv1.1.7-bf1-i0,Bugfix v2 for Rv1.1.7,Update policy for ensuring test coverage of regression and integration,2026-12-07 → 2026-12-09,,uEDP,Deprecated
 Update policy for ensuring test coverage of regression and integration,Setup regression testobj-v0 for Rv1.1.7-bf1-i0,,2026-12-08 → 2026-12-11,,uEDP,Deprecated
 Why preemption must exists with event-driven,,,2026-12-07,,Obsidian,Deprecated
 Control must be higher priority than Handler,,,2026-12-08,,Obsidian,Deprecated
 Event-driven vs Co-routines,,,2026-12-08,,Obsidian,Deprecated
 Mapping P ISR into core API,,Merge window slide for feature in each intergration,2026-12-08 → 2026-12-10,,"uEDP, Obsidian",Deprecated
-<<<<<<< HEAD
-=======
-Merge window slide for feature in each intergration,"Bugfix v2 for Rv1.1.7, Mapping P ISR into core API",,2026-12-09 → 2026-12-11,,uEDP,Deprecated
+Merge window slide for feature in each intergration,Mapping P ISR into core API,,2026-12-09 → 2026-12-11,,uEDP,Deprecated
 Update matrxasen,,,2026-12-10 → 2026-12-11,,Tools,Deprecated
->>>>>>> origin/main
