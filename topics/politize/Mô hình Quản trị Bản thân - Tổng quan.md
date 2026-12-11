@@ -17,6 +17,10 @@ Trang tổng quan của nghiên cứu. Đọc theo thứ tự dưới đây.
 3. [[Ánh xạ Quốc gia sang Cá nhân]]
 4. [[Kiến trúc Vận hành Đa tầng]]
 5. [[Rủi ro hệ thống và Nguyên tắc phòng ngừa]]
+6. **Nghiên cứu tình huống**
+   - [[Case Study - Chuyển giao Quyền lực và Tha hóa Kỹ trị]]
+   - [[Ánh xạ Tha hóa Kỹ trị sang Cá nhân]]
+   - [[Nguyên tắc Phòng ngừa Tha hóa Cá nhân]]
 
 ## Cách đọc hai trục
 

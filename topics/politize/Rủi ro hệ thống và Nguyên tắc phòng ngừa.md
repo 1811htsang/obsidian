@@ -30,3 +30,5 @@ tags:
 
 - Tổng hợp mô hình: [[Kiến trúc Vận hành Đa tầng]]
 - Ánh xạ các phân hệ: [[Ánh xạ Quốc gia sang Cá nhân]]
+- Minh chứng lịch sử cho rủi ro "mất cân bằng" và "độc tài nội tâm": [[Case Study - Chuyển giao Quyền lực và Tha hóa Kỹ trị]]
+- Nguyên tắc phòng ngừa mở rộng: [[Nguyên tắc Phòng ngừa Tha hóa Cá nhân]]

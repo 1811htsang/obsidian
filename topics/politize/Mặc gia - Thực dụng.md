@@ -21,3 +21,5 @@ tags:
 
 - Tầng tương ứng: [[Kiến trúc Vận hành Đa tầng]] (Tầng Công cụ)
 - Ánh xạ liên quan: [[Nguồn lực và Hạ tầng]]
+- Minh chứng: [[Case Study - Chuyển giao Quyền lực và Tha hóa Kỹ trị]] (sùng bái chỉ số KPI)
+- Cạm bẫy cá nhân: [[Ánh xạ Tha hóa Kỹ trị sang Cá nhân]]
