@@ -13,7 +13,8 @@ Trang tổng quan của nghiên cứu. Đọc theo thứ tự dưới đây.
 1. [[Đặt vấn đề và Phạm vi]]
 2. **Từ điển khái niệm nền tảng**
    - Cấu trúc nhà nước: [[Chủ quyền]] · [[Thể chế - Hiến pháp]] · [[Nguồn lực và Hạ tầng]] · [[Năng lực thực thi và Phòng vệ]]
-   - Hệ hình quản trị cổ đại: [[Nho gia - Đức trị]] · [[Pháp gia - Pháp Thuật Thế]] · [[Đạo gia - Vô vi]] · [[Mặc gia - Thực dụng]]
+   - Hệ hình quản trị cổ đại (thư mục `philosophy`): [[Nho gia - Đức trị]] · [[Pháp gia - Pháp Thuật Thế]] · [[Đạo gia - Vô vi]] · [[Mặc gia - Thực dụng]]
+   - Nguyên tắc Pháp gia: [[Pháp gia - Hình Danh Tham Đồng]] · [[Pháp gia - Luật Bất Mâu Thuẫn]]
 3. [[Ánh xạ Quốc gia sang Cá nhân]]
 4. [[Kiến trúc Vận hành Đa tầng]]
 5. [[Rủi ro hệ thống và Nguyên tắc phòng ngừa]]

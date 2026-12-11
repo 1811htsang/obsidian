@@ -1,6 +1,6 @@
 ---
 tags:
-  - politize
+  - philosophy
   - tu-tuong-co-dai
   - dao-gia
 ---
