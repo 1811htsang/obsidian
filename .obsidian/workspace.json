@@ -4,79 +4,144 @@
     "type": "split",
     "children": [
       {
-        "id": "6a8721a9eb754f42",
+        "id": "3a8215664b03e4aa",
         "type": "split",
         "children": [
           {
             "id": "d45db4911dd6bb81",
             "type": "tabs",
-            "dimension": 60.98726114649682,
             "children": [
               {
                 "id": "344b8216433f8e22",
                 "type": "leaf",
                 "state": {
-                  "type": "graph",
-                  "state": {},
-                  "icon": "lucide-git-fork",
-                  "title": "Graph view"
-                }
-              }
-            ]
-          },
-          {
-            "id": "053cc5bccbee1fd5",
-            "type": "tabs",
-            "dimension": 39.01273885350319,
-            "children": [
-              {
-                "id": "b776dd1d64f7f4d7",
-                "type": "leaf",
-                "pinned": true,
-                "state": {
-                  "type": "terminal:terminal",
+                  "type": "markdown",
                   "state": {
-                    "terminal:terminal": {
-                      "cwd": "C:\\Users\\ADMIN\\Documents\\vault",
-                      "focus": false,
-                      "profile": {
-                        "args": [],
-                        "environment": [],
-                        "executable": "powershell",
-                        "followTheme": true,
-                        "name": "",
-                        "platforms": {
-                          "win32": true
-                        },
-                        "preset": "powershellIntegrated",
-                        "pythonExecutable": "",
-                        "restoreHistory": false,
-                        "rightClickAction": "copyPaste",
-                        "successExitCodes": [
-                          "0",
-                          "SIGINT",
-                          "SIGTERM"
-                        ],
-                        "terminalOptions": {
-                          "documentOverride": null
-                        },
-                        "type": "integrated",
-                        "win32Backend": "conpty"
-                      },
-                      "profileSourceId": "f8f44963-acc7-41c6-afa0-881a9282e02c",
-                      "serial": null,
-                      "userTitle": ""
+                    "file": "topics/philosophy/Pháp gia - Pháp Thuật Thế.md",
+                    "mode": "source",
+                    "source": true,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
                     }
                   },
-                  "pinned": true,
-                  "icon": "terminal:tab-bezel",
-                  "title": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"
+                  "icon": "lucide-file",
+                  "title": "Pháp gia - Pháp Thuật Thế"
+                }
+              },
+              {
+                "id": "8c2a663e22a380df",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "topics/philosophy/Pháp quyền hiện đại - Quyền tự do mặc định.md",
+                    "mode": "source",
+                    "source": true,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "Pháp quyền hiện đại - Quyền tự do mặc định"
+                }
+              }
+            ],
+            "currentTab": 1
+          },
+          {
+            "id": "4c937e49d0be3592",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "a4fbd90a76240682",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "topics/philosophy/Pháp gia - Pháp Thuật Thế.md",
+                    "mode": "source",
+                    "source": true,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "Pháp gia - Pháp Thuật Thế"
+                }
+              },
+              {
+                "id": "a6059da16f85c9c6",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "topics/politize/Mô hình Quản trị Bản thân - Tổng quan.md",
+                    "mode": "source",
+                    "source": true,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "Mô hình Quản trị Bản thân - Tổng quan"
+                }
+              },
+              {
+                "id": "47e13439674f1cf0",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "topics/methodology/Thiết kế luật.md",
+                    "mode": "source",
+                    "source": true,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "Thiết kế luật"
                 }
               }
             ]
           }
         ],
-        "direction": "horizontal"
+        "direction": "vertical"
       }
     ],
     "direction": "vertical"
@@ -284,8 +349,19 @@
       "cmdr:Web viewer": false
     }
   },
-  "active": "b776dd1d64f7f4d7",
+  "active": "8c2a663e22a380df",
   "lastOpenFiles": [
+    "topics/philosophy/Pháp gia - Pháp Thuật Thế.md",
+    "topics/politize/Mô hình Quản trị Bản thân - Tổng quan.md",
+    "topics/philosophy/Pháp quyền hiện đại - Quyền tự do mặc định.md",
+    "topics/methodology/Thiết kế luật.md",
+    "topics/politize/Ánh xạ Quốc gia sang Cá nhân.md",
+    "topics/politize/Chủ quyền.md",
+    "topics/politize/Đặt vấn đề và Phạm vi.md",
+    "topics/politize/Kiến trúc Vận hành Đa tầng.md",
+    "topics/philosophy/Pháp gia - Hình Danh Tham Đồng.md",
+    "topics/methodology",
+    "topics/philosophy/Đạo gia - Vô vi.md",
     "topics/politize/Rủi ro hệ thống và Nguyên tắc phòng ngừa.md",
     "topics/technical/Why preemption scheduling must exists with event-driven framework.md",
     "topics/technical/Linux Kernel Version Control.md",
@@ -293,35 +369,24 @@
     "topics/technical/Event-Driven vs Co-routines.md",
     "topics/technical/Control Must Be Higher Priority Than Handler.md",
     "topics/technical",
-    "topics/politize/Đặt vấn đề và Phạm vi.md",
     "topics/politize/Ánh xạ Tha hóa Kỹ trị sang Cá nhân.md",
-    "topics/politize/Ánh xạ Quốc gia sang Cá nhân.md",
     "topics/politize/Thể chế - Hiến pháp.md",
     "topics/politize/Năng lực thực thi và Phòng vệ.md",
     "topics/politize/Nguồn lực và Hạ tầng.md",
-    "topics/politize/Mô hình Quản trị Bản thân - Tổng quan.md",
     "topics/politize/Nguyên tắc Phòng ngừa Tha hóa Cá nhân.md",
-    "topics/politize/Chủ quyền.md",
-    "topics/politize/Kiến trúc Vận hành Đa tầng.md",
     "topics/politize/Case Study - Chuyển giao Quyền lực và Tha hóa Kỹ trị.md",
     "topics/politize",
-    "topics/philosophy/Đạo gia - Vô vi.md",
-    "topics/philosophy/Pháp gia - Pháp Thuật Thế.md",
     "topics/philosophy/Pháp gia - Luật Bất Mâu Thuẫn.md",
-    "topics/philosophy/Pháp gia - Hình Danh Tham Đồng.md",
     "topics/philosophy/Nho gia - Đức trị.md",
     "topics/philosophy/Mặc gia - Thực dụng.md",
     "topics/philosophy",
     "topics/Control Must Be Higher Priority Than Handler.md",
-    "topics/Why preemption scheduling must exists with event-driven framework.md",
-    "topics/Linux Kernel Version Control.md",
     "data/events.csv",
     "topics",
     "os-idea",
     "ce224/pdf/C3.pdf",
     "data/undone.csv",
     "data/deprecated.csv",
-    "data/gantrack.csv",
     "Untitled.canvas"
   ]
 }
