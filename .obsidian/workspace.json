@@ -30,19 +30,8 @@
               "icon": "lucide-file",
               "title": "7 Nguyên tắc kiểm thử"
             }
-          },
-          {
-            "id": "1bf2695909773796",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -205,7 +194,9 @@
             "type": "leaf",
             "state": {
               "type": "file-properties",
-              "state": {},
+              "state": {
+                "file": "topics/methodology/testing/7 Nguyên tắc kiểm thử.md"
+              },
               "icon": "lucide-info",
               "title": "File properties"
             }
@@ -250,7 +241,7 @@
       "cmdr:Web viewer": false
     }
   },
-  "active": "1bf2695909773796",
+  "active": "8c2a663e22a380df",
   "lastOpenFiles": [
     "topics/politize/Đặt vấn đề và Phạm vi.md",
     "pdf/ISTQB_CTFL_Syllabus_v4-0-1.pdf",
