@@ -2,6 +2,7 @@
 tags:
   - politize
   - phuong-phap
+  - methodology
 ---
 
 # Đặt vấn đề và Phạm vi

@@ -4,144 +4,45 @@
     "type": "split",
     "children": [
       {
-        "id": "3a8215664b03e4aa",
-        "type": "split",
+        "id": "d45db4911dd6bb81",
+        "type": "tabs",
         "children": [
           {
-            "id": "d45db4911dd6bb81",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "344b8216433f8e22",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "topics/philosophy/Pháp gia - Pháp Thuật Thế.md",
-                    "mode": "source",
-                    "source": true,
-                    "backlinks": true,
-                    "backlinkOpts": {
-                      "collapseAll": false,
-                      "extraContext": false,
-                      "sortOrder": "alphabetical",
-                      "showSearch": false,
-                      "searchQuery": "",
-                      "backlinkCollapsed": false,
-                      "unlinkedCollapsed": true
-                    }
-                  },
-                  "icon": "lucide-file",
-                  "title": "Pháp gia - Pháp Thuật Thế"
+            "id": "8c2a663e22a380df",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "topics/methodology/testing/7 Nguyên tắc kiểm thử.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
                 }
               },
-              {
-                "id": "8c2a663e22a380df",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "topics/philosophy/Pháp quyền hiện đại - Quyền tự do mặc định.md",
-                    "mode": "source",
-                    "source": true,
-                    "backlinks": true,
-                    "backlinkOpts": {
-                      "collapseAll": false,
-                      "extraContext": false,
-                      "sortOrder": "alphabetical",
-                      "showSearch": false,
-                      "searchQuery": "",
-                      "backlinkCollapsed": false,
-                      "unlinkedCollapsed": true
-                    }
-                  },
-                  "icon": "lucide-file",
-                  "title": "Pháp quyền hiện đại - Quyền tự do mặc định"
-                }
-              }
-            ],
-            "currentTab": 1
+              "icon": "lucide-file",
+              "title": "7 Nguyên tắc kiểm thử"
+            }
           },
           {
-            "id": "4c937e49d0be3592",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "a4fbd90a76240682",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "topics/philosophy/Pháp gia - Pháp Thuật Thế.md",
-                    "mode": "source",
-                    "source": true,
-                    "backlinks": true,
-                    "backlinkOpts": {
-                      "collapseAll": false,
-                      "extraContext": false,
-                      "sortOrder": "alphabetical",
-                      "showSearch": false,
-                      "searchQuery": "",
-                      "backlinkCollapsed": false,
-                      "unlinkedCollapsed": true
-                    }
-                  },
-                  "icon": "lucide-file",
-                  "title": "Pháp gia - Pháp Thuật Thế"
-                }
-              },
-              {
-                "id": "a6059da16f85c9c6",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "topics/politize/Mô hình Quản trị Bản thân - Tổng quan.md",
-                    "mode": "source",
-                    "source": true,
-                    "backlinks": true,
-                    "backlinkOpts": {
-                      "collapseAll": false,
-                      "extraContext": false,
-                      "sortOrder": "alphabetical",
-                      "showSearch": false,
-                      "searchQuery": "",
-                      "backlinkCollapsed": false,
-                      "unlinkedCollapsed": true
-                    }
-                  },
-                  "icon": "lucide-file",
-                  "title": "Mô hình Quản trị Bản thân - Tổng quan"
-                }
-              },
-              {
-                "id": "47e13439674f1cf0",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "topics/methodology/Thiết kế luật.md",
-                    "mode": "source",
-                    "source": true,
-                    "backlinks": true,
-                    "backlinkOpts": {
-                      "collapseAll": false,
-                      "extraContext": false,
-                      "sortOrder": "alphabetical",
-                      "showSearch": false,
-                      "searchQuery": "",
-                      "backlinkCollapsed": false,
-                      "unlinkedCollapsed": true
-                    }
-                  },
-                  "icon": "lucide-file",
-                  "title": "Thiết kế luật"
-                }
-              }
-            ]
+            "id": "1bf2695909773796",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
           }
         ],
-        "direction": "vertical"
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -349,18 +250,30 @@
       "cmdr:Web viewer": false
     }
   },
-  "active": "8c2a663e22a380df",
+  "active": "1bf2695909773796",
   "lastOpenFiles": [
+    "topics/politize/Đặt vấn đề và Phạm vi.md",
+    "pdf/ISTQB_CTFL_Syllabus_v4-0-1.pdf",
+    "topics/philosophy/Pháp gia - Luật Bất Mâu Thuẫn.md",
+    "pdf/ISTQB_CTFL_Syllabus_v4-0-1.pdf.crdownload",
+    "pdf/ISTQB_CTFL_SETD_Rv1-5.pdf",
+    "pdf/ISTQB_CTFL_Rv1-3.pdf",
+    "pdf/ISTQB_CTFL_v4.0_Sample-Exam-D-Questions_v1.5.pdf.crdownload",
+    "pdf/ISTQB_CTFL_Rv1-7.pdf",
+    "pdf/ISTQB_CTFL_Rv1-7.pdf.crdownload",
+    "pdf/ISTQB_CTFL_Rv2-2.pdf",
+    "pdf/ISTQB_CTFL_Rv2-2.pdf.crdownload",
+    "pdf/ISTQB_CTFL_Rv1-5.pdf",
+    "topics/methodology/testing/Kiểm thử.md",
+    "topics/methodology/testing/7 Nguyên tắc kiểm thử.md",
+    "topics/methodology/Nguyên tắc thiết kế chính sách.md",
+    "topics/philosophy/Pháp quyền hiện đại - Quyền tự do mặc định.md",
     "topics/philosophy/Pháp gia - Pháp Thuật Thế.md",
     "topics/politize/Mô hình Quản trị Bản thân - Tổng quan.md",
-    "topics/philosophy/Pháp quyền hiện đại - Quyền tự do mặc định.md",
-    "topics/methodology/Thiết kế luật.md",
     "topics/politize/Ánh xạ Quốc gia sang Cá nhân.md",
     "topics/politize/Chủ quyền.md",
-    "topics/politize/Đặt vấn đề và Phạm vi.md",
     "topics/politize/Kiến trúc Vận hành Đa tầng.md",
     "topics/philosophy/Pháp gia - Hình Danh Tham Đồng.md",
-    "topics/methodology",
     "topics/philosophy/Đạo gia - Vô vi.md",
     "topics/politize/Rủi ro hệ thống và Nguyên tắc phòng ngừa.md",
     "topics/technical/Why preemption scheduling must exists with event-driven framework.md",
@@ -368,25 +281,12 @@
     "topics/technical/If with multicore hardware - does uEDP + AMP outplay RTOS.md",
     "topics/technical/Event-Driven vs Co-routines.md",
     "topics/technical/Control Must Be Higher Priority Than Handler.md",
-    "topics/technical",
     "topics/politize/Ánh xạ Tha hóa Kỹ trị sang Cá nhân.md",
     "topics/politize/Thể chế - Hiến pháp.md",
     "topics/politize/Năng lực thực thi và Phòng vệ.md",
     "topics/politize/Nguồn lực và Hạ tầng.md",
     "topics/politize/Nguyên tắc Phòng ngừa Tha hóa Cá nhân.md",
     "topics/politize/Case Study - Chuyển giao Quyền lực và Tha hóa Kỹ trị.md",
-    "topics/politize",
-    "topics/philosophy/Pháp gia - Luật Bất Mâu Thuẫn.md",
-    "topics/philosophy/Nho gia - Đức trị.md",
-    "topics/philosophy/Mặc gia - Thực dụng.md",
-    "topics/philosophy",
-    "topics/Control Must Be Higher Priority Than Handler.md",
-    "data/events.csv",
-    "topics",
-    "os-idea",
-    "ce224/pdf/C3.pdf",
-    "data/undone.csv",
-    "data/deprecated.csv",
     "Untitled.canvas"
   ]
 }
