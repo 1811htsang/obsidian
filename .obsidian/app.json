@@ -6,5 +6,6 @@
   "propertiesInDocument": "source",
   "readableLineLength": false,
   "alwaysUpdateLinks": true,
-  "showUnsupportedFiles": true
+  "showUnsupportedFiles": true,
+  "vimMode": true
 }

@@ -23,7 +23,7 @@
   - Polling (Hỏi vòng): Thực thi tuần tự, dễ lập trình nhưng lãng phí tài nguyên CPU và tốn điện năng.
   - Interrupt (Ngắt phần cứng): Thực thi đồng thời, phản hồi thời gian thực cao và tiết kiệm năng lượng, nhưng thiết kế phức tạp hơn.
 
-[[C2-N]] là mở rộng từ Section này
+[[ce224/note/C2-N]] là mở rộng từ Section này
 
 ---
 
