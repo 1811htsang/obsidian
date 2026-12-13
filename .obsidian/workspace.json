@@ -11,24 +11,12 @@
             "id": "8c2a663e22a380df",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "topics/methodology/testing/7 Nguyên tắc kiểm thử.md",
-                "mode": "source",
-                "source": true,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
+                "file": "ce124/pdf/[DOCS] - Chương 01 - Đại cương và các linh kiện điện tử cơ bản.pdf"
               },
-              "icon": "lucide-file",
-              "title": "7 Nguyên tắc kiểm thử"
+              "icon": "lucide-file-text",
+              "title": "[DOCS] - Chương 01 - Đại cương và các linh kiện điện tử cơ bản"
             }
           }
         ]
@@ -241,8 +229,14 @@
       "cmdr:Web viewer": false
     }
   },
-  "active": "8c2a663e22a380df",
+  "active": "38279aa085aad445",
   "lastOpenFiles": [
+    "ce124/pdf/[DOCS] - CE124_CK2_2024_2025.pdf",
+    "ce124/pdf/[DOCS] - CE124_CK2_2024_2025.pdf.crdownload",
+    "ce124/note",
+    "ce124/pdf/[DOCS] - Chương 02 - Diode.pdf",
+    "ce124/pdf",
+    "ce124/pdf/[DOCS] - Chương 01 - Đại cương và các linh kiện điện tử cơ bản.pdf",
     "topics/methodology/testing/7 Nguyên tắc kiểm thử.md",
     "topics/politize/Đặt vấn đề và Phạm vi.md",
     "pdf/ISTQB_CTFL_Syllabus_v4-0-1.pdf",
@@ -251,11 +245,6 @@
     "pdf/ISTQB_CTFL_SETD_Rv1-5.pdf",
     "pdf/ISTQB_CTFL_Rv1-3.pdf",
     "pdf/ISTQB_CTFL_v4.0_Sample-Exam-D-Questions_v1.5.pdf.crdownload",
-    "pdf/ISTQB_CTFL_Rv1-7.pdf",
-    "pdf/ISTQB_CTFL_Rv1-7.pdf.crdownload",
-    "pdf/ISTQB_CTFL_Rv2-2.pdf",
-    "pdf/ISTQB_CTFL_Rv2-2.pdf.crdownload",
-    "pdf/ISTQB_CTFL_Rv1-5.pdf",
     "topics/methodology/testing/Kiểm thử.md",
     "topics/methodology/Nguyên tắc thiết kế chính sách.md",
     "topics/philosophy/Pháp quyền hiện đại - Quyền tự do mặc định.md",
