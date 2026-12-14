@@ -7,15 +7,25 @@ Deadline: 2026-12-10"
 60c14e95e8fa4e8ead71ccc2c9be9f40,uEDP - Bugfix v2 for Rv1.1.7,2026-12-10,14:00,14:30,Project Engagement,Bugfix v2 for Rv1.1.7,"Hex ID: 9B520930
 =======
 60c14e95e8fa4e8ead71ccc2c9be9f40,uEDP - Bugfix v2 for Rv1.1.7,2026-12-10,17:00,18:15,Project Engagement,Bugfix v2 for Rv1.1.7,Hex ID: 9B520930"
-a9d284a10d9c404fb4d52e2839d7b06c,uEDP - Merge window slide for feature in each intergration,2026-12-10,13:30,14:00,Tasks,Merge window slide for feature in each intergration,"Hex ID: 013D9402
+a9d284a10d9c404fb4d52e2839d7b06c,uEDP - Merge window slide for feature in each intergration,2026-12-10,13:30,14:00,Project Engagement,Merge window slide for feature in each intergration,"Hex ID: 013D9402
 Blocking: (Không có)
 Blocked: Bugfix v2 for Rv1.1.7 [9B520930], Mapping P ISR into core API [60DB90CF]
 Note: 
 Deadline: 2026-12-11"
-0276c108fa684feb8b1db81620ab0796,Tools - Update matrxasen,2026-12-10,14:30,15:00,Tasks,Update matrxasen,"Hex ID: B119433D
+0276c108fa684feb8b1db81620ab0796,Tools - Update matrxasen,2026-12-10,14:30,15:00,Project Engagement,Update matrxasen,"Hex ID: B119433D
 =======
-0276c108fa684feb8b1db81620ab0796,Tools - Update matrxasen,2026-12-10,18:15,18:45,Tasks,Update matrxasen,Hex ID: B119433D"
+0276c108fa684feb8b1db81620ab0796,Tools - Update matrxasen,2026-12-10,18:15,18:45,Project Engagement,Update matrxasen,Hex ID: B119433D"
 39bf8478357040d9a7a9644480e49144,CE201 - pre-M5 meeting,2026-12-10,10:00,11:00,Major Courses & Office Hours,,
 99c29c2ef4fa4ef9804264b8979f4efc,uEDP - update PR-13 for v1.1.7-bf1 release,2026-12-10,14:00,17:00,Project Engagement,,
 6ed49331f62a4fddb26d402a1e6c13a9,CE201 - refactor testbench,2026-12-11,18:00,19:00,Project Engagement,,Đục lỗ và rỉ
 9501504a12b84f60b10c8be2ebd1e62a,uEDP flashing test,2026-12-11,23:30,23:59,Project Engagement,,
+d0975d5dfe964fd396958ca61bf84637,CE201 - uEDP integration,2026-12-14,09:00,09:30,Project Engagement,Update new methodolgy section,"Hex ID: 288D773A
+Blocking: CE201 - M5 [5518F3E6]
+Blocked: (Không có)
+Note: 
+Deadline: 2026-12-14"
+570f4ace26f84dc39c6fe18ce5c1ec4e,CE201 - SDMMC conversion,2026-12-14,09:30,10:00,Project Engagement,SDMMC conversion,"Hex ID: 04DD7FD6
+Blocking: (Không có)
+Blocked: (Không có)
+Note: 
+Deadline: 2026-12-14"
