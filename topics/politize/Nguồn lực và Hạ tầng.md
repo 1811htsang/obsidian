@@ -19,3 +19,4 @@ tags:
 - Thành tố cùng nhóm: [[Chủ quyền]] · [[Thể chế - Hiến pháp]] · [[Năng lực thực thi và Phòng vệ]]
 - Ánh xạ chi tiết: [[Ánh xạ Quốc gia sang Cá nhân]] (phân hệ Hạ tầng dân sinh và Kinh tế - Ngân sách)
 - Rủi ro liên quan: [[Rủi ro hệ thống và Nguyên tắc phòng ngừa]] (mất cân bằng ngân sách)
+- Hệ hình liên quan: [[Mặc gia - Thực dụng]] (tối ưu hóa nguồn lực)

@@ -27,3 +27,4 @@ Bảng ánh xạ năm phân hệ từ cấu trúc quốc gia sang đời sống 
 
 - Tiếp theo: [[Kiến trúc Vận hành Đa tầng]]
 - Rủi ro mất cân bằng: [[Rủi ro hệ thống và Nguyên tắc phòng ngừa]]
+- Ví dụ khi một phân hệ lấn át các phân hệ khác: [[Ánh xạ Tha hóa Kỹ trị sang Cá nhân]]

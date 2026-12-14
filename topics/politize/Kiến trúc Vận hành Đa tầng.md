@@ -27,3 +27,4 @@ Kết hợp hệ hình Đông và Tây: mỗi tầng trả lời một câu hỏ
 
 - Nền tảng khái niệm: [[Thể chế - Hiến pháp]]
 - Rủi ro khi một tầng bị lấn át: [[Rủi ro hệ thống và Nguyên tắc phòng ngừa]]
+- Nguyên tắc con của tầng Quy tắc: [[Pháp gia - Hình Danh Tham Đồng]], [[Pháp gia - Luật Bất Mâu Thuẫn]]

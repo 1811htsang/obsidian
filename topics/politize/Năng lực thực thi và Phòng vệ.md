@@ -19,3 +19,4 @@ tags:
 - Thành tố cùng nhóm: [[Chủ quyền]] · [[Thể chế - Hiến pháp]] · [[Nguồn lực và Hạ tầng]]
 - Ánh xạ chi tiết: [[Ánh xạ Quốc gia sang Cá nhân]] (phân hệ Quốc phòng - An ninh)
 - Hệ hình liên quan: [[Pháp gia - Pháp Thuật Thế]] (kỷ luật thực thi)
+- Nguyên tắc con: [[Pháp gia - Hình Danh Tham Đồng]] (chức phận phải khớp hành vi thực tế)

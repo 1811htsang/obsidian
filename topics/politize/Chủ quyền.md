@@ -18,3 +18,5 @@ tags:
 
 - Thành tố cùng nhóm: [[Thể chế - Hiến pháp]] · [[Nguồn lực và Hạ tầng]] · [[Năng lực thực thi và Phòng vệ]]
 - Rủi ro liên quan: [[Rủi ro hệ thống và Nguyên tắc phòng ngừa]]
+- Ánh xạ sang cá nhân: [[Ánh xạ Quốc gia sang Cá nhân]] (phân hệ 4 và 5)
+- Đối chiếu: [[Pháp quyền hiện đại - Quyền tự do mặc định]] (quyền tự do làm mặc định)

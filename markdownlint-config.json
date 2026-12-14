@@ -34,5 +34,8 @@
     "style": "---"
   },
   "MD042": false,
-  "MD013": false
+  "MD013": false,
+  "MD007": {
+    "indent": 2
+  }
 }
