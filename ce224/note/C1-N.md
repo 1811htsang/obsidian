@@ -95,3 +95,8 @@ Chu trình thiết kế hệ thống nhúng là một quy trình lặp (Iterativ
 - Phân tích Luồng dữ liệu (Data Flow): Xác định mục đích thiết kế và đường đi của luồng dữ liệu trong bo mạch.
 - Bản đồ bộ nhớ (Memory Map): Xác định cấu trúc không gian địa chỉ vật lý, phân rã vùng nhớ On-chip (bên trong silicon) và Off-chip (bên ngoài qua bus).
 - Phân tích quá trình Reset (Boot Sequence): Xác định địa chỉ vật lý mà vi xử lý nhảy tới ngay sau tín hiệu reset và trạng thái logic ban đầu của các thanh ghi/ngoại vi.
+
+## Liên kết
+
+- PDF: [C1.pdf](../pdf/C1.pdf)
+- Tiếp theo: [[ce224/note/C2-N]]

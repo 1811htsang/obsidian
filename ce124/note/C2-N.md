@@ -15,13 +15,13 @@ Tổng hợp các kiến thức cốt lõi về vật liệu bán dẫn, chuyể
 ### 1.2. So sánh Silicon với Đồng và Germanium
 
 - **Silicon (Si) vs Đồng (Cu)**:
-    - Lực hút của lõi nguyên tử: lõi `+4` (Si) lớn hơn lõi `+1` (Cu).
-    - Năng lượng của $e^-$ ở lớp vỏ ngoài cùng: lớp vỏ thứ 3 (Si) có năng lượng thấp và liên kết chặt hơn lớp vỏ thứ 4 (Cu).
-    - Kết luận: **Đồng dẫn điện tốt hơn Silicon**.
+  - Lực hút của lõi nguyên tử: lõi `+4` (Si) lớn hơn lõi `+1` (Cu).
+  - Năng lượng của $e^-$ ở lớp vỏ ngoài cùng: lớp vỏ thứ 3 (Si) có năng lượng thấp và liên kết chặt hơn lớp vỏ thứ 4 (Cu).
+  - Kết luận: **Đồng dẫn điện tốt hơn Silicon**.
 - **Silicon (Si) vs Germanium (Ge)**:
-    - Cùng có lõi `+4` (4 electron hóa trị).
-    - Electron hóa trị của Si nằm ở lớp vỏ thứ 3 (gần nhân hơn) so với lớp vỏ thứ 4 của Ge.
-    - Kết luận: **Silicon hoạt động ổn định hơn Germanium** (ít bị ảnh hưởng bởi kích thích nhiệt tạo dòng rò).
+  - Cùng có lõi `+4` (4 electron hóa trị).
+  - Electron hóa trị của Si nằm ở lớp vỏ thứ 3 (gần nhân hơn) so với lớp vỏ thứ 4 của Ge.
+  - Kết luận: **Silicon hoạt động ổn định hơn Germanium** (ít bị ảnh hưởng bởi kích thích nhiệt tạo dòng rò).
 
 ### 1.3. Cơ chế dẫn điện và hai loại dòng điện
 
@@ -55,13 +55,13 @@ Tổng hợp các kiến thức cốt lõi về vật liệu bán dẫn, chuyể
 ### 3.2. Phân cực thuận và phân cực nghịch
 
 - **Phân cực thuận (Forward bias - điều kiện để diode dẫn điện)**:
-    - Nối cực dương (`+`) của nguồn một chiều với **Anode (P)**, cực âm (`-`) với **Cathode (N)**.
-    - Điện trường ngoài ngược chiều với điện trường nội tại $\rightarrow$ làm **thu hẹp độ rộng vùng hiếm**.
-    - Điều kiện dẫn: Điện áp nguồn đặt vào phải lớn hơn **hiệu điện thế ngưỡng** (điểm gối Knee $\approx 0.7\text{ V}$ đối với Silicon).
+  - Nối cực dương (`+`) của nguồn một chiều với **Anode (P)**, cực âm (`-`) với **Cathode (N)**.
+  - Điện trường ngoài ngược chiều với điện trường nội tại $\rightarrow$ làm **thu hẹp độ rộng vùng hiếm**.
+  - Điều kiện dẫn: Điện áp nguồn đặt vào phải lớn hơn **hiệu điện thế ngưỡng** (điểm gối Knee $\approx 0.7\text{ V}$ đối với Silicon).
 - **Phân cực nghịch (Reverse bias - điều kiện để diode không dẫn điện)**:
-    - Nối cực âm (`-`) của nguồn với **Anode (P)**, cực dương (`+`) với **Cathode (N)**.
-    - Điện trường ngoài làm **mở rộng độ rộng vùng hiếm** $\rightarrow$ diode khóa.
-    - Khi điện áp nghịch vượt quá **điện áp đánh thủng ($V_{\text{BR}}$)**, xảy ra hiệu ứng thác lũ (**avalanche effect**) làm dòng nghịch tăng vọt rất nhanh.
+  - Nối cực âm (`-`) của nguồn với **Anode (P)**, cực dương (`+`) với **Cathode (N)**.
+  - Điện trường ngoài làm **mở rộng độ rộng vùng hiếm** $\rightarrow$ diode khóa.
+  - Khi điện áp nghịch vượt quá **điện áp đánh thủng ($V_{\text{BR}}$)**, xảy ra hiệu ứng thác lũ (**avalanche effect**) làm dòng nghịch tăng vọt rất nhanh.
 
 <!-- RMB
 Phân cực ở Diode tập trung vào khả năng cho phép dòng điện đi qua nó.
@@ -70,13 +70,13 @@ Phân cực ở Diode tập trung vào khả năng cho phép dòng điện đi q
 ### 3.3. Đặc tính V-I và ảnh hưởng của nhiệt độ
 
 - **Vùng phân cực thuận ($V_F, I_F$)**:
-    - Khi $V_F = 0\text{ V} \Rightarrow I_F = 0\text{ A}$.
-    - Khi $V_F$ tăng đến ngưỡng ($0.7\text{ V}$): $I_F$ tăng nhẹ. Khi $V_F > 0.7\text{ V}$: $I_F$ tăng rất nhanh.
-    - Bắt buộc dùng **điện trở giới hạn dòng** ($R_{\text{LIMIT}}$) nối tiếp với diode để tránh dòng thuận quá lớn gây cháy linh kiện.
-    - Do điện áp và dòng điện thay đổi phi tuyến, diode có thể được xem như một **biến trở** có giá trị thay đổi phụ thuộc vào điện áp đặt vào hai đầu của nó.
+  - Khi $V_F = 0\text{ V} \Rightarrow I_F = 0\text{ A}$.
+  - Khi $V_F$ tăng đến ngưỡng ($0.7\text{ V}$): $I_F$ tăng nhẹ. Khi $V_F > 0.7\text{ V}$: $I_F$ tăng rất nhanh.
+  - Bắt buộc dùng **điện trở giới hạn dòng** ($R_{\text{LIMIT}}$) nối tiếp với diode để tránh dòng thuận quá lớn gây cháy linh kiện.
+  - Do điện áp và dòng điện thay đổi phi tuyến, diode có thể được xem như một **biến trở** có giá trị thay đổi phụ thuộc vào điện áp đặt vào hai đầu của nó.
 - **Vùng phân cực nghịch ($V_R, I_R$)**:
-    - Khi $0 < V_{\text{Bias}} < V_{\text{BR}}$, chỉ có dòng rò vô cùng bé (cỡ $\mu\text{A}$, thường xem như $I = 0\text{ A}$).
-    - Giá trị $V_{\text{BR}}$ phụ thuộc vào mức độ pha tạp và được nhà sản xuất quy định. Diode thường không hoạt động bình thường ở vùng này (trừ Diode Zener) và dễ cháy nếu không có điện trở hạn dòng.
+  - Khi $0 < V_{\text{Bias}} < V_{\text{BR}}$, chỉ có dòng rò vô cùng bé (cỡ $\mu\text{A}$, thường xem như $I = 0\text{ A}$).
+  - Giá trị $V_{\text{BR}}$ phụ thuộc vào mức độ pha tạp và được nhà sản xuất quy định. Diode thường không hoạt động bình thường ở vùng này (trừ Diode Zener) và dễ cháy nếu không có điện trở hạn dòng.
 - **Ảnh hưởng của nhiệt độ**: Khi nhiệt độ môi trường tăng ($25^\circ\text{C} + \Delta T$), hiệu điện thế ngưỡng thuận giảm xuống ($0.7\text{ V} - \Delta V$) và dòng rò nghịch tăng lên.
 
 ## 4. Các mô hình của Diode
@@ -93,11 +93,11 @@ Phân cực ở Diode tập trung vào khả năng cho phép dòng điện đi q
 
 - **Mô hình lý tưởng**: Biểu diễn như một công tắc đóng khi phân cực thuận ($V > 0$) và mở khi phân cực nghịch ($V < 0$). Dòng thuận trong mạch có điện trở hạn dòng là $I_F = \frac{V_{\text{BIAS}}}{R_{\text{LIMIT}}}$.
 - **Mô hình thực**: Biểu diễn bằng công tắc nối tiếp nguồn áp ngưỡng $0.7\text{ V}$ khi phân cực thuận:
-    - Nếu $V_{\text{Bias}} < 0.7\text{ V} \Rightarrow V_F = V_{\text{Bias}}$ và $I_F = 0\text{ A}$ (diode khóa).
-    - Nếu $V_{\text{Bias}} \ge 0.7\text{ V} \Rightarrow V_F = 0.7\text{ V}$ và $I_F = \frac{V_{\text{Bias}} - 0.7}{R_{\text{LIMIT}}}$ (diode dẫn).
+  - Nếu $V_{\text{Bias}} < 0.7\text{ V} \Rightarrow V_F = V_{\text{Bias}}$ và $I_F = 0\text{ A}$ (diode khóa).
+  - Nếu $V_{\text{Bias}} \ge 0.7\text{ V} \Rightarrow V_F = 0.7\text{ V}$ và $I_F = \frac{V_{\text{Bias}} - 0.7}{R_{\text{LIMIT}}}$ (diode dẫn).
 - **Mô hình hoàn chỉnh**:
-    - Khi phân cực thuận: Công tắc đóng nối tiếp với nguồn $V_B = 0.7\text{ V}$ và điện trở thuận $r'_d$ (làm nhánh thuận trên đồ thị $I_F - V_F$ có độ dốc).
-    - Khi phân cực nghịch: Công tắc mở mắc song song với điện trở nghịch $r'_R$ lớn (tạo dòng rò nhỏ $I_R$ tăng tuyến tính nhẹ theo $V_R$).
+  - Khi phân cực thuận: Công tắc đóng nối tiếp với nguồn $V_B = 0.7\text{ V}$ và điện trở thuận $r'_d$ (làm nhánh thuận trên đồ thị $I_F - V_F$ có độ dốc).
+  - Khi phân cực nghịch: Công tắc mở mắc song song với điện trở nghịch $r'_R$ lớn (tạo dòng rò nhỏ $I_R$ tăng tuyến tính nhẹ theo $V_R$).
 
 ## 5. Các ứng dụng của Diode
 
@@ -114,29 +114,29 @@ Một **bộ cấp nguồn một chiều cơ bản** (chuyển đổi AC sang DC
 
 - **Mạch chỉnh lưu bán chu kì (Half-wave rectifier)**: Dùng 1 diode mắc nối tiếp với tải $R_L$. Chỉ dẫn ở bán chu kì dương, khóa ở bán chu kì âm.
 - **Mạch chỉnh lưu toàn chu kì (Full-wave rectifier)**: Cho dòng điện chạy qua tải $R_L$ theo cùng một chiều ở cả hai bán chu kì:
-    - Dạng biến áp có điểm giữa (Center-tapped): Dùng 2 diode ($D_1, D_2$).
-    - Dạng mạch cầu (Bridge rectifier): Dùng 4 diode ($D_1, D_2, D_3, D_4$), mỗi bán chu kì có 2 diode dẫn nối tiếp với tải.
+  - Dạng biến áp có điểm giữa (Center-tapped): Dùng 2 diode ($D_1, D_2$).
+  - Dạng mạch cầu (Bridge rectifier): Dùng 4 diode ($D_1, D_2, D_3, D_4$), mỗi bán chu kì có 2 diode dẫn nối tiếp với tải.
 
 ### 5.3. Các thông số cần chú ý của mạch chỉnh lưu
 
 - **Hiệu điện thế trung bình ($V_{\text{AVG}}$)** theo điện áp đỉnh $V_p$:
-    - Chỉnh lưu bán chu kì: $V_{\text{AVG}} = \frac{V_p}{\pi}$
-    - Chỉnh lưu toàn chu kì: $V_{\text{AVG}} = \frac{2 V_p}{\pi}$
+  - Chỉnh lưu bán chu kì: $V_{\text{AVG}} = \frac{V_p}{\pi}$
+  - Chỉnh lưu toàn chu kì: $V_{\text{AVG}} = \frac{2 V_p}{\pi}$
 - **Ảnh hưởng của hiệu điện thế ngưỡng ($0.7\text{ V}$)**:
-    - Chỉnh lưu bán chu kì: $V_{p(\text{out})} = V_{p(\text{in})} - 0.7\text{ V}$
-    - Chỉnh lưu toàn chu kì dùng biến áp điểm giữa (2 diode): $V_{p(\text{out})} = \frac{V_{p(\text{sec})}}{2} - 0.7\text{ V}$
-    - Chỉnh lưu toàn chu kì dùng mạch cầu (qua 2 diode mỗi bán kì): $V_{p(\text{out})} = V_{p(\text{sec})} - 1.4\text{ V}$
-    - Công thức tính sai số tương đối: $\text{Err} = \frac{V_{\text{in}} - V_{\text{out}}}{V_{\text{in}}} \times 100\%$. Khi điện áp đầu vào lớn, ảnh hưởng của điện áp ngưỡng có thể bỏ qua.
+  - Chỉnh lưu bán chu kì: $V_{p(\text{out})} = V_{p(\text{in})} - 0.7\text{ V}$
+  - Chỉnh lưu toàn chu kì dùng biến áp điểm giữa (2 diode): $V_{p(\text{out})} = \frac{V_{p(\text{sec})}}{2} - 0.7\text{ V}$
+  - Chỉnh lưu toàn chu kì dùng mạch cầu (qua 2 diode mỗi bán kì): $V_{p(\text{out})} = V_{p(\text{sec})} - 1.4\text{ V}$
+  - Công thức tính sai số tương đối: $\text{Err} = \frac{V_{\text{in}} - V_{\text{out}}}{V_{\text{in}}} \times 100\%$. Khi điện áp đầu vào lớn, ảnh hưởng của điện áp ngưỡng có thể bỏ qua.
 - **Điện thế nghịch đảo cực đại (PIV - Peak Inverse Voltage)**:
-    - Là điện áp cực đại đặt lên diode khi diode bị phân cực nghịch trong mạch chỉnh lưu.
-    - Quy tắc thiết kế an toàn: Chọn diode có điện áp đánh thủng $V_{\text{BR}}$ **lớn hơn ít nhất 20% PIV**.
+  - Là điện áp cực đại đặt lên diode khi diode bị phân cực nghịch trong mạch chỉnh lưu.
+  - Quy tắc thiết kế an toàn: Chọn diode có điện áp đánh thủng $V_{\text{BR}}$ **lớn hơn ít nhất 20% PIV**.
 
 ### 5.4. Mạch lọc nguồn một chiều và hệ số nhấp nhô
 
 - **Nguyên lý hoạt động (lọc dùng tụ điện $C$ mắc song song $R_L$)**:
-    - Khi $V_{\text{in}}$ tăng đến đỉnh $V_p$, diode dẫn, nạp tụ đến giá trị $V_p - 0.7\text{ V}$ (hoặc $V_{p(\text{sec})} - 1.4\text{ V}$ với cầu diode).
-    - Khi $V_{\text{in}}$ giảm xuống dưới mức điện áp trên tụ, diode khóa; tụ điện xả năng lượng nuôi tải $R_L$, giúp $V_{\text{out}}$ giảm chậm và giữ mức DC cao hơn.
-    - Ở chu kì kế tiếp, khi $V_{\text{in}} > V_{\text{out}} + 0.7\text{ V}$, diode dẫn lại để nạp bù cho tụ.
+  - Khi $V_{\text{in}}$ tăng đến đỉnh $V_p$, diode dẫn, nạp tụ đến giá trị $V_p - 0.7\text{ V}$ (hoặc $V_{p(\text{sec})} - 1.4\text{ V}$ với cầu diode).
+  - Khi $V_{\text{in}}$ giảm xuống dưới mức điện áp trên tụ, diode khóa; tụ điện xả năng lượng nuôi tải $R_L$, giúp $V_{\text{out}}$ giảm chậm và giữ mức DC cao hơn.
+  - Ở chu kì kế tiếp, khi $V_{\text{in}} > V_{\text{out}} + 0.7\text{ V}$, diode dẫn lại để nạp bù cho tụ.
 - **Hệ số nhấp nhô (Ripple factor - $r$)**: Thông số đánh giá chất lượng mạch lọc ($r$ càng thấp thì điện áp DC càng phẳng, càng mượt):
 
   $$r = \frac{V_{r(pp)}}{V_{\text{DC}}}$$
@@ -194,3 +194,8 @@ Một **bộ cấp nguồn một chiều cơ bản** (chuyển đổi AC sang DC
      - b. Tính trị số dòng $I_{RS}$, $I_Z$ và $I_{RL}$. Cho biết diode hoạt động có tốt hay không.
      - c. Khi hở tải $R_L$ thì diode còn hoạt động tốt không.
      - d. Tính công suất tiêu tán trên trở $R_S$ và chọn $R_S$ có công suất định mức bao nhiêu để diode không bị hư.
+
+## Liên kết
+
+- Trước: [[ce124/note/C1-N]]
+- PDF: [Chương 02 - Diode](<../pdf/[DOCS] - Chương 02 - Diode.pdf>)

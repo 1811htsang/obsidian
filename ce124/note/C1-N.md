@@ -13,9 +13,9 @@ Tổng hợp nội dung trọng tâm của môn học **Các thiết bị và m�
 ### Thiết kế mạch và Sơ đồ khối hệ thống điện tử
 
 - **Nguyên lý xử lý tín hiệu**:
-    - Tín hiệu thu từ cảm biến thường rất yếu và dễ bị nhiễu.
-    - Mạch điện tử thực hiện loại bỏ nhiễu và khuếch đại tín hiệu để dễ đọc, xử lý và đưa ra lệnh điều khiển (hiển thị, báo động, đóng/mở module).
-    - Ví dụ minh họa: Mạch điều khiển LED sử dụng cảm biến quang điện trở (LDR), transistor `BC547`, nguồn `9V` và các điện trở `10k`, `1k`.
+  - Tín hiệu thu từ cảm biến thường rất yếu và dễ bị nhiễu.
+  - Mạch điện tử thực hiện loại bỏ nhiễu và khuếch đại tín hiệu để dễ đọc, xử lý và đưa ra lệnh điều khiển (hiển thị, báo động, đóng/mở module).
+  - Ví dụ minh họa: Mạch điều khiển LED sử dụng cảm biến quang điện trở (LDR), transistor `BC547`, nguồn `9V` và các điện trở `10k`, `1k`.
 - **Sơ đồ khối điển hình của hệ thống điện tử**:
   1. **Thông tin phi điện (Non-electrical information)**: Tín hiệu tự nhiên.
   2. **Đầu dò vào (Input Transducer) / Cảm biến**: Chuyển đổi tín hiệu tự nhiên thành tín hiệu điện tử.
@@ -41,27 +41,27 @@ Tổng hợp nội dung trọng tâm của môn học **Các thiết bị và m�
 ### Chi tiết các khái niệm cốt lõi
 
 - **Điện tích**: Tính chất cơ bản, không đổi của một số hạt hạ nguyên tử, đặc trưng cho tương tác điện từ (tạo ra và chịu ảnh hưởng bởi trường điện từ).
-    - Ví dụ: Dòng điện $I = 8\text{ A}$ chạy qua trong $t = 3\text{ phút}$
+  - Ví dụ: Dòng điện $I = 8\text{ A}$ chạy qua trong $t = 3\text{ phút}$
     cho lượng điện tích $Q = 8 \times 180 = 1440\text{ C}$.
 - **Dòng điện một chiều**: Dòng chuyển dời có hướng của các hạt mang điện trong môi trường dẫn điện. Theo quy ước, chiều dòng điện ngược với chiều dịch chuyển của dòng electron (đi từ cực dương sang cực âm ở mạch ngoài).
 - **Điện thế và Hiệu điện thế**:
-    - Điện thế ($V$): Mức độ sức ép tác động lên vật dẫn để tạo ra dòng điện.
-    - Hiệu điện thế ($U_{AB}$): Độ chênh lệch điện thế giữa hai điểm $A$ và $B$.
+  - Điện thế ($V$): Mức độ sức ép tác động lên vật dẫn để tạo ra dòng điện.
+  - Hiệu điện thế ($U_{AB}$): Độ chênh lệch điện thế giữa hai điểm $A$ và $B$.
 - **Công suất**: Công của dòng điện sinh ra trong 1 giây.
-    - Ví dụ: Đoạn mạch có $U_{AB} = 5\text{ V}$, $I_{AB} = 10\text{ mA}$ có công suất $P = 5 \times 0.01 = 0.05\text{ W}$.
+  - Ví dụ: Đoạn mạch có $U_{AB} = 5\text{ V}$, $I_{AB} = 10\text{ mA}$ có công suất $P = 5 \times 0.01 = 0.05\text{ W}$.
 
 ### Kiến thức phân tích mạch điện (DC và AC)
 
 - **Mạch điện một chiều (DC)**: Quá trình tính toán tìm hiệu điện thế và cường độ dòng điện trên mọi linh kiện trong mạch.
 - **Mạch điện xoay chiều (AC)**: Tương tự mạch DC, nhưng tụ điện ($C$) và cuộn cảm ($L$) có thêm đặc tính về pha và phụ thuộc vào tần số dòng điện (biểu diễn bằng trở kháng phức $j\omega L$ và $-j/(\omega C)$).
 - **Các công cụ và phương pháp bắt buộc ghi nhớ**:
-    - Định luật Ohm.
-    - Công thức tương đương mạch nối tiếp và mạch song song.
-    - Định luật Kirchhoff 1 (định luật nút - KCL) và Kirchhoff 2 (định luật
+  - Định luật Ohm.
+  - Công thức tương đương mạch nối tiếp và mạch song song.
+  - Định luật Kirchhoff 1 (định luật nút - KCL) và Kirchhoff 2 (định luật
     vòng - KVL).
-    - Quy tắc chia dòng, chia thế.
-    - Phương pháp thế nút, dòng mắt lưới.
-    - Định lý tương đương Thevenin và Norton.
+  - Quy tắc chia dòng, chia thế.
+  - Phương pháp thế nút, dòng mắt lưới.
+  - Định lý tương đương Thevenin và Norton.
 
 ## Hệ thống bài tập ôn tập
 
@@ -91,4 +91,5 @@ Tổng hợp nội dung trọng tâm của môn học **Các thiết bị và m�
 ## Liên kết
 
 - Các công cụ và phương pháp: [[Kirchhoff]] · [[Quy tắc chia dòng áp]] · [[Phương pháp thế nút]] · [[Phương pháp dòng mắt lưới]] · [[Định lý tương đương]]
-- PDF: [[[DOCS] - Chương 01 - Đại cương và các linh kiện điện tử cơ bản.pdf]]
+- PDF: [Chương 01 - Đại cương và các linh kiện điện tử cơ bản](<../pdf/[DOCS] - Chương 01 - Đại cương và các linh kiện điện tử cơ bản.pdf>)
+- Tiếp theo: [[ce124/note/C2-N]]

@@ -1,5 +1,7 @@
 # Tổng hợp kiến thức cần ghi nhớ: Chương 2 - Tổ chức Hệ thống nhúng (C2.pdf)
 
+> Trước: [[ce224/note/C1-N]] · Tiếp theo: [[ce224/note/C3-N]] · PDF: [C2.pdf](../pdf/C2.pdf)
+
 ## 1. Kiến trúc Hệ thống Bus (System Bus)
 
 - Khái niệm Hệ thống Bus: CPU, bộ nhớ và các thiết bị ngoại vi nối chung vào một bus liên kết. Tại mỗi thời điểm, |CRITICAL| > chỉ có một thiết bị được phép phát dữ liệu lên bus.
