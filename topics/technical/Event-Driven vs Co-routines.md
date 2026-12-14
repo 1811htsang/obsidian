@@ -8,6 +8,8 @@ tags:
 
 # Event-Driven vs. Co-routines: Why Co-routines Are Rejected Globally While `proto` (`subframe`) Is Accepted for Non-FSM/TSM Tasks
 
+> See also: [[Coroutine Placement - Idle Hook vs Non-FSM Task]] (where a `proto` sequence should run, and its blind spots)
+
 ## 1. Architectural Distinction: Event-Driven vs. Co-routines
 
 Although both paradigms avoid allocating heavy independent stacks for simple sequential steps, they represent fundamentally different control-flow models:
