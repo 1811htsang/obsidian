@@ -34,3 +34,5 @@ Cả hai phương pháp hoàn toàn áp dụng được cho mạch xoay chiều 
 ## Liên kết
 
 - Phương pháp so sánh: [[Phương pháp thế nút]] · [[Phương pháp dòng mắt lưới]]
+- Nền tảng định luật: [[Kirchhoff]]
+- Tổng quan: [[Phân tích Mạch điện - Tổng quan]]

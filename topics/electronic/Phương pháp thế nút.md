@@ -6,6 +6,8 @@ tags:
 
 # Phương pháp Thế Nút (Node Voltage Method)
 
+> Thuộc: [[Phân tích Mạch điện - Tổng quan]] · Liên quan: [[Kirchhoff]] · [[Phương pháp dòng mắt lưới]] · [[So sánh dòng mắt lưới và thế nút]] · [[Định lý tương đương]]
+
 ## Nguyên lý cơ bản của phương pháp thế nút
 
 - **Cơ sở lý thuyết**: Kết hợp **định luật Kirchhoff 1 (KCL)** và **định luật Ohm**.

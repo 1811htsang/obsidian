@@ -6,6 +6,8 @@ tags:
 
 # Quy tắc Chia Thế và Quy tắc Chia Dòng
 
+> Thuộc: [[Phân tích Mạch điện - Tổng quan]] · Liên quan: [[Kirchhoff]] (suy ra từ định luật Ohm và Kirchhoff) · [[Định lý tương đương]]
+
 Quy tắc chia thế và chia dòng là hai công cụ tính nhanh được suy ra trực tiếp từ định luật Ohm và định luật Kirchhoff. Chúng giúp xác định nhanh điện áp trên các phần tử mắc nối tiếp và dòng điện qua các nhánh mắc song song.
 
 ## 1. Quy tắc chia thế (Voltage Divider Rule)

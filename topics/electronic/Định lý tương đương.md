@@ -7,6 +7,8 @@ tags:
 
 # Định lý Tương đương Thevenin và Norton
 
+> Thuộc: [[Phân tích Mạch điện - Tổng quan]] · Liên quan: [[Kirchhoff]] · [[Phương pháp thế nút]] · [[Phương pháp dòng mắt lưới]] · [[Quy tắc chia dòng áp]]
+
 Định lý Thevenin và định lý Norton là hai công cụ cực kỳ mạnh mẽ giúp đơn giản hóa một mạch điện tuyến tính phức tạp (chỉ xét tại hai đầu cực $A, B$) thành một mạch tương đương chỉ gồm **1 nguồn** và **1 điện trở**. Điều này đặc biệt hữu ích khi cần khảo sát sự thay đổi của tải $R_L$ hoặc phân cực cho linh kiện bán dẫn (Diode, BJT, FET).
 
 ## 1. Định lý Thevenin
@@ -15,8 +17,8 @@ tags:
 
 - **Phát biểu**: Bất kỳ mạch điện tuyến tính một cửa (có hai đầu cực $A$ và $B$) nào cũng có thể được thay thế bằng một **nguồn áp lý tưởng $V_{\text{th}}$** mắc **nối tiếp** với một **điện trở tương đương $R_{\text{th}}$**.
 - **Thông số mô hình**:
-    - $V_{\text{th}}$ (hoặc $E_{\text{th}}$): Điện áp hở mạch đo tại hai đầu $A, B$ khi đã tháo bỏ tải ($V_{\text{th}} = V_{AB,\text{hở}}$).
-    - $R_{\text{th}}$: Điện trở tương đương nhìn từ hai đầu $A, B$ sau khi đã triệt tiêu toàn bộ các nguồn độc lập trong mạch.
+  - $V_{\text{th}}$ (hoặc $E_{\text{th}}$): Điện áp hở mạch đo tại hai đầu $A, B$ khi đã tháo bỏ tải ($V_{\text{th}} = V_{AB,\text{hở}}$).
+  - $R_{\text{th}}$: Điện trở tương đương nhìn từ hai đầu $A, B$ sau khi đã triệt tiêu toàn bộ các nguồn độc lập trong mạch.
 
 ### 1.2. Quy trình tìm mạch tương đương Thevenin
 
@@ -33,8 +35,8 @@ tags:
 
 - **Phát biểu**: Bất kỳ mạch điện tuyến tính một cửa nào tại hai đầu cực $A, B$ cũng có thể được thay thế bằng một **nguồn dòng lý tưởng $I_{\text{N}}$** mắc **song song** với một **điện trở tương đương $R_{\text{N}}$**.
 - **Thông số mô hình**:
-    - $I_{\text{N}}$: Dòng điện ngắn mạch chạy từ cực $A$ sang cực $B$ khi nối tắt trực tiếp hai cực $A, B$ ($I_{\text{N}} = I_{\text{sc}}$).
-    - $R_{\text{N}}$: Điện trở tương đương nhìn từ hai đầu $A, B$ khi triệt tiêu các nguồn độc lập (giá trị bằng đúng $R_{\text{th}}$).
+  - $I_{\text{N}}$: Dòng điện ngắn mạch chạy từ cực $A$ sang cực $B$ khi nối tắt trực tiếp hai cực $A, B$ ($I_{\text{N}} = I_{\text{sc}}$).
+  - $R_{\text{N}}$: Điện trở tương đương nhìn từ hai đầu $A, B$ khi triệt tiêu các nguồn độc lập (giá trị bằng đúng $R_{\text{th}}$).
 
 ### 2.2. Quy trình tìm mạch tương đương Norton
 
@@ -86,8 +88,8 @@ Tìm mạch tương đương Thevenin và Norton tại hai đầu $A, B$ của m
 ### 4.2. Cách 2 - Suy ra và kiểm tra bằng mạch Norton
 
 - Từ kết quả Thevenin, suy ra mạch tương đương Norton gồm:
-    - $R_{\text{N}} = R_{\text{th}} = 2\ \Omega$
-    - $I_{\text{N}} = \frac{V_{\text{th}}}{R_{\text{th}}} = \frac{30}{2} = 15\text{ A}$ (hướng từ $B$ lên $A$).
+  - $R_{\text{N}} = R_{\text{th}} = 2\ \Omega$
+  - $I_{\text{N}} = \frac{V_{\text{th}}}{R_{\text{th}}} = \frac{30}{2} = 15\text{ A}$ (hướng từ $B$ lên $A$).
 - **Kiểm tra chéo bằng cách nối tắt $A$ xuống $B$**: Khi nối $A$ xuống đất $B$ ($V_A = 0\text{ V}$), dòng điện từ nhánh trái đổ về $A$ là $\frac{36}{3} = 12\text{ A}$, dòng từ nhánh phải đổ về $A$ là $\frac{18}{6} = 3\text{ A}$. Tổng dòng ngắn mạch chạy từ $A$ sang $B$ là $I_{\text{N}} = 12 + 3 = 15\text{ A}$ (khớp hoàn toàn).
 
 ## 5. Tổng hợp và Mở rộng kiến thức ôn tập

@@ -6,6 +6,8 @@ tags:
 
 # Định luật Kirchhoff 1 (KCL) và Kirchhoff 2 (KVL)
 
+> Thuộc: [[Phân tích Mạch điện - Tổng quan]] · Liên quan: [[Phương pháp thế nút]] · [[Phương pháp dòng mắt lưới]] · [[Quy tắc chia dòng áp]] · [[Định lý tương đương]]
+
 Hai định luật Kirchhoff là công cụ nền tảng trong phân tích mạch điện một chiều (DC) và xoay chiều (AC), giúp xác định dòng điện và điện áp trên mọi nhánh của mạch điện phức tạp.
 
 ## 1. Các khái niệm cơ bản trong mạch điện

@@ -6,6 +6,8 @@ tags:
 
 # Phương pháp Dòng Mắt Lưới (Mesh Current Method)
 
+> Thuộc: [[Phân tích Mạch điện - Tổng quan]] · Liên quan: [[Kirchhoff]] · [[Phương pháp thế nút]] · [[So sánh dòng mắt lưới và thế nút]]
+
 ## Nguyên lý cơ bản của phương pháp dòng mắt lưới
 
 - **Cơ sở lý thuyết**: Kết hợp **định luật Kirchhoff 2 (KVL)** và **định luật Ohm**.
