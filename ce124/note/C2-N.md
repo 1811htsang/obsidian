@@ -197,5 +197,5 @@ Một **bộ cấp nguồn một chiều cơ bản** (chuyển đổi AC sang DC
 
 ## Liên kết
 
-- Trước: [[ce124/note/C1-N]]
+- Trước: [[ce124/note/C1-N]] · Tiếp theo: [[ce124/note/C3-N]]
 - PDF: [Chương 02 - Diode](<../pdf/[DOCS] - Chương 02 - Diode.pdf>)
