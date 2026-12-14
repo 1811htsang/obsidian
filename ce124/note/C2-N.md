@@ -65,6 +65,8 @@ Tổng hợp các kiến thức cốt lõi về vật liệu bán dẫn, chuyể
 
 <!-- RMB
 Phân cực ở Diode tập trung vào khả năng cho phép dòng điện đi qua nó.
+
+Khi làm bài, cần nhớ trừ đi điện áp ngưỡng $V_B$ (0.7 V với Si) để tính dòng điện thực tế đi qua diode.
 -->
 
 ### 3.3. Đặc tính V-I và ảnh hưởng của nhiệt độ

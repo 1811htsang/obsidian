@@ -48,6 +48,16 @@ Cho mạch gồm 3 điện trở $R_1 = 2\ \Omega$, $R_2 = 4\ \Omega$ và $R_3 =
 
 Trong các mạch cảm biến (như mạch điều khiển LED dùng quang điện trở LDR), cầu phân áp nối tiếp được dùng để chuyển đổi sự thay đổi điện trở của cảm biến thành sự thay đổi điện áp nhằm kích hoạt chân Base của transistor.
 
+### 1.4. Lấy điện áp ra so với GND
+
+Khi $R_1$ nối với nguồn và $R_2$ nối xuống GND, ngõ ra lấy tại nút giữa so với GND:
+
+$$U_{\text{ra}} = U_{\text{vào}} \cdot \frac{R_2}{R_1 + R_2}$$
+
+- Tử số là $R_2$ (điện trở nối GND), nên tăng $R_2$ làm $U_{\text{ra}}$ tăng. Nếu đảo vị trí để $R_1$ nối GND và lấy áp trên $R_1$, tử số sẽ là $R_1$.
+- Cả hai điện trở đều ảnh hưởng đến $U_{\text{ra}}$: $R_1$ nằm ở mẫu số và quyết định dòng chạy qua toàn mạch.
+- Nếu đo hiệu điện thế giữa hai đầu một điện trở bất kỳ (thay vì so với GND chung), ta vẫn thu được sụt áp trên chính điện trở đó, dù nó có nối GND hay không.
+
 ## 2. Quy tắc chia dòng (Current Divider Rule)
 
 ### 2.1. Điều kiện áp dụng và công thức chia dòng
@@ -70,9 +80,9 @@ Trong các mạch cảm biến (như mạch điều khiển LED dùng quang đi�
 ### 2.2. Ví dụ minh họa quy tắc chia dòng
 
 - **Ví dụ 1 (Mạch 2 nhánh song song)**: Tổng dòng $I = 12\text{ A}$ đi vào hai điện trở mắc song song $R_1 = 4\ \Omega$ và $R_2 = 8\ \Omega$.
-    - $I_1 = 12 \cdot \frac{8}{4 + 8} = 8\text{ A}$
-    - $I_2 = 12 \cdot \frac{4}{4 + 8} = 4\text{ A}$
-    - Kiểm tra theo KCL: $I_1 + I_2 = 8 + 4 = 12\text{ A}$ (đúng).
+  - $I_1 = 12 \cdot \frac{8}{4 + 8} = 8\text{ A}$
+  - $I_2 = 12 \cdot \frac{4}{4 + 8} = 4\text{ A}$
+  - Kiểm tra theo KCL: $I_1 + I_2 = 8 + 4 = 12\text{ A}$ (đúng).
 
 - **Ví dụ 2 (Mạch 3 nhánh song song)**: Tổng dòng $I = 12\text{ A}$ đi vào ba điện trở song song $R_1 = 2\ \Omega$, $R_2 = 3\ \Omega$, $R_3 = 6\ \Omega$.
   1. Tính $R_{\text{tđ}}$:

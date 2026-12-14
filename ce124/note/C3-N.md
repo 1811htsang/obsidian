@@ -80,6 +80,17 @@ Tổng hợp đầy đủ kiến thức cốt lõi của Chương 3 về cấu t
   - Xác định vùng trạng thái làm việc của BJT (tác động, bão hòa, ngưng) và đánh giá tính tuyến tính của mạch khuếch đại.
   - Thiết kế mạch theo điểm $Q$ mong muốn (lưu ý: khi $R_C$ tăng thì điểm $N$ hạ thấp, đường tải thoải hơn; khi $V_{CC}$ giảm thì đường tải tịnh tiến song song vào trong).
 
+Mẹo ghi nhớ cách phân tích đồ thị:
+
+- Trục tung là dòng ngõ ra.
+- Trục hoành là điện áp ngõ ra.
+- Họ đường cong là dòng ngõ vào.
+- Đường tải DC là hàm số tương quan giữa trục tung và trục hoành.
+
+> Trong đề thi, nếu gặp các câu hỏi về giá trị Rc hay bất kỳ thành phần nào trong mạch nhưng không nói rõ context thì nên ưu tiên xác định giá trị tại điểm tĩnh Q.
+
+Set thông tin về điểm tĩnh Q được xác định bởi các thông số: $V_{CEQ}, I_{CQ}, I_{BQ}, I_{EQ}$.
+
 ### 3.2. Ảnh hưởng của vị trí điểm Q và hiện tượng méo tín hiệu
 
 Để mạch khuếch đại hoạt động tuyến tính (tín hiệu ra cùng dạng hình sin, chỉ đảo pha so với ngõ vào), BJT phải làm việc hoàn toàn trong vùng **Linear**:
