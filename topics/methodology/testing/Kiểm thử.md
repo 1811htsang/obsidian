@@ -1,6 +1,7 @@
 ---
 tags:
   - testing
+  - methodology
 ---
 
 # Định nghĩa

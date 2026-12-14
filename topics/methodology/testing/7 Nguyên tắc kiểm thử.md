@@ -1,4 +1,12 @@
+---
+tags:
+  - methodology
+  - testing
+---
+
 # Giới thiệu
+
+> Thuộc: [[Kiểm thử]] · Ánh xạ sang thiết kế quy định: [[Nguyên tắc thiết kế chính sách]]
 
 Trong giáo trình ISTQB Foundation Level (CTFL), 7 nguyên tắc kiểm thử cốt lõi định hướng cách lập kế hoạch, thiết kế và thực thi kiểm thử nhằm giảm rủi ro phần mềm thay vì cố chứng minh hệ thống "hoàn hảo 100%".
 
