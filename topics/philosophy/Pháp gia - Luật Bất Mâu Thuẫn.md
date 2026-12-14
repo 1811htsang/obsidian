@@ -35,3 +35,5 @@ Nếu không có thứ bậc ưu tiên, khi hai nguyên tắc va chạm, hệ th
 - Cạm bẫy liên quan: [[Rủi ro hệ thống và Nguyên tắc phòng ngừa]] (độc tài nội tâm, mất cân bằng ngân sách)
 - Tầng tương ứng: [[Kiến trúc Vận hành Đa tầng]] (Tầng Quy tắc)
 - Minh chứng tha hóa khi thiếu kỷ luật nhất quán: [[Case Study - Chuyển giao Quyền lực và Tha hóa Kỹ trị]]
+- Khái niệm nền: [[Thể chế - Hiến pháp]]
+- Ứng dụng khi soạn quy định: [[Nguyên tắc thiết kế chính sách]]

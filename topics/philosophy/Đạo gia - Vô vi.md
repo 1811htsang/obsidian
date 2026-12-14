@@ -22,3 +22,5 @@ tags:
 - Tầng tương ứng: [[Kiến trúc Vận hành Đa tầng]] (Tầng Điều tiết)
 - Hệ hình đối trọng: [[Pháp gia - Pháp Thuật Thế]]
 - Rủi ro liên quan: [[Rủi ro hệ thống và Nguyên tắc phòng ngừa]] (độc tài nội tâm)
+- Giao thoa với tự do cá nhân: [[Pháp quyền hiện đại - Quyền tự do mặc định]]
+- Ứng dụng: [[Nguyên tắc Phòng ngừa Tha hóa Cá nhân]] (chỉnh đốn định kỳ)

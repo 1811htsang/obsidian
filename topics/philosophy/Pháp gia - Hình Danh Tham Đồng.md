@@ -35,3 +35,5 @@ Nguồn gốc: kế thừa từ Danh gia và Hoàng-Lão, được Hàn Phi Tử
 - Nguyên tắc đi cùng: [[Pháp gia - Luật Bất Mâu Thuẫn]]
 - Tầng tương ứng: [[Kiến trúc Vận hành Đa tầng]] (Tầng Quy tắc)
 - Khái niệm nền: [[Thể chế - Hiến pháp]]
+- Tầng thực thi: [[Năng lực thực thi và Phòng vệ]]
+- Ứng dụng khi soạn quy định: [[Nguyên tắc thiết kế chính sách]]

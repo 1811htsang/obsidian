@@ -33,3 +33,4 @@ Mục đích là loại bỏ sự tùy hứng.
 - Tầng tương ứng: [[Kiến trúc Vận hành Đa tầng]] (Tầng Quy tắc)
 - Hệ hình đối trọng: [[Nho gia - Đức trị]] · [[Đạo gia - Vô vi]]
 - Thành tố liên quan: [[Năng lực thực thi và Phòng vệ]]
+- Phân biệt thuật ngữ: [[Pháp quyền hiện đại - Quyền tự do mặc định]]
