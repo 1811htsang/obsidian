@@ -6,7 +6,7 @@ tags:
 
 # Giải thích cơ chế Khuếch đại đảo trong mạch Phát chung (EC)
 
-> Thuộc: [[ce124/note/C3-N]] · Liên quan: [[topics/electronic/Kirchhoff]] · [[topics/electronic/Khuếch đại cùng pha trong mạch Cực nền chung]] · [[topics/electronic/Quy tắc xác định cực chung, vào và ra của BJT]]
+> Thuộc: [[ce124/note/C3-N]] · Liên quan: [[topics/electronic/Kirchhoff]] · [[topics/electronic/Khuếch đại cùng pha trong mạch Cực nền chung]] · [[topics/electronic/Quy tắc xác định cực chung, vào và ra của BJT]] · [[topics/electronic/Khuếch đại cực thu chung (CC)]]
 
 Nhiều người học dễ cảm thấy mâu thuẫn khi mới tiếp cận mạch khuếch đại cực phát chung (Common-Emitter - EC): trong BJT loại NPN, cực E là nơi phát electron cung cấp cho cực B để tràn sang cực C, đồng thời dòng điện quay về cực E khép kín mạch. Vậy tại sao khi tín hiệu vào tăng lên (cực E phát nhiều electron hơn) thì điện áp đầu ra lại **giảm xuống** (hiệu quả **khuếch đại đảo pha**)?
 

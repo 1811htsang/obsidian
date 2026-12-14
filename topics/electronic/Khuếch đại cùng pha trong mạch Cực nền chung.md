@@ -6,7 +6,7 @@ tags:
 
 # Khuếch đại cùng pha trong mạch Cực nền chung (CB)
 
-> Thuộc: [[ce124/note/C3-N]] · Liên quan: [[topics/electronic/Khuếch đại đảo trong mạch Cực phát chung]] · [[topics/electronic/Phân cực DC và tín hiệu AC trong mạch Cực nền chung]] · [[topics/electronic/Quy tắc xác định cực chung, vào và ra của BJT]]
+> Thuộc: [[ce124/note/C3-N]] · Liên quan: [[topics/electronic/Khuếch đại đảo trong mạch Cực phát chung]] · [[topics/electronic/Phân cực DC và tín hiệu AC trong mạch Cực nền chung]] · [[topics/electronic/Quy tắc xác định cực chung, vào và ra của BJT]] · [[topics/electronic/Khuếch đại cực thu chung (CC)]]
 
 Mạch cực nền chung (Common-Base - CB) có tín hiệu vào ở cực **Emitter**, tín hiệu ra ở cực **Collector** và cực **Base** nối chung. Kết quả là ngõ ra **cùng pha** với ngõ vào, khác với mạch EC (ngược pha). Để hiểu đúng, cần nắm hai điểm về mối quan hệ giữa các dòng điện và chiều tác động của $U_{\text{in}}$.
 

@@ -7,7 +7,7 @@ tags:
 
 # Quy tắc xác định cực chung, ngõ vào và ngõ ra của BJT
 
-> Thuộc: [[ce124/note/C3-N]] · Liên quan: [[topics/electronic/Khuếch đại đảo trong mạch Cực phát chung]] · [[topics/electronic/Khuếch đại cùng pha trong mạch Cực nền chung]] · [[topics/electronic/Phân cực DC và tín hiệu AC trong mạch Cực nền chung]]
+> Thuộc: [[ce124/note/C3-N]] · Liên quan: [[topics/electronic/Khuếch đại đảo trong mạch Cực phát chung]] · [[topics/electronic/Khuếch đại cùng pha trong mạch Cực nền chung]] · [[topics/electronic/Phân cực DC và tín hiệu AC trong mạch Cực nền chung]] · [[topics/electronic/Khuếch đại cực thu chung (CC)]]
 
 Khi gặp một mạch BJT, cách nhanh nhất để xác định kiểu mắc là tìm **cực chung** trước. Hai cực còn lại sẽ là ngõ vào và ngõ ra, và hai quy tắc về cực C, cực B giúp xác định chính xác chân nào làm vào, chân nào làm ra.
 
