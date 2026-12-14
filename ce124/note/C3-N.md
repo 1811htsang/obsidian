@@ -1,7 +1,7 @@
 # Chương 3 - Linh kiện bán dẫn 2 (Transistor BJT)
 
 > Trước: [[ce124/note/C2-N]] · Tiếp theo: Chương 04 Transistor tt (chưa có note) · PDF: [Chương 03 - Transistor](<../pdf/[DOCS] - Chương 03 - Transistor.pdf>)
-> Liên quan: [[ce124/note/C2-N]] (mối nối P-N của Diode là nền cho mối nối B-E và B-C của BJT) · [[ce124/note/C1-N]] (phân tích DC và định lý Thevenin)
+> Liên quan: [[ce124/note/C2-N]] (mối nối P-N của Diode là nền cho mối nối B-E và B-C của BJT) · [[ce124/note/C1-N]] (phân tích DC và định lý Thevenin) · [[topics/electronic/Khuếch đại đảo trong mạch Cực phát chung]] (giải thích chi tiết cơ chế đảo pha của mạch CE) · [[topics/electronic/Khuếch đại cùng pha trong mạch Cực nền chung]] (cơ chế cùng pha của mạch CB) · [[topics/electronic/Phân cực DC và tín hiệu AC trong mạch Cực nền chung]] (vai trò phân cực DC và tụ liên lạc của mạch CB) · [[topics/electronic/Quy tắc xác định cực chung, vào và ra của BJT]] (cực chung, vị trí vào/ra của 3 kiểu mắc BJT)
 
 Tổng hợp đầy đủ kiến thức cốt lõi của Chương 3 về cấu tạo, nguyên lý hoạt động, các vùng trạng thái, đường thẳng lấy điện, 4 kiểu phân cực DC, chuyển mạch và phân tích tín hiệu nhỏ (AC) cho mạch khuếch đại dùng Transistor lưỡng cực (BJT).
 
@@ -137,7 +137,7 @@ Tổng hợp đầy đủ kiến thức cốt lõi của Chương 3 về cấu t
 
 - **Tác dụng của tụ liên lạc ($C_1, C_2$)**: Được chọn có dung kháng rất nhỏ tại tần số tín hiệu để xem như nối tắt với tín hiệu xoay chiều (AC) và hở mạch với dòng một chiều (DC) $\rightarrow$ **cho thành phần AC đi qua và ngăn thành phần phân cực DC** không làm sai lệch điểm $Q$.
 - **Tụ thoát cực phát ($C_E$)**: Mắc song song với $R_E$ để nối tắt $R_E$ xuống mass ở chế độ AC, giúp tăng mạnh độ lợi điện áp $A_V$.
-- **Cơ chế khuếch đại đảo pha (mạch CE)**: Khi $V_{\text{in}}(t)$ tăng $\rightarrow V_B(t) = V_B + V_{\text{in}}(t)$ tăng $\rightarrow I_B$ tăng $\rightarrow I_C$ tăng $\rightarrow V_C(t) = V_{CC} - R_C i_C(t)$ giảm. Do đó, **$V_{\text{out}}(t)$ ngược pha với $V_{\text{in}}(t)$**.
+- **Cơ chế khuếch đại đảo pha (mạch CE)**: Khi $V_{\text{in}}(t)$ tăng $\rightarrow V_B(t) = V_B + V_{\text{in}}(t)$ tăng $\rightarrow I_B$ tăng $\rightarrow I_C$ tăng $\rightarrow V_C(t) = V_{CC} - R_C i_C(t)$ giảm. Do đó, **$V_{\text{out}}(t)$ ngược pha với $V_{\text{in}}(t)$**. Xem chi tiết tại [[topics/electronic/Khuếch đại đảo trong mạch Cực phát chung]]; so sánh với mạch CB (cùng pha) tại [[topics/electronic/Khuếch đại cùng pha trong mạch Cực nền chung]].
 
 ### 5.3. Mô hình tương đương tín hiệu nhỏ và thông số h
 
