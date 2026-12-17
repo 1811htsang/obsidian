@@ -1,10 +1,10 @@
 ﻿Name,Blocked by,Blocking,Date,Note,Tags,Urgency
-CE224 - Project,"CE201 - M5, CE201 - CE224 - Model training completion","CE201 - M3, Report Finalize, Planning restriction for Final Exam",2026-11-26 → 2026-12-17,,CE224,Critical
-CE201 - M3,"CE224 - Project, CE201 - M3 submit",CE201 - M4,2026-11-29,,CE201,Deprecated
+Project,"CE201 - M5, CE201 - CE224 - Model training completion","CE201 - M3, Report Finalize, Planning restriction for Final Exam",2026-11-26 → 2026-12-17,,CE224,Deprecated
+CE201 - M3,"Project, CE201 - M3 submit",CE201 - M4,2026-11-29,,CE201,Deprecated
 CE201 - M4,"CE201 - M3, CE224 - CE201 - uEDP implementation",CE201 - M5,2026-11-29 → 2026-12-06,,CE201,Deprecated
-CE201 - M5,"CE201 - M4, CE201 - CE224 - Model training completion, Buy screw, uEDP integration, M5 Documentation","CE224 - Project, Report Finalize",2026-12-03 → 2026-12-17,,CE201,Medium
+CE201 - M5,"CE201 - M4, CE201 - CE224 - Model training completion, Buy screw, uEDP integration, M5 Documentation","Project, Report Finalize",2026-12-03 → 2026-12-17,,CE201,Critical
 CE224 - Lab 3,,,2026-11-29,,CE224,Deprecated
-CE201 - CE224 - Model training completion,,"CE224 - Project, CE201 - M5",2026-11-29 → 2026-12-10,,"CE224, CE201",High
+CE201 - CE224 - Model training completion,,"Project, CE201 - M5",2026-11-29 → 2026-12-10,,"CE224, CE201",Deprecated
 CE224 - CE201 - uEDP implementation,"CE224 - CE201 - I2S implementation config, CE224 - CE201 - Yd propose review",CE201 - M4,2026-11-29 → 2026-12-03,Đã hoàn thành,"CE224, CE201",Deprecated
 CE201 - M3 submit,,CE201 - M3,2026-11-29,,CE201,Deprecated
 CE224 - CE201 - Yd propose review,,"CE224 - CE201 - I2S implementation config, CE224 - CE201 - uEDP implementation",2026-11-29,,"CE224, CE201",Deprecated
@@ -23,10 +23,20 @@ Buy screw,,CE201 - M5,2026-12-12,,"CE201, CE224",Deprecated
 uEDP integration,,CE201 - M5,2026-12-13 → 2026-12-14,,"CE201, CE224",High
 SDMMC conversion,,,2026-12-14,,"CE201, CE224",Deprecated
 Update new methodolgy section,,,2026-12-14 → 2026-12-15,,Obsidian,Deprecated
-M5 Documentation,,CE201 - M5,2026-12-14 → 2026-12-16,,CE201,High
+M5 Documentation,,CE201 - M5,2026-12-14 → 2026-12-16,,CE201,Deprecated
 Course registration,,,2027-01-11,,DKHP,Low
-BHYT modification,,,2026-12-16 → 2026-12-18,,,Critical
-Documentation preparation,,,2026-12-16 → 2026-12-18,,,Critical
-Report Finalize,"CE224 - Project, CE201 - M5",,2026-12-16,,"CE201, CE224",Critical
-Planning restriction for Final Exam,CE224 - Project,,2026-12-17 → 2026-12-18,,,Critical
-Planning restriction for CE124 project,,,2026-12-17 → 2026-12-18,,CE124,High
+BHYT modification,,Documentation preparation,2026-12-16 → 2026-12-18,,Adecco,Deprecated
+Documentation preparation,BHYT modification,,2026-12-16 → 2026-12-18,"Adding 3x4 Photocard, Get transcript",Adecco,Medium
+Report Finalize,"Project, CE201 - M5",,2026-12-17 → 2026-12-19,,"CE201, CE224",Critical
+Planning restriction for Final Exam,Project,"Final Exam CE224, Final Exam CE437, Final Exam CE124",2026-12-17 → 2026-12-18,,Plan,Critical
+Planning restriction for CE124 project,,"Final Project Report CE124, BJT selection",2026-12-17 → 2026-12-18,,CE124,High
+Lab completion,Plan restriction for CE437 Lab,,2026-12-17 → 2026-12-24,,CE437,Medium
+Project tuning,Plan restriction for CE437 Lab,,2026-12-18 → 2026-12-19,,CE437,High
+Final Exam CE224,Planning restriction for Final Exam,,2027-01-04,,CE224,Critical
+Final Exam CE437,Planning restriction for Final Exam,,2027-01-07,,CE437,Critical
+Final Exam CE124,Planning restriction for Final Exam,,2027-01-15,,CE124,Critical
+Final Project Report CE124,Planning restriction for CE124 project,,2027-01-18,,CE124,Critical
+BJT selection,Planning restriction for CE124 project,,2026-12-17,2N3904,CE124,Low
+Plan restriction for CE437 Lab,,Lab completion,2026-12-17 → 2026-12-19,,,Critical
+Final CE437 Project Report,"Planning restriction for CE437 project, Project tuning",,2026-12-28,,CE437,Critical
+Planning restriction for CE437 project,,Final CE437 Project Report,2026-12-17,,CE437,High
