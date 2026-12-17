@@ -172,13 +172,14 @@
       "environment": [],
       "executable": "powershell",
       "followTheme": true,
-      "name": "",
+      "name": "Powershell",
       "platforms": {
-        "win32": true
+        "win32": true,
+        "darwin": false,
+        "linux": true
       },
-      "preset": "powershellIntegrated",
       "pythonExecutable": "",
-      "restoreHistory": false,
+      "restoreHistory": true,
       "rightClickAction": "copyPaste",
       "successExitCodes": [
         "0",
@@ -189,7 +190,8 @@
         "documentOverride": null
       },
       "type": "integrated",
-      "win32Backend": "conpty"
+      "win32Backend": "conpty",
+      "preset": "powershellIntegrated"
     }
   },
   "defaultProfile": null,
