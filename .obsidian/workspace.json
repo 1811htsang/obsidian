@@ -35,24 +35,14 @@
             "id": "bb0dfb6680b85453",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "topics/electronic/So sánh dòng mắt lưới và thế nút.md",
-                "mode": "source",
-                "source": true,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
+                "aFile": "topics/electronic/So sánh dòng mắt lưới và thế nút.md",
+                "bFile": "topics/electronic/So sánh dòng mắt lưới và thế nút.md",
+                "aRef": ""
               },
-              "icon": "lucide-file",
-              "title": "So sánh dòng mắt lưới và thế nút"
+              "icon": "diff",
+              "title": "Diff: So sánh dòng mắt lưới và thế nút  (Working Tree)"
             }
           },
           {
@@ -65,7 +55,8 @@
               "title": "Graph view"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -251,8 +242,8 @@
             "state": {
               "type": "git-history-view",
               "state": {},
-              "icon": "history",
-              "title": "History"
+              "icon": "lucide-ghost",
+              "title": "git-history-view"
             }
           }
         ],
@@ -264,23 +255,25 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-git:Open Git source control": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "audio-recorder:Start/stop recording": false,
+      "obsidian-git:Open Git source control": false,
       "terminal:Open terminal": false,
       "templater-obsidian:Templater": false,
       "cmdr:Web viewer": false
     }
   },
-  "active": "8c2a663e22a380df",
+  "active": "bb0dfb6680b85453",
   "lastOpenFiles": [
-    "topics/electronic/Quy tắc chia dòng áp.md",
-    "ce124/note/C2-N.md",
-    "ce124/note/C1-N.md",
     "topics/electronic/So sánh dòng mắt lưới và thế nút.md",
+    "ce437/pdf/[DOCS] - CE437_CK1_2024_2025.pdf",
+    "ce437/pdf/[DOCS] - CE437_CK1_2023_2024.pdf",
+    "ce124/note/C2-N.md",
+    "topics/electronic/Quy tắc chia dòng áp.md",
+    "ce124/note/C1-N.md",
     "topics/electronic/Định lý tương đương.md",
     "topics/electronic/Phương pháp thế nút.md",
     "topics/electronic/Phương pháp dòng mắt lưới.md",
@@ -295,8 +288,6 @@
     "file:C:/Users/ADMIN/Downloads/[DOCS] - Báo cáo Tiến độ Mốc M4.pdf",
     "ce124/pdf/[DOCS] - CE124_CK2_2024_2025.pdf",
     "ce124/pdf/[DOCS] - CE124_CK2_2024_2025.pdf.crdownload",
-    "ce124/note",
-    "ce124/pdf",
     "topics/methodology/testing/7 Nguyên tắc kiểm thử.md",
     "topics/politize/Đặt vấn đề và Phạm vi.md",
     "topics/philosophy/Pháp gia - Luật Bất Mâu Thuẫn.md",
@@ -312,7 +303,6 @@
     "topics/politize/Rủi ro hệ thống và Nguyên tắc phòng ngừa.md",
     "topics/technical/Why preemption scheduling must exists with event-driven framework.md",
     "topics/technical/Linux Kernel Version Control.md",
-    "topics/technical/If with multicore hardware - does uEDP + AMP outplay RTOS.md",
     "Untitled.canvas"
   ]
 }
