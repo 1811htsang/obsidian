@@ -1,6 +1,6 @@
 # Tổng hợp kiến thức cần ghi nhớ: Chương 3 - Vi xử lý và Bộ nhớ Cache (C3.pdf)
 
-> Trước: [[ce224/note/C2-N]] · PDF: [C3.pdf](../pdf/C3.pdf)
+> Trước: [[ce224/note/C2-N]] · Tiếp theo: [[ce224/note/C4-N]] · PDF: [C3.pdf](../pdf/C3.pdf)
 
 ## 1. Vi kiến trúc và Cấu trúc Lõi CPU (CPU Architecture)
 

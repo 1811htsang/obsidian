@@ -2,11 +2,25 @@
 
 > Trước: [[ce224/note/C1-N]] · Tiếp theo: [[ce224/note/C3-N]] · PDF: [C2.pdf](../pdf/C2.pdf)
 
+## 0. Các yếu tố cơ bản trong Kiến trúc máy tính (Computer Architecture)
+
+- Sáu nhóm yếu tố cơ bản bao gồm:
+  - Class: Đại diện cho các loại thiết bị (CPU, RAM, Flash, GPIO, UART, SPI, I2C, ADC, DAC, PWM, Relay…).
+  - Layer: Đại diện cho các tầng trừu tượng trong hệ thống (Application, Middleware, OS, HAL, Driver, Hardware).
+  - Kernel: Đại diện cho lõi hệ điều hành, quản lý tài nguyên phần cứng và cung cấp các dịch vụ cơ bản cho các tầng trên.
+  - Client/Server: Đại diện cho mô hình giao tiếp giữa các tiến trình, trong đó Client gửi yêu cầu và Server xử lý và trả về kết quả.
+  - Process: Đại diện cho một chương trình đang chạy, có không gian địa chỉ riêng và các tài nguyên hệ thống được cấp phát.
+  - Memory: Đại diện cho các loại bộ nhớ trong hệ thống, bao gồm RAM, Flash, EEPROM, ROM, Cache, Registers…
+- Ba yếu tố cấu thành Kiến trúc:
+  - Module: Các khối chức năng cơ bản trong hệ thống, có thể là phần cứng hoặc phần mềm.
+  - Component / Connector: Các thành phần và kết nối giữa các module, bao gồm các giao diện vật lý và giao thức truyền thông.
+  - Allocation: Cách phần mềm được ánh xạ và phân bổ tài nguyên phần cứng, bao gồm việc sử dụng bộ nhớ, CPU, và các thiết bị ngoại vi.
+
 ## 1. Kiến trúc Hệ thống Bus (System Bus)
 
-- Khái niệm Hệ thống Bus: CPU, bộ nhớ và các thiết bị ngoại vi nối chung vào một bus liên kết. Tại mỗi thời điểm, |CRITICAL| > chỉ có một thiết bị được phép phát dữ liệu lên bus.
+- Khái niệm Hệ thống Bus: CPU, bộ nhớ và các thiết bị ngoại vi nối chung vào một bus liên kết. Tại mỗi thời điểm, | CRITICAL | > chỉ có một thiết bị được phép phát dữ liệu lên bus.
 - Ba nhóm tuyến tín hiệu:
-  - Bus Địa chỉ (Address Bus): Tuyến một chiều phát từ Bus Master (thường là CPU hoặc DMA) đến bộ nhớ/ngoại vi. Với \(N\) bit địa chỉ, CPU quản lý được \(2^N\) ô nhớ.
+  - Bus Địa chỉ (Address Bus): Tuyến | CRITICAL | > "một chiều" phát từ Bus Master (thường là CPU hoặc DMA) đến bộ nhớ/ngoại vi. Với \(N\) bit địa chỉ, CPU quản lý được \(2^N\) ô nhớ.
   - Bus Dữ liệu (Data Bus): Tuyến hai chiều truyền nhận dữ liệu, có độ rộng phổ biến 8-bit, 16-bit hoặc 32-bit.
   - Bus Điều khiển (Control Bus): Tuyến truyền các tín hiệu xung điều khiển như đọc/ghi (Read/Write), ngắt (Interrupt) và tín hiệu chờ (WAIT).
 - Bus dùng chung vs Kết nối Điểm-điểm:
@@ -16,6 +30,12 @@
 <!-- RMB
 3 bus tín hiệu chính là ADC Address - Data - Control
 2 bus type chính là Point-Point và Share
+
+Bus địa chỉ có chức năng chọn ô nhớ hoặc ngoại vi
+
+Bus dữ liệu mang giá tị thông tin được trao đổi
+
+Bus điều khiển mang tín hiệu điều khiển đọc/ghi, ngắt, chờ
 -->
 
 ---
@@ -41,6 +61,10 @@ Har thì I-S và D-S riêng
 
 SRAM dùng cho gần CPU
 DRAM dùng cho xa CPU
+
+Không gian địa chỉ vật lý, không phải là bộ nhớ vật lý.
+
+EEPROM xóa theo từng byte, Flash ROM xóa theo sector hoặc block
 -->
 
 ---
@@ -62,10 +86,10 @@ DRAM dùng cho xa CPU
 
 - Bộ điều chế độ rộng xung (PWM - Pulse Width Modulation):
   - Mục đích: Giải quyết bài toán CPU số chỉ xuất 0V hoặc 5V nhưng cần điều khiển mượt mà độ sáng LED hay tốc độ quay động cơ.
-  - Các thông số toán học: |CRITICAL| >
+  - Các thông số toán học: | CRITICAL | >
     - Chu kỳ (Period): Thời gian lặp lại của xung.
     - Độ rộng xung (Pulse Width - T_on): Thời gian tín hiệu ở mức cao.
-    - Chu kỳ nhiệm vụ (Duty Cycle): Tỷ lệ phần trăm mức cao trên tổng chu kỳ: |FORMULAR| > `Duty Cycle = T_{on} / Period * 100`.
+    - Chu kỳ nhiệm vụ (Duty Cycle): Tỷ lệ phần trăm mức cao trên tổng chu kỳ: | FORMULAR | > `Duty Cycle = T_{on} / Period * 100`.
 - Kỹ thuật Cách ly điện (Opto-isolator):
   - Mục đích: Tách biệt điện áp/dòng điện giữa vùng điều khiển số (điện áp thấp, nhạy cảm) và vùng tải công suất (điện áp/dòng điện cao).
   - Nguyên lý: Truyền tín hiệu bằng ánh sáng hồng ngoại từ LED phát sáng (bên điều khiển) sang Phototransistor thu sáng (bên công suất).
@@ -75,7 +99,7 @@ DRAM dùng cho xa CPU
 GPIO > Điện trở hạn dòng > Opto-isolator > Driver / Relay > Tải công suất
 ```
 
-<!-- RMB - LED hồng ngoại +  -->
+<!-- RMB - LED hồng ngoại + Phototransitor -->
 
 ---
 
@@ -96,8 +120,8 @@ GPIO > Điện trở hạn dòng > Opto-isolator > Driver / Relay > Tải công 
 ## 6. Kỹ thuật Kiểm thử (Testing) & Quy trình Gỡ lỗi (Debugging)
 
 - Phân biệt Testing và Debugging:
-  - Testing (Kiểm thử): Hoạt động chủ động chạy kịch bản để tìm lỗi. |RMB| > Active.
-  - Debugging (Gỡ lỗi): Dò tìm nguyên nhân gốc rễ và sửa lỗi. |RMB| > Passive.
+  - Testing (Kiểm thử): Hoạt động chủ động chạy kịch bản để tìm lỗi. | RMB | > Active.
+  - Debugging (Gỡ lỗi): Dò tìm nguyên nhân gốc rễ và sửa lỗi. | RMB | > Passive.
 - Thiết kế hướng tới Kiểm thử & Gỡ lỗi (Design for Test / Debug): Dự trù sẵn các kênh quan sát (LED trạng thái, UART log, Test Point, cổng JTAG/SWD trên bo mạch) và viết Test Cases cùng lúc với mã nguồn.
 - Kỹ thuật Ép lỗi (Fault Injection): Chủ động tạo các điều kiện bất thường (sụt nguồn, ngắt dồn dập, rút cáp, bộ nhớ đầy) để đánh giá khả năng phát hiện và phục hồi an toàn của hệ thống.
 - Quy trình Gỡ lỗi tiêu chuẩn:
