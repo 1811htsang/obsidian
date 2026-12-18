@@ -5,6 +5,8 @@ Blocked: (Không có)
 Note: 
 Deadline: 2026-12-10"
 60c14e95e8fa4e8ead71ccc2c9be9f40,uEDP - Bugfix v2 for Rv1.1.7,2026-12-10,14:00,14:30,Project Engagement,Bugfix v2 for Rv1.1.7,"Hex ID: 9B520930
+Blocking: Setup regression testobj-v0 for Rv1.1.7-bf1-i0, Merge window slide for feature in each intergration
+Blocked: (Không có)
 =======
 60c14e95e8fa4e8ead71ccc2c9be9f40,uEDP - Bugfix v2 for Rv1.1.7,2026-12-10,17:00,18:15,Project Engagement,Bugfix v2 for Rv1.1.7,Hex ID: 9B520930"
 a9d284a10d9c404fb4d52e2839d7b06c,uEDP - Merge window slide for feature in each intergration,2026-12-10,13:30,14:00,Project Engagement,Merge window slide for feature in each intergration,"Hex ID: 013D9402
@@ -19,7 +21,7 @@ Deadline: 2026-12-11"
 99c29c2ef4fa4ef9804264b8979f4efc,uEDP - update PR-13 for v1.1.7-bf1 release,2026-12-10,14:00,17:00,Project Engagement,,
 6ed49331f62a4fddb26d402a1e6c13a9,CE201 - refactor testbench,2026-12-11,18:00,19:00,Project Engagement,,Đục lỗ và rỉ
 9501504a12b84f60b10c8be2ebd1e62a,uEDP flashing test,2026-12-11,23:30,23:59,Project Engagement,,
-d0975d5dfe964fd396958ca61bf84637,CE201 - uEDP integration,2026-12-14,09:00,09:30,Project Engagement,Update new methodolgy section,"Hex ID: 288D773A
+d0975d5dfe964fd396958ca61bf84637,CE201 - uEDP integration,2026-12-14,09:00,09:30,Project Engagement,uEDP integration,"Hex ID: 288D773A
 Blocking: CE201 - M5 [5518F3E6]
 Blocked: (Không có)
 Note: 
@@ -41,23 +43,26 @@ f1cb523379d14146ba1238dbf6f82ace,mBPF refactoring,2026-12-16,10:00,12:00,Self-St
 e0b1488d6f474228acf8be159f3d028f,Whole feature set analysis,2026-12-16,14:00,15:45,Project Engagement,,
 c6e146967e3147f9b983a88f7af0ee98,BPF review for integration,2026-12-16,15:45,16:30,Self-Study & Research,,
 9d13de1e940d48c3a490e1c7fe2737c3,CE224 Report modification,2026-12-16,16:30,18:30,Project Engagement,,
-6ce86db1f4634df1bb6f88c90b65adae,CE224 - Project,2026-12-17,08:30,10:30,Tasks,,"Hex ID: FE1B88E9
+6ce86db1f4634df1bb6f88c90b65adae,CE224 - Project,2026-12-17,08:30,10:30,Tasks,Project,"Hex ID: FE1B88E9
 Blocking: CE201 - M3 [F065C382], Report Finalize [AF0212E7], Planning restriction for Final Exam [B2C8E5EE]
 Blocked: CE201 - M5 [D73BE58D], CE201 - CE224 - Model training completion [A9C75828]
 Note: 
 Deadline: 2026-12-17"
-605726aaec204ce985f409615e3b57a4,Adecco - BHYT modification,2026-12-17,15:00,16:00,Tasks,,"Hex ID: A4AB9702
+605726aaec204ce985f409615e3b57a4,Adecco - BHYT modification,2026-12-17,15:00,16:00,Tasks,BHYT modification,"Hex ID: A4AB9702
 Blocking: Documentation preparation [56224593]
 Blocked: (Không có)
 Note: 
 Deadline: 2026-12-18"
 2d05dc4ffdc3418b882b51953c36e792,Planning with Gantrack,2026-12-17,16:00,16:45,Personal & Life,,
 80ea47a9ec24476d9240ce0ae9c63dd5,Get Transcript and Photo,2026-12-18,08:00,10:00,Personal & Life,,
-534f5b5071e04835a53da38066206910,CE224 Practice,2026-12-18,19:30,21:00,Practice & Revision,Final Exam CE224,
-1c8bfbcb42c54edcafe728c42469e49d,CE437 Practice,2026-12-18,21:00,22:00,Practice & Revision,Final Exam CE437,
+534f5b5071e04835a53da38066206910,CE224 Practice,2026-12-18,19:30,21:00,Practice & Revision,Final Exam CE224,Blocked: Planning restriction for Final Exam
+1c8bfbcb42c54edcafe728c42469e49d,CE437 Practice,2026-12-18,21:00,22:00,Practice & Revision,Final Exam CE437,Blocked: Planning restriction for Final Exam
 19a5c878f4e34976a375af6b97fdc42e,Planning for kalenthe,2026-12-17,20:00,21:00,Personal & Life,,
-31bf543335bf45e2bebc27fe6471634e,M5 Report,2026-12-17,21:00,22:00,Tasks,M5 Documentation,
-f913f0c9d3154a9498baea8adf4d134c,CE224 Practice,2026-12-18,13:30,15:00,Practice & Revision,Final Exam CE224,"Hiện tại đạt 90% C2 - C3, 100% C1, update C4-N"
-42bf35eb2893463a85db4cc6e91a024d,CE437 Practice,2026-12-18,15:00,16:00,Practice & Revision,Final Exam CE437,"Nội dung ôn tập chưa rõ ràng, cần kiểm tra lại"
-7bee6b74b13a4071b8419d6536eee9e2,CE224 Practice,2026-12-18,16:15,17:00,Practice & Revision,Final Exam CE224,
+31bf543335bf45e2bebc27fe6471634e,M5 Report,2026-12-17,21:00,22:00,Tasks,M5 Documentation,"Blocking: CE201 - M5
+Blocked: (Không có)"
+f913f0c9d3154a9498baea8adf4d134c,CE224 Practice,2026-12-18,13:30,15:00,Practice & Revision,Final Exam CE224,"Blocked: Planning restriction for Final Exam
+Hiện tại đạt 90% C2 - C3, 100% C1, update C4-N"
+42bf35eb2893463a85db4cc6e91a024d,CE437 Practice,2026-12-18,15:00,16:00,Practice & Revision,Final Exam CE437,"Blocked: Planning restriction for Final Exam
+Nội dung ôn tập chưa rõ ràng, cần kiểm tra lại"
 6ab0fe77d2154888ba45954846a790eb,Planning for kalenthe,2026-12-17,22:00,23:00,Personal & Life,,
+2dd988466d1147e991a8df7b67e57b6c,Update new rules for topics,2026-12-18,16:00,17:00,Self-Study & Research,,
