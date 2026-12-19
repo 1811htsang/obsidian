@@ -43,6 +43,11 @@
       "template": "templates/goto.md",
       "insert_enabled": true,
       "create_enabled": false
+    },
+    {
+      "template": "templates/img.md",
+      "insert_enabled": true,
+      "create_enabled": false
     }
   ],
   "startup_templates": [],

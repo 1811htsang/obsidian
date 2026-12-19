@@ -4,23 +4,22 @@
     "type": "split",
     "children": [
       {
-        "id": "1b00b971d4545886",
+        "id": "696bb9ff19cfc94e",
         "type": "split",
         "children": [
           {
-            "id": "d45db4911dd6bb81",
+            "id": "1a275b11f6807c60",
             "type": "tabs",
-            "dimension": 73.14524555903866,
             "children": [
               {
-                "id": "8c2a663e22a380df",
+                "id": "5c6726f9bf7a712b",
                 "type": "leaf",
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "ce124/note/C2-N.md",
+                    "file": "ce124/note/P1-N.md",
                     "mode": "source",
-                    "source": false,
+                    "source": true,
                     "backlinks": true,
                     "backlinkOpts": {
                       "collapseAll": false,
@@ -33,18 +32,66 @@
                     }
                   },
                   "icon": "lucide-file",
-                  "title": "C2-N"
+                  "title": "P1-N"
+                }
+              },
+              {
+                "id": "03504a043047497c",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "templates/img.md",
+                    "mode": "source",
+                    "source": true,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "img"
+                }
+              },
+              {
+                "id": "bc1d8a6b1ff5ab7c",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "templates/goto.md",
+                    "mode": "source",
+                    "source": true,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "goto"
                 }
               }
-            ]
+            ],
+            "currentTab": 2
           },
           {
-            "id": "59c18bbefd1d8b70",
+            "id": "953675da62640355",
             "type": "tabs",
-            "dimension": 26.854754440961337,
             "children": [
               {
-                "id": "19a651764da3afed",
+                "id": "a7730b04898e292e",
                 "type": "leaf",
                 "pinned": true,
                 "state": {
@@ -81,9 +128,9 @@
                       },
                       "profileSourceId": "f8f44963-acc7-41c6-afa0-881a9282e02c",
                       "serial": {
-                        "columns": 123,
-                        "data": "\r\n  \u001b[38;2;175;95;255;1m       ▗▄▟██\r\n       ▄█████▛ █▄\r\n      ▐█████▛ ▟███\r\n      ▐████▛ ▟████▌\r\n     ▗ ▜███▎▐█████▌\r\n    ▗█▙ ▜██▎▐██████\r\n   ▗███▙ ▜█▙ ▜█████▙\r\n  ▗█████▙ ▄▄▄▄▃▔▀███▙\r\n  ▝██████ ██████▄ ▜█▘\r\n   ▀████▛ ███████▙ ▘\r\n\u001b[0mPS C:\\Users\\ADMIN\\Documents\\obsidian>\u001b[1C\u001b[93mbrowser\r\n\u001b[91mbrowser : The term 'browser' is not recognized as the name of a cmdlet, function, script file, or operable program. Check \r\nthe spelling of the name, or if a path was included, verify that the path is correct and try again.\r\n\u001b[0mPS C:\\Users\\ADMIN\\Documents\\obsidian>\u001b[1C\u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \r\n\r\n\r\n\r\n\r\n\u001b[5A\u001b[38C",
-                        "rows": 7,
+                        "columns": 174,
+                        "data": "Windows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mllama\u001b[0m serve \u001b[90m-m\u001b[0m \u001b[36m\"C:\\Users\\ADMIN\\Downloads\\[AI] - Qwen3.5-2B-Q4_K_M.gguf\"\u001b[0m \u001b[90m--host\u001b[0m 127.0.0.1 \u001b[90m--port\u001b[0m \u001b[97m8080\u001b[0m \u001b[90m--alias\u001b[0m qwen3.5-2b-local \u001b[90m--api-key\u001b[0m \r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\u001b[13A\u001b[38C",
+                        "rows": 14,
                         "scrollLine": -1
                       },
                       "userTitle": ""
@@ -261,7 +308,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "topics/methodology/testing/7 Nguyên tắc kiểm thử.md"
+                "file": "ce124/note/P1-N.md"
               },
               "icon": "lucide-info",
               "title": "File properties"
@@ -288,11 +335,12 @@
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
-    "width": 407.5
+    "width": 407.5,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -307,43 +355,52 @@
       "cmdr:Web viewer": false
     }
   },
-  "active": "19a651764da3afed",
+  "active": "a7730b04898e292e",
   "lastOpenFiles": [
-    "ce124/note/C2-N.md",
-    "topics/electronic/So sánh dòng mắt lưới và thế nút.md",
-    "ce437/pdf/[DOCS] - CE437_CK1_2024_2025.pdf",
-    "ce437/pdf/[DOCS] - CE437_CK1_2023_2024.pdf",
-    "topics/electronic/Quy tắc chia dòng áp.md",
+    "templates/goto.md",
+    "ce124/note/P1-N.md",
+    "image/Pasted image 20261219220203.png",
+    "xlsx/BJT Logic Circuit – Parts List.xlsx",
+    "xlsx",
+    "templates/img.md",
+    "image/Pasted image 20261219213704.png",
+    "Untitled.md",
+    "azki",
+    "image/Pasted image 20261219155832.png",
+    "image/Pasted image 20261219155826.png",
+    "image/Pasted image 20261219155821.png",
+    "image/Pasted image 20261219155806.png",
+    "image/Pasted image 20261219155753.png",
+    "image/Pasted image 20261219155720.png",
+    "Pasted image 20261219155652.png",
     "ce124/note/C1-N.md",
+    "image",
+    "ce437/pdf/Lab1.pdf",
+    "ce437/note/L1-N.md",
+    "ce224/note/C1-N.md",
+    "ce437/note/M1-N.md",
+    "ce437/note/M3-N.md",
+    "ce437/pdf/CANBoardPractice_CANCommunication.pdf",
+    "ce437/pdf/Lab3.pdf",
+    "ce437/pdf/Lab4.pdf",
+    "ce437/pdf/Lab2.pdf",
+    "ce437/pdf/CANBoardPractice_CANCommunication.docx",
+    "ce124/note/C2-N.md",
+    "topics/methodology/rule/Nguyên tắc thiết kế chính sách.md",
+    "topics/methodology/rule/Nguyên tắc phân mảnh tác vụ và phân tách.md",
+    "ce224/note/C4-N.md",
+    "topics/electronic/So sánh dòng mắt lưới và thế nút.md",
+    "topics/electronic/Quy tắc chia dòng áp.md",
     "topics/electronic/Định lý tương đương.md",
     "topics/electronic/Phương pháp thế nút.md",
     "topics/electronic/Phương pháp dòng mắt lưới.md",
     "topics/electronic/Kirchhoff.md",
-    "ce224/note/C1-N.md",
     "topics/politize/Chủ quyền.md",
-    "topics/electronic",
-    "ce124/pdf/[DOCS] - Chương 01 - Đại cương và các linh kiện điện tử cơ bản.pdf",
-    "ce124/pdf/[DOCS] - Chương 02 - Diode.pdf",
-    "file:C:/Users/ADMIN/Downloads/[DOCS] - Báo cáo Lab 3 - Giao tiếp Virtual COM Port thông qua cổng Micro USB.pdf",
-    "file:C:/Users/ADMIN/Downloads/[DOCS] - [TKHTN] LAB 4.pdf",
-    "file:C:/Users/ADMIN/Downloads/[DOCS] - Báo cáo Tiến độ Mốc M4.pdf",
-    "ce124/pdf/[DOCS] - CE124_CK2_2024_2025.pdf",
-    "ce124/pdf/[DOCS] - CE124_CK2_2024_2025.pdf.crdownload",
     "topics/methodology/testing/7 Nguyên tắc kiểm thử.md",
     "topics/politize/Đặt vấn đề và Phạm vi.md",
     "topics/philosophy/Pháp gia - Luật Bất Mâu Thuẫn.md",
     "topics/methodology/testing/Kiểm thử.md",
     "topics/methodology/Nguyên tắc thiết kế chính sách.md",
-    "topics/philosophy/Pháp quyền hiện đại - Quyền tự do mặc định.md",
-    "topics/philosophy/Pháp gia - Pháp Thuật Thế.md",
-    "topics/politize/Mô hình Quản trị Bản thân - Tổng quan.md",
-    "topics/politize/Ánh xạ Quốc gia sang Cá nhân.md",
-    "topics/politize/Kiến trúc Vận hành Đa tầng.md",
-    "topics/philosophy/Pháp gia - Hình Danh Tham Đồng.md",
-    "topics/philosophy/Đạo gia - Vô vi.md",
-    "topics/politize/Rủi ro hệ thống và Nguyên tắc phòng ngừa.md",
-    "topics/technical/Why preemption scheduling must exists with event-driven framework.md",
-    "topics/technical/Linux Kernel Version Control.md",
     "Untitled.canvas"
   ]
 }

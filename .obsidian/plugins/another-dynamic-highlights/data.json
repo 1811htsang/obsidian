@@ -301,9 +301,28 @@
         "highlighterEnabled": true,
         "tag": "#unsorted",
         "tagEnabled": true
+      },
+      "IMG": {
+        "class": "IMG",
+        "staticColor": "#6EE7B7",
+        "staticDecoration": "color",
+        "staticCss": {
+          "fontWeight": "400",
+          "color": "#6EE7B7"
+        },
+        "colorIconSnippet": "font-weight: 400; color: #6EE7B7",
+        "regex": false,
+        "query": "IMG",
+        "mark": [
+          "match"
+        ],
+        "highlighterEnabled": true,
+        "tag": "#unsorted",
+        "tagEnabled": true
       }
     },
     "queryOrder": [
+      "IMG",
       "FORMULAR",
       "RMB",
       "LINK",
