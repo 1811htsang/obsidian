@@ -27,7 +27,7 @@ M5 Documentation,,CE201 - M5,2026-12-14 → 2026-12-16,,CE201,Deprecated
 Course registration,,,2027-01-11,,DKHP,Low
 BHYT modification,,Documentation preparation,2026-12-16 → 2026-12-18,,Adecco,Deprecated
 Documentation preparation,BHYT modification,,2026-12-16 → 2026-12-18,"Adding 3x4 Photocard, Get transcript",Adecco,Deprecated
-Report Finalize,"Project, CE201 - M5",,2026-12-17 → 2026-12-19,,"CE201, CE224",Critical
+Report Finalize,"Project, CE201 - M5",,2026-12-17 → 2026-12-19,Minh đã hoàn thành,"CE201, CE224",Critical
 Planning restriction for Final Exam,Project,"Final Exam CE224, Final Exam CE437, Final Exam CE124",2026-12-17 → 2026-12-18,,Plan,Critical
 Planning restriction for CE124 project,,"Final Project Report CE124, BJT selection",2026-12-17 → 2026-12-18,,CE124,High
 Lab completion,Plan restriction for CE437 Lab,,2026-12-17 → 2026-12-24,,CE437,High
@@ -36,7 +36,8 @@ Final Exam CE224,Planning restriction for Final Exam,,2027-01-04,,CE224,Critical
 Final Exam CE437,Planning restriction for Final Exam,,2027-01-07,,CE437,Critical
 Final Exam CE124,Planning restriction for Final Exam,,2027-01-15,,CE124,Critical
 Final Project Report CE124,Planning restriction for CE124 project,,2027-01-18,,CE124,Critical
-BJT selection,Planning restriction for CE124 project,,2026-12-17,2N3904,CE124,Low
+BJT selection,Planning restriction for CE124 project,Circuit Planning and Simulation,2026-12-17,2N3904,CE124,Low
 Plan restriction for CE437 Lab,,Lab completion,2026-12-17 → 2026-12-19,,,Critical
 Final CE437 Project Report,"Planning restriction for CE437 project, Project tuning",,2026-12-28,,CE437,Critical
 Planning restriction for CE437 project,,Final CE437 Project Report,2026-12-17,,CE437,High
+Circuit Planning and Simulation,BJT selection,,2026-12-19,"Đã hoàn thành, còn peer review",CE124,High
