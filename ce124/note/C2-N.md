@@ -159,6 +159,7 @@ Một **bộ cấp nguồn một chiều cơ bản** (chuyển đổi AC sang DC
 - Diode Zener được thiết kế chuyên biệt để hoạt động ở **vùng đánh thủng khi phân cực nghịch**.
 - Khi bị đánh thủng tại điện áp $V_Z$, dù dòng điện trong mạch thay đổi trong khoảng cho phép, hiệu điện thế giữa hai đầu Diode Zener thay đổi rất nhỏ $\rightarrow$ được dùng làm phần tử **ổn áp** (giữ $V_{\text{OUT}} \approx V_Z$).
 - **Mô hình tương đương khi phân cực nghịch**: Biểu diễn như một nguồn áp một chiều $V_Z$ (cực `+` nối về Cathode, cực `-` nối về Anode) mắc nối tiếp với trở kháng Zener $Z_Z = \frac{\Delta V_Z}{\Delta I_Z}$.
+- Phải có trở hạn dòng nối tiếp
 
 ### 6.2. Các thông số quan trọng trên Datasheet Zener
 

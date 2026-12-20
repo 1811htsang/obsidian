@@ -55,6 +55,12 @@ Tổng hợp đầy đủ kiến thức cốt lõi của Chương 3 về cấu t
 - **Mạch cực nền chung (BC / CB - Common Base)**: Tín hiệu vào ở cực Emitter, lấy ra ở cực Collector, cực Base nối chung. Đặc tuyến vào là $I_E = f(U_{EB})$ với $U_{CB} = \text{const}$.
 - **Mạch cực thu chung (CC - Common Collector)**: Tín hiệu vào ở cực Base, lấy ra ở cực Emitter, cực Collector nối chung. Đặc tuyến vào là $I_B = f(V_{BC})$ với $U_{EC} = \text{const}$; đặc tuyến ra là $I_E = f(U_{EC})$ theo tham số $I_B$.
 
+<!-- RMB
+Trong BC và CC chung, thì nên để ý $$V_BE$$ và tỉ số Alpha / Beta.
+
+$$V_BE = V_B - V_E$$ ảnh hưởng đến $$I_B$$ và $$I_E$$.
+-->
+
 ### 2.2. Ba vùng hoạt động của BJT
 
 | Vùng hoạt động | Điều kiện điện áp (Si) | Trạng thái mối nối B-E | Trạng thái mối nối B-C | Đặc điểm dòng điện |
