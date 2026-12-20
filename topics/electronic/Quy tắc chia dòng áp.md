@@ -27,6 +27,8 @@ Quy tắc chia thế và chia dòng là hai công cụ tính nhanh được suy 
 
 <!-- RMB
 Tính U trên trở nào thì tử số là trị số trở đó.
+
+Tính trên nút nào thì phải tính U theo trở nằm phía sau nút đó.
 -->
 
 ### 1.2. Ví dụ minh họa quy tắc chia thế
