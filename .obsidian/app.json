@@ -7,6 +7,13 @@
   "readableLineLength": false,
   "alwaysUpdateLinks": true,
   "showUnsupportedFiles": true,
-  "vimMode": true,
-  "attachmentFolderPath": "image"
+  "vimMode": false,
+  "attachmentFolderPath": "image",
+  "pdfExportSettings": {
+    "includeName": true,
+    "pageSize": "A4",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 100
+  }
 }
