@@ -4,94 +4,31 @@
     "type": "split",
     "children": [
       {
-        "id": "696bb9ff19cfc94e",
+        "id": "16e9c21c3af83195",
         "type": "split",
         "children": [
           {
-            "id": "1a275b11f6807c60",
+            "id": "28bc9f0a11e8d4c8",
             "type": "tabs",
             "children": [
               {
-                "id": "5c6726f9bf7a712b",
+                "id": "3f5442ff458ed8e3",
                 "type": "leaf",
                 "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "ce124/note/P1-N.md",
-                    "mode": "source",
-                    "source": true,
-                    "backlinks": true,
-                    "backlinkOpts": {
-                      "collapseAll": false,
-                      "extraContext": false,
-                      "sortOrder": "alphabetical",
-                      "showSearch": false,
-                      "searchQuery": "",
-                      "backlinkCollapsed": false,
-                      "unlinkedCollapsed": true
-                    }
-                  },
+                  "type": "empty",
+                  "state": {},
                   "icon": "lucide-file",
-                  "title": "P1-N"
-                }
-              },
-              {
-                "id": "03504a043047497c",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "templates/img.md",
-                    "mode": "source",
-                    "source": true,
-                    "backlinks": true,
-                    "backlinkOpts": {
-                      "collapseAll": false,
-                      "extraContext": false,
-                      "sortOrder": "alphabetical",
-                      "showSearch": false,
-                      "searchQuery": "",
-                      "backlinkCollapsed": false,
-                      "unlinkedCollapsed": true
-                    }
-                  },
-                  "icon": "lucide-file",
-                  "title": "img"
-                }
-              },
-              {
-                "id": "bc1d8a6b1ff5ab7c",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "templates/goto.md",
-                    "mode": "source",
-                    "source": true,
-                    "backlinks": true,
-                    "backlinkOpts": {
-                      "collapseAll": false,
-                      "extraContext": false,
-                      "sortOrder": "alphabetical",
-                      "showSearch": false,
-                      "searchQuery": "",
-                      "backlinkCollapsed": false,
-                      "unlinkedCollapsed": true
-                    }
-                  },
-                  "icon": "lucide-file",
-                  "title": "goto"
+                  "title": "New tab"
                 }
               }
-            ],
-            "currentTab": 2
+            ]
           },
           {
-            "id": "953675da62640355",
+            "id": "0088c3cc1dc298a9",
             "type": "tabs",
             "children": [
               {
-                "id": "a7730b04898e292e",
+                "id": "60037fa0d82cfa26",
                 "type": "leaf",
                 "pinned": true,
                 "state": {
@@ -129,7 +66,7 @@
                       "profileSourceId": "f8f44963-acc7-41c6-afa0-881a9282e02c",
                       "serial": {
                         "columns": 174,
-                        "data": "Windows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mllama\u001b[0m serve \u001b[90m-m\u001b[0m \u001b[36m\"C:\\Users\\ADMIN\\Downloads\\[AI] - Qwen3.5-2B-Q4_K_M.gguf\"\u001b[0m \u001b[90m--host\u001b[0m 127.0.0.1 \u001b[90m--port\u001b[0m \u001b[97m8080\u001b[0m \u001b[90m--alias\u001b[0m qwen3.5-2b-local \u001b[90m--api-key\u001b[0m \r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\u001b[13A\u001b[38C",
+                        "data": "Windows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> ",
                         "rows": 14,
                         "scrollLine": -1
                       },
@@ -308,7 +245,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "ce124/note/P1-N.md"
+                "file": "ce437/pdf/Lab1.pdf"
               },
               "icon": "lucide-info",
               "title": "File properties"
@@ -335,7 +272,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 7
       }
     ],
     "direction": "horizontal",
@@ -352,20 +289,29 @@
       "obsidian-git:Open Git source control": false,
       "terminal:Open terminal": false,
       "templater-obsidian:Templater": false,
-      "cmdr:Web viewer": false
+      "cmdr:Web viewer": false,
+      "obsidian42-brat:BRAT": false
     }
   },
-  "active": "a7730b04898e292e",
+  "active": "60037fa0d82cfa26",
   "lastOpenFiles": [
-    "templates/goto.md",
     "ce124/note/P1-N.md",
+    "ce437/pdf/Lab2.pdf",
+    "ce437/pdf/Lab1.pdf",
+    "ce437/pdf/Lab3.pdf",
+    "ce437/note/L1-N.md",
+    "ce437/pdf/[DOCS] - OpenX05R-C.pdf",
+    "ce437/pdf/STM32_UM1850_API.pdf",
+    "ce437/pdf/[DOCS] - DS_DM00037051.pdf",
+    "templates/img.md",
+    "ce437/pdf/[DOCS] - PM0214.pdf",
+    "templates/goto.md",
+    "ce437/pdf/[DOCS] - RM0090.pdf",
     "image/Pasted image 20261219220203.png",
     "xlsx/BJT Logic Circuit – Parts List.xlsx",
     "xlsx",
-    "templates/img.md",
     "image/Pasted image 20261219213704.png",
     "Untitled.md",
-    "azki",
     "image/Pasted image 20261219155832.png",
     "image/Pasted image 20261219155826.png",
     "image/Pasted image 20261219155821.png",
@@ -374,17 +320,9 @@
     "image/Pasted image 20261219155720.png",
     "Pasted image 20261219155652.png",
     "ce124/note/C1-N.md",
-    "image",
-    "ce437/pdf/Lab1.pdf",
-    "ce437/note/L1-N.md",
     "ce224/note/C1-N.md",
     "ce437/note/M1-N.md",
     "ce437/note/M3-N.md",
-    "ce437/pdf/CANBoardPractice_CANCommunication.pdf",
-    "ce437/pdf/Lab3.pdf",
-    "ce437/pdf/Lab4.pdf",
-    "ce437/pdf/Lab2.pdf",
-    "ce437/pdf/CANBoardPractice_CANCommunication.docx",
     "ce124/note/C2-N.md",
     "topics/methodology/rule/Nguyên tắc thiết kế chính sách.md",
     "topics/methodology/rule/Nguyên tắc phân mảnh tác vụ và phân tách.md",

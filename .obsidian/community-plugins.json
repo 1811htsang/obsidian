@@ -9,5 +9,7 @@
   "continuous-mode",
   "mononote",
   "customizable-menu",
-  "obsidian-file-color"
+  "obsidian-file-color",
+  "obsidian42-brat",
+  "obsidian-local-file-interface-plugin"
 ]
