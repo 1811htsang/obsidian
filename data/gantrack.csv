@@ -2,7 +2,7 @@
 Project,"CE201 - M5, CE201 - CE224 - Model training completion","CE201 - M3, Report Finalize, Planning restriction for Final Exam",2026-11-26 → 2026-12-17,,CE224,Deprecated
 CE201 - M3,"Project, CE201 - M3 submit",CE201 - M4,2026-11-29,,CE201,Deprecated
 CE201 - M4,"CE201 - M3, CE224 - CE201 - uEDP implementation",CE201 - M5,2026-11-29 → 2026-12-06,,CE201,Deprecated
-CE201 - M5,"CE201 - M4, CE201 - CE224 - Model training completion, Buy screw, uEDP integration, M5 Documentation","Project, Report Finalize, M5 submit",2026-12-03 → 2026-12-17,,CE201,Critical
+CE201 - M5,"CE201 - M4, CE201 - CE224 - Model training completion, Buy screw, uEDP integration, M5 Documentation","Project, Report Finalize, M5 submit",2026-12-03 → 2026-12-17,,CE201,Deprecated
 CE224 - Lab 3,,,2026-11-29,,CE224,Deprecated
 CE201 - CE224 - Model training completion,,"Project, CE201 - M5",2026-11-29 → 2026-12-10,,"CE224, CE201",Deprecated
 CE224 - CE201 - uEDP implementation,"CE224 - CE201 - I2S implementation config, CE224 - CE201 - Yd propose review",CE201 - M4,2026-11-29 → 2026-12-03,Đã hoàn thành,"CE224, CE201",Deprecated
@@ -31,17 +31,18 @@ Report Finalize,"Project, CE201 - M5","PPTX Complete, M5 submit",2026-12-17 → 
 Planning restriction for Final Exam,Project,"Final Exam CE224, Final Exam CE437, Final Exam CE124",2026-12-17 → 2026-12-18,,Plan,Critical
 Planning restriction for CE124 project,,"Final Project Report CE124, BJT selection",2026-12-17 → 2026-12-18,,CE124,High
 Lab completion,Plan restriction for CE437 Lab,Lab 1 build,2026-12-17 → 2026-12-24,,CE437,High
-Project tuning,,Final CE437 Project Report,2026-12-18 → 2026-12-19,,CE437,Medium
+Project tuning,,Final CE437 Project Report,2026-12-18 → 2026-12-19,,CE437,Deprecated
 Final Exam CE224,Planning restriction for Final Exam,,2027-01-04,,CE224,Critical
 Final Exam CE437,Planning restriction for Final Exam,,2027-01-07,,CE437,Critical
 Final Exam CE124,Planning restriction for Final Exam,,2027-01-15,,CE124,Critical
 Final Project Report CE124,Planning restriction for CE124 project,,2027-01-18,,CE124,Critical
-BJT selection,Planning restriction for CE124 project,Circuit Planning and Simulation,2026-12-17,2N3904,CE124,Low
-Plan restriction for CE437 Lab,,Lab completion,2026-12-17 → 2026-12-19,,,Critical
+BJT selection,Planning restriction for CE124 project,Circuit Planning and Simulation,2026-12-17,2N3904,CE124,Deprecated
+Plan restriction for CE437 Lab,,"Lab completion, LAB 3 - 4 Build",2026-12-17 → 2026-12-19,,,Critical
 Final CE437 Project Report,"Planning restriction for CE437 project, Project tuning",,2026-12-28,,CE437,Critical
 Planning restriction for CE437 project,,Final CE437 Project Report,2026-12-17,,CE437,High
-Circuit Planning and Simulation,BJT selection,Product Soldering,2026-12-19,"Đã hoàn thành, còn peer review",CE124,High
+Circuit Planning and Simulation,BJT selection,Product Soldering,2026-12-19,"Đã hoàn thành, còn peer review",CE124,Deprecated
 Product Soldering,Circuit Planning and Simulation,,2026-12-22 → 2026-12-24,,CE124,High
-PPTX Complete,Report Finalize,M5 submit,2026-12-20 → 2026-12-21,,CE224,Critical
-M5 submit,"CE201 - M5, Report Finalize, PPTX Complete",,2026-12-20,,CE201,Critical
-Lab 1 build,Lab completion,,2026-12-20,Need actual run on hardware for this,CE437,High
+PPTX Complete,Report Finalize,M5 submit,2026-12-20 → 2026-12-21,,CE224,Deprecated
+M5 submit,"CE201 - M5, Report Finalize, PPTX Complete",,2026-12-20,,CE201,Deprecated
+Lab 1 build,Lab completion,LAB 3 - 4 Build,2026-12-20,Need actual run on hardware for this,CE437,High
+LAB 3 - 4 Build,"Plan restriction for CE437 Lab, Lab 1 build",,2026-12-21 → 2026-12-23,,CE437,High
