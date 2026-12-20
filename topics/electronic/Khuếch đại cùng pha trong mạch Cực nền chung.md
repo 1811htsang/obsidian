@@ -29,6 +29,10 @@ Mạch cực nền chung (Common-Base - CB) có tín hiệu vào ở cực **Emi
   $$V_E \uparrow \implies V_{BE} = V_B - V_E \downarrow \implies I_E \downarrow \implies I_C = \alpha I_E \downarrow \implies U_{R_C} = I_C R_C \downarrow \implies V_{\text{out}} = V_C = V_{CC} - I_C R_C \uparrow$$
   $\rightarrow$ Ngõ vào tăng thì ngõ ra **tăng** (**cùng pha**, độ lợi dương $A_V = +\frac{R_C}{r_e} > 0$).
 
+<!-- RMB
+Ở cực C nên chú ý tới trở hạn dòng và tỉ số Alpha / Beta khi suy luận.
+-->
+
 - **Ngược lại, khi $U_{\text{in}}$ (tại chân E) giảm** (âm hơn so với B, làm tiếp giáp B-E phân cực thuận mạnh hơn):
   $$V_E \downarrow \implies V_{BE} = V_B - V_E \uparrow \implies I_E \uparrow \implies I_C = \alpha I_E \uparrow \implies U_{R_C} = I_C R_C \uparrow \implies V_{\text{out}} = V_C = V_{CC} - I_C R_C \downarrow$$
   $\rightarrow$ Ngõ vào giảm thì ngõ ra **giảm** (**cùng pha**).
