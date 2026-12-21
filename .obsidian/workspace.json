@@ -13,79 +13,31 @@
             "dimension": 72.34299516908213,
             "children": [
               {
-                "id": "a76a66dfecc40683",
+                "id": "8310cb14ff583aa7",
                 "type": "leaf",
                 "state": {
-                  "type": "markdown",
+                  "type": "pdf",
                   "state": {
-                    "file": "ce124/note/CK1-22-23.md",
-                    "mode": "source",
-                    "source": true,
-                    "backlinks": true,
-                    "backlinkOpts": {
-                      "collapseAll": false,
-                      "extraContext": false,
-                      "sortOrder": "alphabetical",
-                      "showSearch": false,
-                      "searchQuery": "",
-                      "backlinkCollapsed": false,
-                      "unlinkedCollapsed": true
-                    }
+                    "file": "ce437/pdf/STM32_UM1850_API.pdf"
                   },
-                  "icon": "lucide-file",
-                  "title": "CK1-22-23"
+                  "icon": "lucide-file-text",
+                  "title": "STM32_UM1850_API"
                 }
               },
               {
-                "id": "22cd8afee5802a03",
+                "id": "07a17a34a99040b9",
                 "type": "leaf",
                 "state": {
-                  "type": "markdown",
+                  "type": "pdf",
                   "state": {
-                    "file": "topics/electronic/Quy tắc chia dòng áp.md",
-                    "mode": "source",
-                    "source": false,
-                    "backlinks": true,
-                    "backlinkOpts": {
-                      "collapseAll": false,
-                      "extraContext": false,
-                      "sortOrder": "alphabetical",
-                      "showSearch": false,
-                      "searchQuery": "",
-                      "backlinkCollapsed": false,
-                      "unlinkedCollapsed": true
-                    }
+                    "file": "ce437/pdf/Lab3.pdf"
                   },
-                  "icon": "lucide-file",
-                  "title": "Quy tắc chia dòng áp"
-                }
-              },
-              {
-                "id": "61a9e9c74e5dd22b",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "topics/electronic/Phương pháp giải bài toán Diode.md",
-                    "mode": "source",
-                    "source": false,
-                    "backlinks": true,
-                    "backlinkOpts": {
-                      "collapseAll": false,
-                      "extraContext": false,
-                      "sortOrder": "alphabetical",
-                      "showSearch": false,
-                      "searchQuery": "",
-                      "backlinkCollapsed": false,
-                      "unlinkedCollapsed": true
-                    }
-                  },
-                  "icon": "lucide-file",
-                  "title": "Phương pháp giải bài toán Diode"
+                  "icon": "lucide-file-text",
+                  "title": "Lab3"
                 }
               }
             ],
-            "currentTab": 2
+            "currentTab": 1
           },
           {
             "id": "0088c3cc1dc298a9",
@@ -130,8 +82,8 @@
                       },
                       "profileSourceId": "f8f44963-acc7-41c6-afa0-881a9282e02c",
                       "serial": {
-                        "columns": 175,
-                        "data": "Windows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \r\n * Restored history at Sun Dec 20 2026 20:54:52 GMT+0700 (Indochina Time)\r\n\r\nWindows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\n\r\n * Restored history at Sun Dec 20 2026 21:08:29 GMT+0700 (Indochina Time)\r\n\r\nWindows PowerShell\r\nWindows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian>\u001b[1C\u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \r\n\u001b[1A\u001b[38C",
+                        "columns": 125,
+                        "data": "Windows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \r\n * Restored history at Sun Dec 20 2026 20:54:52 GMT+0700 (Indochina Time)\r\n\r\nWindows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\n\r\n * Restored history at Sun Dec 20 2026 21:08:29 GMT+0700 (Indochina Time)\r\n\r\nWindows PowerShell\r\nWindows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian>\u001b[1C\u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \r\n * Restored history at Mon Dec 21 2026 19:30:33 GMT+0700 (Indochina Time)\r\n\r\nWindows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \r\n * Restored history at Mon Dec 21 2026 21:26:44 GMT+0700 (Indochina Time)\r\n\r\nWindows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian>\u001b[1C\u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \r\n\u001b[1A\u001b[38C",
                         "rows": 8,
                         "scrollLine": -1
                       },
@@ -180,7 +132,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "NOTE",
+                "query": "tag:#moc",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -341,8 +293,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 407.5,
-    "collapsed": true
+    "width": 407.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -358,104 +309,33 @@
       "obsidian42-brat:BRAT": false
     }
   },
-  "floating": {
-    "id": "a3330861c2fca878",
-    "type": "floating",
-    "children": [
-      {
-        "id": "70a279d8179534fa",
-        "type": "window",
-        "children": [
-          {
-            "id": "b425dedcb70ee2b3",
-            "type": "split",
-            "children": [
-              {
-                "id": "78aa4249e09b316b",
-                "type": "tabs",
-                "children": [
-                  {
-                    "id": "0634c16d8206d169",
-                    "type": "leaf",
-                    "state": {
-                      "type": "markdown",
-                      "state": {
-                        "file": "ce124/note/C2-N.md",
-                        "mode": "source",
-                        "source": false,
-                        "backlinks": true,
-                        "backlinkOpts": {
-                          "collapseAll": false,
-                          "extraContext": false,
-                          "sortOrder": "alphabetical",
-                          "showSearch": false,
-                          "searchQuery": "",
-                          "backlinkCollapsed": false,
-                          "unlinkedCollapsed": true
-                        }
-                      },
-                      "icon": "lucide-file",
-                      "title": "C2-N"
-                    }
-                  }
-                ]
-              },
-              {
-                "id": "992b965f31ccf07c",
-                "type": "tabs",
-                "children": [
-                  {
-                    "id": "3f5442ff458ed8e3",
-                    "type": "leaf",
-                    "state": {
-                      "type": "pdf",
-                      "state": {
-                        "file": "ce124/pdf/[DOCS] - CE124_CK1_2022_2023.pdf"
-                      },
-                      "icon": "lucide-file-text",
-                      "title": "[DOCS] - CE124_CK1_2022_2023"
-                    }
-                  }
-                ]
-              }
-            ],
-            "direction": "horizontal"
-          }
-        ],
-        "direction": "vertical",
-        "x": 32,
-        "y": -946,
-        "width": 1152,
-        "height": 922,
-        "maximize": false,
-        "zoom": 0
-      }
-    ]
-  },
   "active": "60037fa0d82cfa26",
   "lastOpenFiles": [
+    "ce437/pdf/Lab3.pdf",
+    "ce437/pdf/STM32_UM1850_API.pdf",
+    "ce437/note/L1-N.md",
+    "ce437/pdf/BOSCH CAN Specification v2.pdf",
+    "ce437/pdf/AUTOSAR CRC Library.pdf",
+    "ce437/pdf/AUTOSAR CRC Library.pdf.crdownload",
+    "ce437/pdf/ISO 11898-2 2024.pdf",
+    "ce437/pdf/ISO 11898-2.pdf.crdownload",
+    "ce437/pdf/ISO 11898-1 2024.pdf",
+    "ce437/pdf/ISO_11898-1_2024.pdf.crdownload",
+    "ce437/pdf/can20.pdf.crdownload",
+    "ce437/note/M1-N.md",
     "topics/electronic/Phương pháp giải bài toán Diode.md",
-    "ce124/note/CK1-22-23.md",
+    "topics/politize/Tân chính cá nhân - Áp lực và Nguồn lực.md",
+    "topics/politize/Quân chủ lập hiến cá nhân - Định hướng.md",
     "ce124/note/C2-N.md",
+    "ce124/note/CK1-22-23.md",
     "topics/electronic/Bảng trường hợp Diode.md",
     "topics/electronic/Quy tắc chia dòng áp.md",
     "ce124/note/C1-N.md",
-    "ce124/pdf/[DOCS] - CE124_CK1_2022_2023.pdf",
-    "ce124/pdf/[DOCS] - CE124_CK1_2020_2021.pdf",
     "ce124/note/C3-N.md",
     "topics/electronic/Khuếch đại cùng pha trong mạch Cực nền chung.md",
     "topics/electronic/Khuếch đại cực thu chung (CC).md",
     "topics/electronic/Khuếch đại đảo trong mạch Cực phát chung.md",
-    "ce124/pdf/[DOCS] - Chương 03 - Transistor.pdf",
-    "ce124/pdf/[DOCS] - Chương 04 - Transistor tt.pdf",
     "ce124/note/P1-N.md",
-    "ce124/pdf/[DOCS] - Chương 7 - Mạch lọc tt (lọc tích cực).pdf",
-    "ce124/pdf/[DOCS] - Chương 8 - Mạch đa hài.pdf",
-    "ce124/pdf/[DOCS] - Chương 6 - Mạch khuếch đại thuật toán Opamp - next 3.pdf",
-    "ce124/pdf/[DOCS] - Chương 6 - Mạch khuếch đại thuật toán Opamp - next 1.pdf",
-    "ce124/pdf/[DOCS] - Chương 6 - Mạch khuếch đại thuật toán Opamp - next 2.pdf",
-    "ce124/pdf/[DOCS] - Chương 7 - Mạch lọc.pdf",
-    "ce437/note/L1-N.md",
     "templates/img.md",
     "templates/goto.md",
     "image/Pasted image 20261219220203.png",
@@ -469,16 +349,12 @@
     "image/Pasted image 20261219155720.png",
     "Pasted image 20261219155652.png",
     "ce224/note/C1-N.md",
-    "ce437/note/M1-N.md",
     "ce437/note/M3-N.md",
     "topics/methodology/rule/Nguyên tắc thiết kế chính sách.md",
     "topics/methodology/rule/Nguyên tắc phân mảnh tác vụ và phân tách.md",
     "ce224/note/C4-N.md",
     "topics/electronic/So sánh dòng mắt lưới và thế nút.md",
     "topics/electronic/Định lý tương đương.md",
-    "topics/electronic/Phương pháp thế nút.md",
-    "topics/electronic/Phương pháp dòng mắt lưới.md",
-    "topics/electronic/Kirchhoff.md",
     "Untitled.canvas"
   ]
 }
