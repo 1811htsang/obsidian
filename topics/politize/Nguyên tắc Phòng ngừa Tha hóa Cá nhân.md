@@ -30,4 +30,4 @@ Lịch sử Trung Quốc có Ngự sử đài, cơ quan giám sát tách khỏi 
 Đừng đợi đến khi cơ thể bệnh nặng hay tài chính khủng hoảng mới dùng biện pháp mạnh. Thiết lập chu kỳ thanh lọc ngắn hạn để tránh sụp đổ đột ngột.
 
 - **Thực hành:** Cuối mỗi quý, cắt bỏ thói quen thừa, rà soát chi tiêu và điều chỉnh lại mục tiêu.
-- **Liên kết:** [[Đạo gia - Vô vi]] (nhịp điều tiết), [[Kiến trúc Vận hành Đa tầng]]
+- **Liên kết:** [[Đạo gia - Vô vi]] (nhịp điều tiết), [[Kiến trúc Vận hành Đa tầng]], [[Tân chính cá nhân - Áp lực và Nguồn lực]] (cách duy trì thay đổi)

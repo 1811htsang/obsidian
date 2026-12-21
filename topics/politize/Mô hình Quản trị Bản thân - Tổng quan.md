@@ -17,6 +17,8 @@ Trang tổng quan của nghiên cứu. Đọc theo thứ tự dưới đây.
    - Nguyên tắc Pháp gia: [[Pháp gia - Hình Danh Tham Đồng]] · [[Pháp gia - Luật Bất Mâu Thuẫn]]
    - Đối chiếu tự do cá nhân: [[Pháp quyền hiện đại - Quyền tự do mặc định]]
    - Cách soạn quy định: [[Nguyên tắc thiết kế chính sách]]
+   - Định hướng lai ghép: [[Quân chủ lập hiến cá nhân - Định hướng]]
+   - Áp dụng cải cách: [[Tân chính cá nhân - Áp lực và Nguồn lực]]
 3. [[Ánh xạ Quốc gia sang Cá nhân]]
 4. [[Kiến trúc Vận hành Đa tầng]]
 5. [[Rủi ro hệ thống và Nguyên tắc phòng ngừa]]
