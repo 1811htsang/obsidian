@@ -66,7 +66,7 @@
 | :--- | :--- | :--- | :--- |
 | **Mask ROM** | Cố định từ nhà máy | Ngẫu nhiên | Firmware sản xuất hàng loạt |
 | **EEPROM** | Chậm, giới hạn số lần ghi | Ngẫu nhiên | Cấu hình, tham số |
-| **Flash NOR** | Chậm, phải xóa theo khối | Ngẫu nhiên (như RAM) | Lưu mã chương trình |
+| **Flash NOR** | Chậm, phải xóa theo khối | \| RMB \|> Ngẫu nhiên (như RAM) | Lưu mã chương trình |
 | **Flash NAND** | Nhanh hơn NOR | Theo khối | Lưu trữ dữ liệu lớn |
 
 - **Lưu ý với Flash:** Mỗi khối chỉ chịu được số lần xóa có hạn → Cần kỹ thuật **Wear leveling** để phân tán việc ghi đều các khối, tránh hỏng sớm.

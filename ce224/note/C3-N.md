@@ -66,6 +66,14 @@ Khi dung lượng Cache tăng lên quá lớn, kích thước mạch điện dò
 - Set Associative Mapping (Ánh xạ Liên kết Theo Tập):
   - Kỹ thuật dung hòa giữa Direct và Fully Associative, chia Cache thành các tập (Set) như 2-way, 4-way, 8-way Set-Associative.
 
+<!-- RMB
+Với bài toán sử dụng Cache có ánh xạ Set, Block và Tag, cho định dạng địa chỉ và yêu cầu hỏi về bit thì nên tính toán như sau:
+
+- N set = 2^n, với n là số bit Set Index.
+- N block = 2^b, với b là số bit Block Offset.
+- Số bit Tag = Tổng số bit địa chỉ - (n + b).
+-->
+
 ---
 
 ## 6. Chính sách Ghi (Write Policies) & Bit Dirty
