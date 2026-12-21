@@ -1,6 +1,6 @@
 # Tổng hợp kiến thức cần ghi nhớ: Chương 4 - Bus, Bộ nhớ, I/O, Ngắt & Gỡ lỗi (C4.pdf)
 
-> Trước: [[ce224/note/C3-N]] · Tiếp theo: chương 5 (C5.pdf, chưa có note) · PDF: [C4.pdf](../pdf/C4.pdf)
+> Trước: [[ce224/note/C3-N]] · Tiếp theo: [[ce224/note/C5-N]] · PDF: [C4.pdf](../pdf/C4.pdf)
 > Liên quan: [[ce224/note/C2-N]] (bus, Memory-mapped I/O, ngắt và gỡ lỗi đã tóm tắt ở C2)
 
 **Môn học:** CE224 - Thiết kế Hệ thống Nhúng  
