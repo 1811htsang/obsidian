@@ -30,9 +30,9 @@ Documentation preparation,BHYT modification,,2026-12-16 → 2026-12-18,"Adding 3
 Report Finalize,"Project, CE201 - M5","PPTX Complete, M5 submit",2026-12-17 → 2026-12-19,"Minh đã hoàn thành, Report OK còn thiếu PPTX","CE201, CE224",Deprecated
 Planning restriction for Final Exam,Project,"Final Exam CE224, Final Exam CE437, Final Exam CE124",2026-12-17 → 2026-12-18,,Plan,Critical
 Planning restriction for CE124 project,,"Final Project Report CE124, BJT selection",2026-12-17 → 2026-12-18,,CE124,High
-Lab completion,Plan restriction for CE437 Lab,Lab 1 build,2026-12-17 → 2026-12-24,,CE437,High
+Lab completion,Plan restriction for CE437 Lab,Lab 1 build,2026-12-17 → 2026-12-31,,CE437,High
 Project tuning,,Final CE437 Project Report,2026-12-18 → 2026-12-19,,CE437,Deprecated
-Final Exam CE224,Planning restriction for Final Exam,,2027-01-04,,CE224,Critical
+Final Exam CE224,Planning restriction for Final Exam,Onboarding,2027-01-04,,CE224,Critical
 Final Exam CE437,Planning restriction for Final Exam,,2027-01-07,,CE437,Critical
 Final Exam CE124,Planning restriction for Final Exam,,2027-01-15,,CE124,Critical
 Final Project Report CE124,Planning restriction for CE124 project,,2027-01-18,,CE124,Critical
@@ -46,3 +46,11 @@ PPTX Complete,Report Finalize,M5 submit,2026-12-20 → 2026-12-21,,CE224,Depreca
 M5 submit,"CE201 - M5, Report Finalize, PPTX Complete",,2026-12-20,,CE201,Deprecated
 Lab 1 build,Lab completion,LAB 3 - 4 Build,2026-12-20,Need actual run on hardware for this,CE437,High
 LAB 3 - 4 Build,"Plan restriction for CE437 Lab, Lab 1 build",,2026-12-21 → 2026-12-23,,CE437,High
+Final report submission,Report submission review,,2027-01-07 → 2027-01-08,,CE501,Critical
+Report submission review,"Red mark received, Documentation reviewed",Final report submission,2027-01-02 → 2027-01-03,Done,CE501,Deprecated
+Red mark received,,Report submission review,2026-12-22,,CE501,Deprecated
+Documentation reviewed,,Report submission review,2026-12-22,,CE501,High
+difpy implementation,,,2026-12-18,,Tools,Deprecated
+Final Report Presentation,Slide preparation,,2027-01-22,,CE501,Critical
+Slide preparation,,Final Report Presentation,2026-12-23 → 2026-12-25,,CE501,Critical
+Onboarding,Final Exam CE224,,2027-01-05,,Work,High
