@@ -69,8 +69,39 @@ r'e ≈ 25 mV / IE
 - Mô hình đơn giản (dùng trong các bài tập): bỏ qua `r'b` và `r'c`.
 - Nhìn từ cực B vào, mô hình gồm `r'e` mắc ở emitter và nguồn dòng phụ thuộc `αac·Ie ≈ βac·Ib` ở collector.
 - `IE` dùng để tính `r'e` là dòng DC tại điểm Q, vì vậy phải phân tích DC trước khi phân tích AC.
+- Tính VTH: giữ VCC, tháo base ra. R1 nối tiếp R2, lấy áp rơi trên R2.
+- Tính RTH: tắt VCC, nhìn vào AB. R1 song song R2.
+- RC, RE và transistor nằm ngoài phép tính Thevenin, chỉ dùng khi viết KVL.
 
-![Tương đương EC](/image/EC%20equipvalent.png)
+Hình ảnh bên dưới minh họa mạch phân áp dùng để tính RTH cho mạch khuếch đại BJT:
+
+```ascii
+(VCC bị ngắt)                                  
+    GND ───────── R1 ───┐                      
+                        │                      
+                        ●───── nút base (để hở)
+                        │                      
+    GND ───────── R2 ───┘  
+```
+
+Hình ảnh minh họa mạch phân áp dùng để tính VTH cho mạch khuếch đại BJT:
+
+```ascii
+                                       
+                R1 ─── VCC                              
+                │                      
+                │                      
+                │                      
+GND ─── V_th ───●───── nút base (để hở)
+                │                      
+                │                      
+                │                                
+                R2 ─── GND             
+```
+
+Hình ảnh khái quát mạch tương đương thevenin:
+
+![Tương đương Thevenin](/image/EC%20Thevenin.png)
 
 ### 2.3. Phân biệt βDC và βac
 
@@ -188,6 +219,8 @@ Nếu không có tụ bypass (như bài ở slide 6), `RE` xuất hiện trong m
 Rin(base) = βac × (r'e + RE)
 Av        = RC / (r'e + RE)
 ```
+
+| CRITICAL |> Lưu lý rằng khi RE không bypass thì r'e != RE, vẫn tính r'e = 25 mV / IE. RE chỉ xuất hiện trong công thức tính Av và Rin(base).
 
 Hệ quả:
 
