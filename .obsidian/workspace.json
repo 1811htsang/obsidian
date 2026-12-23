@@ -4,48 +4,31 @@
     "type": "split",
     "children": [
       {
-        "id": "16e9c21c3af83195",
+        "id": "c123d1a3ed1e2286",
         "type": "split",
         "children": [
           {
-            "id": "56ec0418d8319e83",
+            "id": "9e5d7f76a21da8f4",
             "type": "tabs",
-            "dimension": 72.34299516908213,
             "children": [
               {
-                "id": "8310cb14ff583aa7",
+                "id": "fe25c82e0cba20df",
                 "type": "leaf",
                 "state": {
-                  "type": "pdf",
-                  "state": {
-                    "file": "ce437/pdf/STM32_UM1850_API.pdf"
-                  },
-                  "icon": "lucide-file-text",
-                  "title": "STM32_UM1850_API"
-                }
-              },
-              {
-                "id": "07a17a34a99040b9",
-                "type": "leaf",
-                "state": {
-                  "type": "pdf",
-                  "state": {
-                    "file": "ce437/pdf/Lab3.pdf"
-                  },
-                  "icon": "lucide-file-text",
-                  "title": "Lab3"
+                  "type": "graph",
+                  "state": {},
+                  "icon": "lucide-git-fork",
+                  "title": "Graph view"
                 }
               }
-            ],
-            "currentTab": 1
+            ]
           },
           {
-            "id": "0088c3cc1dc298a9",
+            "id": "5fb49b273d758db9",
             "type": "tabs",
-            "dimension": 27.65700483091787,
             "children": [
               {
-                "id": "60037fa0d82cfa26",
+                "id": "d2f6fc069ecd2482",
                 "type": "leaf",
                 "pinned": true,
                 "state": {
@@ -83,8 +66,8 @@
                       "profileSourceId": "f8f44963-acc7-41c6-afa0-881a9282e02c",
                       "serial": {
                         "columns": 125,
-                        "data": "Windows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \r\n * Restored history at Sun Dec 20 2026 20:54:52 GMT+0700 (Indochina Time)\r\n\r\nWindows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\n\r\n * Restored history at Sun Dec 20 2026 21:08:29 GMT+0700 (Indochina Time)\r\n\r\nWindows PowerShell\r\nWindows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian>\u001b[1C\u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \r\n * Restored history at Mon Dec 21 2026 19:30:33 GMT+0700 (Indochina Time)\r\n\r\nWindows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \r\n * Restored history at Mon Dec 21 2026 21:26:44 GMT+0700 (Indochina Time)\r\n\r\nWindows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian>\u001b[1C\u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \r\n\u001b[1A\u001b[38C",
-                        "rows": 8,
+                        "data": "Windows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.   \r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> ",
+                        "rows": 18,
                         "scrollLine": -1
                       },
                       "userTitle": ""
@@ -309,8 +292,23 @@
       "obsidian42-brat:BRAT": false
     }
   },
-  "active": "60037fa0d82cfa26",
+  "active": "d2f6fc069ecd2482",
   "lastOpenFiles": [
+    "ce124/pdf/2N3904.PDF",
+    "out.txt",
+    "topics/electronic/Phân tích mạch BJT bằng đồ thị đặc tuyến.md",
+    "image/Specific DC loadline analysis.png",
+    "image/CC Thevenin.png",
+    "ce124/note/P1-N.md",
+    "ce124/pdf/2N3904.PDF.crdownload",
+    "topics/politize/Kiến trúc Vận hành Đa tầng.md",
+    "topics/electronic/Độ lợi Av Ai Ap của mạch khuếch đại BJT.md",
+    "topics/electronic/Xấp xỉ IE và IC khi phân tích BJT.md",
+    "topics/electronic/Vì sao RTH không cộng vào RE khi phân tích AC.md",
+    "topics/electronic/Giá trị VBE và VCE khi phân tích BJT.md",
+    "topics/electronic/Chứng minh các công thức Av Ai Ap mạch BJT.md",
+    "image/EC Thevenin.png",
+    "ce124/note/C4-N.md",
     "ce437/pdf/Lab3.pdf",
     "ce437/pdf/STM32_UM1850_API.pdf",
     "ce437/note/L1-N.md",
@@ -320,8 +318,6 @@
     "ce437/pdf/ISO 11898-2 2024.pdf",
     "ce437/pdf/ISO 11898-2.pdf.crdownload",
     "ce437/pdf/ISO 11898-1 2024.pdf",
-    "ce437/pdf/ISO_11898-1_2024.pdf.crdownload",
-    "ce437/pdf/can20.pdf.crdownload",
     "ce437/note/M1-N.md",
     "topics/electronic/Phương pháp giải bài toán Diode.md",
     "topics/politize/Tân chính cá nhân - Áp lực và Nguồn lực.md",
@@ -335,26 +331,15 @@
     "topics/electronic/Khuếch đại cùng pha trong mạch Cực nền chung.md",
     "topics/electronic/Khuếch đại cực thu chung (CC).md",
     "topics/electronic/Khuếch đại đảo trong mạch Cực phát chung.md",
-    "ce124/note/P1-N.md",
     "templates/img.md",
     "templates/goto.md",
     "image/Pasted image 20261219220203.png",
     "image/Pasted image 20261219213704.png",
-    "Untitled.md",
     "image/Pasted image 20261219155832.png",
     "image/Pasted image 20261219155826.png",
     "image/Pasted image 20261219155821.png",
     "image/Pasted image 20261219155806.png",
     "image/Pasted image 20261219155753.png",
-    "image/Pasted image 20261219155720.png",
-    "Pasted image 20261219155652.png",
-    "ce224/note/C1-N.md",
-    "ce437/note/M3-N.md",
-    "topics/methodology/rule/Nguyên tắc thiết kế chính sách.md",
-    "topics/methodology/rule/Nguyên tắc phân mảnh tác vụ và phân tách.md",
-    "ce224/note/C4-N.md",
-    "topics/electronic/So sánh dòng mắt lưới và thế nút.md",
-    "topics/electronic/Định lý tương đương.md",
     "Untitled.canvas"
   ]
 }

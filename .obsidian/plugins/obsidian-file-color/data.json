@@ -1,6 +1,182 @@
 {
   "cascadeColors": false,
-  "colorBackground": false,
-  "palette": [],
-  "fileColors": []
+  "colorBackground": true,
+  "palette": [
+    {
+      "id": "jnb6TxZehBVHBGCdcw3mo",
+      "name": "CE124 Color",
+      "value": "#38bdf8"
+    },
+    {
+      "id": "-mXgjZC00JDi7rDMFUgga",
+      "name": "CE224 Color",
+      "value": "#818cf8"
+    },
+    {
+      "id": "t_o3IcIVu2tGNRfFcjScx",
+      "name": "CE437 Color",
+      "value": "#c084fc"
+    },
+    {
+      "id": "mCGT8TXlMKry_N_HyAsUB",
+      "name": "Subject note",
+      "value": "#fbbf24"
+    },
+    {
+      "id": "CeeD_F-KnmVOeToawaVAO",
+      "name": "pdf",
+      "value": "#ef4444"
+    },
+    {
+      "id": "2zLGXunlqamupVtWrPzmV",
+      "name": "azki",
+      "value": "#6ee7b7"
+    },
+    {
+      "id": "EaxBU7xQHn2zC8ObqSB5S",
+      "name": "image",
+      "value": "#34d399"
+    },
+    {
+      "id": "0uQYz_JyZDXrWie87xDGC",
+      "name": "xlsx",
+      "value": "#22c55e"
+    },
+    {
+      "id": "tF6s9N0aIIdOe7fdYLmCj",
+      "name": "template",
+      "value": "#94a3b8"
+    },
+    {
+      "id": "KDRJ11XK80K0H9OciAvzK",
+      "name": "topics",
+      "value": "#f59e0b"
+    },
+    {
+      "id": "IMJ7BoYHYbw_eFXtpEKem",
+      "name": "elec",
+      "value": "#facc15"
+    },
+    {
+      "id": "MuEGrsmZAuUJnXYjmUIVS",
+      "name": "tech",
+      "value": "#3b82f6"
+    },
+    {
+      "id": "YGJvvY8cBnbAf3iHdnezC",
+      "name": "method",
+      "value": "#a855f7"
+    },
+    {
+      "id": "fzsfo_cNMBLBQS1VupV6w",
+      "name": "rule",
+      "value": "#fb923c"
+    },
+    {
+      "id": "njquztLv-ogCc_cwstOeR",
+      "name": "test",
+      "value": "#a3e635"
+    },
+    {
+      "id": "3LpWQ6Lu_2aFmUaJHgw6k",
+      "name": "philo",
+      "value": "#e879f9"
+    },
+    {
+      "id": "i0-u69T85p2SL_qTg7Af8",
+      "name": "polit",
+      "value": "#d4a373"
+    },
+    {
+      "id": "zxpw2Qgt3sDhknqqW2Npi",
+      "name": "data",
+      "value": "#06b6d4"
+    }
+  ],
+  "fileColors": [
+    {
+      "path": "ce124",
+      "color": "jnb6TxZehBVHBGCdcw3mo"
+    },
+    {
+      "path": "ce224",
+      "color": "-mXgjZC00JDi7rDMFUgga"
+    },
+    {
+      "path": "ce437",
+      "color": "t_o3IcIVu2tGNRfFcjScx"
+    },
+    {
+      "path": "data",
+      "color": "zxpw2Qgt3sDhknqqW2Npi"
+    },
+    {
+      "path": "image",
+      "color": "EaxBU7xQHn2zC8ObqSB5S"
+    },
+    {
+      "path": "pdf",
+      "color": "CeeD_F-KnmVOeToawaVAO"
+    },
+    {
+      "path": "templates",
+      "color": "tF6s9N0aIIdOe7fdYLmCj"
+    },
+    {
+      "path": "topics",
+      "color": "KDRJ11XK80K0H9OciAvzK"
+    },
+    {
+      "path": "xlsx",
+      "color": "0uQYz_JyZDXrWie87xDGC"
+    },
+    {
+      "path": "azki",
+      "color": "2zLGXunlqamupVtWrPzmV"
+    },
+    {
+      "path": "ce124/note",
+      "color": "mCGT8TXlMKry_N_HyAsUB"
+    },
+    {
+      "path": "ce124/pdf",
+      "color": "CeeD_F-KnmVOeToawaVAO"
+    },
+    {
+      "path": "ce224/note",
+      "color": "mCGT8TXlMKry_N_HyAsUB"
+    },
+    {
+      "path": "ce224/pdf",
+      "color": "CeeD_F-KnmVOeToawaVAO"
+    },
+    {
+      "path": "ce437/note",
+      "color": "mCGT8TXlMKry_N_HyAsUB"
+    },
+    {
+      "path": "ce437/pdf",
+      "color": "CeeD_F-KnmVOeToawaVAO"
+    },
+    {
+      "path": "topics/electronic",
+      "color": "IMJ7BoYHYbw_eFXtpEKem"
+    },
+    {
+      "path": "topics/methodology",
+      "color": "YGJvvY8cBnbAf3iHdnezC"
+    },
+    {
+      "path": "topics/philosophy",
+      "color": "3LpWQ6Lu_2aFmUaJHgw6k"
+    },
+    {
+      "path": "topics/politize",
+      "color": "i0-u69T85p2SL_qTg7Af8"
+    },
+    {
+      "path": "topics/technical",
+      "color": "MuEGrsmZAuUJnXYjmUIVS"
+    }
+  ]
 }
