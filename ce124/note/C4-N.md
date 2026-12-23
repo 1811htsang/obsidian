@@ -211,6 +211,8 @@ Av' = Rc / r'e
 
 `RL` không ảnh hưởng đến phân tích DC.
 
+| CRITICAL |> Khi đề bài không cho `RL`, xem như không có tải. Khi đề cho `RL`, phải tính `Rc = RC ∥ RL` để tính `Av`. Ghi chú này áp dụng cho mạch CC.
+
 ### 4.4. Khi RE không được bypass
 
 Nếu không có tụ bypass (như bài ở slide 6), `RE` xuất hiện trong mạch AC:
@@ -243,6 +245,8 @@ Vì phần dòng rẽ vào phân áp làm hao hụt, `Ai < βac`. Định nghĩa
 
 Cách tính tương đương: `Ai = Av × Rin / Rc` (với `Rc` là điện trở tải AC ở collector khi tính `Ic`).
 
+| CRITICAL |> Dùng Rin(base) chứ không dùng Rin để tính Ai. Vì Ai là tỉ số dòng vào và dòng ra, dòng vào là Iin (từ nguồn tín hiệu), còn Rin(base) chỉ là điện trở nhìn từ chân base của transistor.
+
 ## 5. Mạch khuếch đại CC
 
 CC còn gọi là mạch lặp emitter (emitter follower).
@@ -267,6 +271,10 @@ VC = VCC
 VCE = VCC − VE
 ```
 
+Mạch tương đương Thevenin như hình bên dưới:
+
+![Mạch tương đương Thevenin](/image/CC%20Thevenin.png)
+
 ### 5.3. Công thức AC (slide 10)
 
 ```text
@@ -285,6 +293,8 @@ Ghi chú:
 - Công thức `Rin(base) ≈ βac × Re` rất hữu ích: tải `Re` ở emitter được "nhân" lên `βac` lần khi nhìn từ base, nên `Rin` lớn.
 - Vì `Av ≈ 1` nên `Ap ≈ Ai`.
 - `Ai = Ie / Iin`. Có thể tính nhanh bằng `Ai = Av × Rin / Re`.
+
+| CRITICAL |> Trong công thức Av, mạch EC lẫn mạch CC đều tham khảo nguyên tắc đầu ra có tải AC RL ở collector (CE) hoặc emitter (CC). Khi đề không cho RL, xem như không có tải. r'e vẫn phải có trong mẫu số Av, vì r'e là điện trở nhìn từ chân emitter của transistor.
 
 ## 6. Mạch khuếch đại CB
 
@@ -352,6 +362,8 @@ Từ đồ thị (vùng phẳng, `VCE` từ khoảng 1,2 V trở lên):
 | 400 µA | ≈ 37,5 mA |
 | 500 µA | ≈ 47,5 mA |
 | 600 µA | ≈ 57 mA |
+
+| CRITICAL |> Giá trị IC là lấy từ điểm DC loadline cắt với đặc tuyến tương ứng của IB. Giá trị IC đọc từ đồ thị có thể khác với tính toán lý thuyết (IC = βDC × IB) vì βDC thay đổi theo dòng và nhiệt độ.
 
 Nhận xét: đồ thị cho `β` khoảng 90 đến 95, hơi nhỏ hơn `βDC = 100` ghi trong đề. Khi vẽ load line trên đồ thị, ta dùng số liệu đọc từ đặc tuyến.
 
@@ -511,7 +523,7 @@ Rin(base) = βac × r'e = 70 × 9,52 = 666 Ω
 Rin       = R1 ∥ R2 ∥ Rin(base) = 9,559k ∥ 666 = 623 Ω
 Rc        = RC ∥ RL = 3,3k ∥ 10k = 2,48 kΩ
 Av        = Rc / r'e = 2481 / 9,52 = 260,7
-Ai        = Ic / Iin = βac × RTH / (RTH + Rin(base)) = 70 × 9,559 / (9,559 + 0,666) = 65,4
+Ai        = Ic / Iin = βac × RTH / (RTH + Rin(base)) = 70 × 9,559 / (9,559 + 666) = 65,4
 Ap        = Av × Ai = 260,7 × 65,4 ≈ 17 000   (theo công thức slide)
 ```
 
