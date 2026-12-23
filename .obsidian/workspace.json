@@ -4,31 +4,60 @@
     "type": "split",
     "children": [
       {
-        "id": "c123d1a3ed1e2286",
+        "id": "db45ad4301105da3",
         "type": "split",
         "children": [
           {
-            "id": "9e5d7f76a21da8f4",
+            "id": "b1476028258f9d89",
             "type": "tabs",
             "children": [
               {
-                "id": "fe25c82e0cba20df",
+                "id": "416e7388ea0334be",
                 "type": "leaf",
                 "state": {
-                  "type": "graph",
-                  "state": {},
-                  "icon": "lucide-git-fork",
-                  "title": "Graph view"
+                  "type": "pdf",
+                  "state": {
+                    "file": "ce224/pdf/C6.pdf"
+                  },
+                  "icon": "lucide-file-text",
+                  "title": "C6"
+                }
+              },
+              {
+                "id": "d9c7e9545fe6afa4",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "ce224/note/C6-N.md",
+                    "mode": "source",
+                    "source": true,
+                    "backlinks": null,
+                    "propertiesDisplay": null,
+                    "inlineTitle": null,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "C6-N"
                 }
               }
-            ]
+            ],
+            "currentTab": 1
           },
           {
-            "id": "5fb49b273d758db9",
+            "id": "864d5a650e0bf709",
             "type": "tabs",
             "children": [
               {
-                "id": "d2f6fc069ecd2482",
+                "id": "cd8d458d79058e00",
                 "type": "leaf",
                 "pinned": true,
                 "state": {
@@ -65,8 +94,8 @@
                       },
                       "profileSourceId": "f8f44963-acc7-41c6-afa0-881a9282e02c",
                       "serial": {
-                        "columns": 125,
-                        "data": "Windows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.   \r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> ",
+                        "columns": 175,
+                        "data": "Windows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> ",
                         "rows": 18,
                         "scrollLine": -1
                       },
@@ -272,11 +301,12 @@
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 8
       }
     ],
     "direction": "horizontal",
-    "width": 407.5
+    "width": 407.5,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -292,8 +322,18 @@
       "obsidian42-brat:BRAT": false
     }
   },
-  "active": "d2f6fc069ecd2482",
+  "active": "cd8d458d79058e00",
   "lastOpenFiles": [
+    "ce224/note/C6-N.md",
+    "ce224/pdf/C6.pdf",
+    "ce224/pdf/C5.pdf",
+    "ce224/note/C5-N.md",
+    "ce224/pdf/C4.pdf",
+    "ce437/note/M3-N.md",
+    "ce437/pdf/Lab3.pdf",
+    "topics/methodology/rule/Rule of Markdownlint.md",
+    "pdf/Linux Kernel Driver Training.pdf",
+    "pdf/linux-kernel.pdf.crdownload",
     "ce124/pdf/2N3904.PDF",
     "out.txt",
     "topics/electronic/Phân tích mạch BJT bằng đồ thị đặc tuyến.md",
@@ -309,15 +349,8 @@
     "topics/electronic/Chứng minh các công thức Av Ai Ap mạch BJT.md",
     "image/EC Thevenin.png",
     "ce124/note/C4-N.md",
-    "ce437/pdf/Lab3.pdf",
     "ce437/pdf/STM32_UM1850_API.pdf",
     "ce437/note/L1-N.md",
-    "ce437/pdf/BOSCH CAN Specification v2.pdf",
-    "ce437/pdf/AUTOSAR CRC Library.pdf",
-    "ce437/pdf/AUTOSAR CRC Library.pdf.crdownload",
-    "ce437/pdf/ISO 11898-2 2024.pdf",
-    "ce437/pdf/ISO 11898-2.pdf.crdownload",
-    "ce437/pdf/ISO 11898-1 2024.pdf",
     "ce437/note/M1-N.md",
     "topics/electronic/Phương pháp giải bài toán Diode.md",
     "topics/politize/Tân chính cá nhân - Áp lực và Nguồn lực.md",
@@ -329,10 +362,6 @@
     "ce124/note/C1-N.md",
     "ce124/note/C3-N.md",
     "topics/electronic/Khuếch đại cùng pha trong mạch Cực nền chung.md",
-    "topics/electronic/Khuếch đại cực thu chung (CC).md",
-    "topics/electronic/Khuếch đại đảo trong mạch Cực phát chung.md",
-    "templates/img.md",
-    "templates/goto.md",
     "image/Pasted image 20261219220203.png",
     "image/Pasted image 20261219213704.png",
     "image/Pasted image 20261219155832.png",
