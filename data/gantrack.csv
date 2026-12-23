@@ -1,13 +1,17 @@
 ﻿Name,Blocked by,Blocking,Date,Note,Tags,Urgency
-Project,"CE201 - M5, CE201 - CE224 - Model training completion","CE201 - M3, Report Finalize, Planning restriction for Final Exam",2026-11-26 → 2026-12-17,,CE224,Deprecated
-CE201 - M3,"Project, CE201 - M3 submit",CE201 - M4,2026-11-29,,CE201,Deprecated
-CE201 - M4,"CE201 - M3, CE224 - CE201 - uEDP implementation",CE201 - M5,2026-11-29 → 2026-12-06,,CE201,Deprecated
-CE201 - M5,"CE201 - M4, CE201 - CE224 - Model training completion, Buy screw, uEDP integration, M5 Documentation","Project, Report Finalize, M5 submit",2026-12-03 → 2026-12-17,,CE201,Deprecated
+Project,CE201 - M5 - P4,"Report Finalize, Planning restriction for Final Exam",2026-11-26 → 2026-12-17,,CE224,Deprecated
+CE201 - M3,CE201 - M3 submit,CE201 - M4 - P1,2026-11-29,,CE201,Deprecated
+CE201 - M4 - P1,CE201 - M3,CE201 - M4 - P2,2026-11-29 → 2026-12-02,"Tách từ CE201 - M4 (2026-11-29 → 2026-12-06), phần 1/2",CE201,Deprecated
+CE201 - M4 - P2,"CE201 - M4 - P1, CE224 - CE201 - uEDP implementation",CE201 - M5 - P2,2026-12-03 → 2026-12-06,"Tách từ CE201 - M4 (2026-11-29 → 2026-12-06), phần 2/2",CE201,Deprecated
+CE201 - M5 - P1,,CE201 - M5 - P2,2026-12-03 → 2026-12-06,"Tách từ CE201 - M5 (2026-12-03 → 2026-12-17), phần 1/4",CE201,Deprecated
+CE201 - M5 - P2,"CE201 - M5 - P1, CE201 - M4 - P2",CE201 - M5 - P3,2026-12-07 → 2026-12-11,"Tách từ CE201 - M5 (2026-12-03 → 2026-12-17), phần 2/4",CE201,Deprecated
+CE201 - M5 - P3,"CE201 - M5 - P2, CE201 - CE224 - Model training completion, Buy screw",CE201 - M5 - P4,2026-12-12 → 2026-12-15,"Tách từ CE201 - M5 (2026-12-03 → 2026-12-17), phần 3/4",CE201,Deprecated
+CE201 - M5 - P4,"CE201 - M5 - P3, uEDP integration, M5 Documentation",Project,2026-12-16 → 2026-12-17,"Tách từ CE201 - M5 (2026-12-03 → 2026-12-17), phần 4/4",CE201,Deprecated
 CE224 - Lab 3,,,2026-11-29,,CE224,Deprecated
-CE201 - CE224 - Model training completion,,"Project, CE201 - M5",2026-11-29 → 2026-12-10,,"CE224, CE201",Deprecated
-CE224 - CE201 - uEDP implementation,"CE224 - CE201 - I2S implementation config, CE224 - CE201 - Yd propose review",CE201 - M4,2026-11-29 → 2026-12-03,Đã hoàn thành,"CE224, CE201",Deprecated
+CE201 - CE224 - Model training completion,,CE201 - M5 - P3,2026-11-29 → 2026-12-10,,"CE224, CE201",Deprecated
+CE224 - CE201 - uEDP implementation,CE224 - CE201 - I2S implementation config,CE201 - M4 - P2,2026-11-29 → 2026-12-03,Đã hoàn thành,"CE224, CE201",Deprecated
 CE201 - M3 submit,,CE201 - M3,2026-11-29,,CE201,Deprecated
-CE224 - CE201 - Yd propose review,,"CE224 - CE201 - I2S implementation config, CE224 - CE201 - uEDP implementation",2026-11-29,,"CE224, CE201",Deprecated
+CE224 - CE201 - Yd propose review,,CE224 - CE201 - I2S implementation config,2026-11-29,,"CE224, CE201",Deprecated
 CE224 - CE201 - I2S implementation config,CE224 - CE201 - Yd propose review,CE224 - CE201 - uEDP implementation,2026-11-30 → 2026-12-01,,"CE224, CE201",Deprecated
 uEDP - proto integration,,,2026-12-02 → 2026-12-04,,uEDP,Deprecated
 Bugfix v2 for Rv1.1.7,,"Setup regression testobj-v0 for Rv1.1.7-bf1-i0, Merge window slide for feature in each intergration",2026-12-06 → 2026-12-08,,uEDP,Deprecated
@@ -19,33 +23,36 @@ Event-driven vs Co-routines,,,2026-12-08,,Obsidian,Deprecated
 Mapping P ISR into core API,,Merge window slide for feature in each intergration,2026-12-08 → 2026-12-10,,"uEDP, Obsidian",Deprecated
 Merge window slide for feature in each intergration,"Mapping P ISR into core API, Bugfix v2 for Rv1.1.7",,2026-12-09 → 2026-12-11,,uEDP,Deprecated
 Update matrxasen,,,2026-12-10 → 2026-12-11,,Tools,Deprecated
-Buy screw,,CE201 - M5,2026-12-12,,"CE201, CE224",Deprecated
-uEDP integration,,CE201 - M5,2026-12-13 → 2026-12-14,,"CE201, CE224",High
+Buy screw,,CE201 - M5 - P3,2026-12-12,,"CE201, CE224",Deprecated
+uEDP integration,,CE201 - M5 - P4,2026-12-13 → 2026-12-14,,"CE201, CE224",High
 SDMMC conversion,,,2026-12-14,,"CE201, CE224",Deprecated
 Update new methodolgy section,,,2026-12-14 → 2026-12-15,,Obsidian,Deprecated
-M5 Documentation,,CE201 - M5,2026-12-14 → 2026-12-16,,CE201,Deprecated
+M5 Documentation,,CE201 - M5 - P4,2026-12-14 → 2026-12-16,,CE201,Deprecated
 Course registration,,,2027-01-11,,DKHP,Low
 BHYT modification,,Documentation preparation,2026-12-16 → 2026-12-18,,Adecco,Deprecated
 Documentation preparation,BHYT modification,,2026-12-16 → 2026-12-18,"Adding 3x4 Photocard, Get transcript",Adecco,Deprecated
-Report Finalize,"Project, CE201 - M5","PPTX Complete, M5 submit",2026-12-17 → 2026-12-19,"Minh đã hoàn thành, Report OK còn thiếu PPTX","CE201, CE224",Deprecated
+Report Finalize,Project,PPTX Complete,2026-12-17 → 2026-12-19,"Minh đã hoàn thành, Report OK còn thiếu PPTX","CE201, CE224",Deprecated
 Planning restriction for Final Exam,Project,"Final Exam CE224, Final Exam CE437, Final Exam CE124",2026-12-17 → 2026-12-18,,Plan,Critical
 Planning restriction for CE124 project,,"Final Project Report CE124, BJT selection",2026-12-17 → 2026-12-18,,CE124,High
-Lab completion,Plan restriction for CE437 Lab,Lab 1 build,2026-12-17 → 2026-12-31,,CE437,High
+Lab completion - P1,,Lab completion - P2,2026-12-17 → 2026-12-20,"Tách từ Lab completion (2026-12-17 → 2026-12-31), phần 1/4",CE437,High
+Lab completion - P2,Lab completion - P1,Lab completion - P3,2026-12-21 → 2026-12-23,"Tách từ Lab completion (2026-12-17 → 2026-12-31), phần 2/4",CE437,High
+Lab completion - P3,"Lab completion - P2, LAB 3 - 4 Build",Lab completion - P4,2026-12-24 → 2026-12-28,"Tách từ Lab completion (2026-12-17 → 2026-12-31), phần 3/4",CE437,High
+Lab completion - P4,Lab completion - P3,,2026-12-29 → 2026-12-31,"Tách từ Lab completion (2026-12-17 → 2026-12-31), phần 4/4",CE437,High
 Project tuning,,Final CE437 Project Report,2026-12-18 → 2026-12-19,,CE437,Deprecated
 Final Exam CE224,Planning restriction for Final Exam,Onboarding,2027-01-04,,CE224,Critical
 Final Exam CE437,Planning restriction for Final Exam,,2027-01-07,,CE437,Critical
 Final Exam CE124,Planning restriction for Final Exam,,2027-01-15,,CE124,Critical
-Final Project Report CE124,Planning restriction for CE124 project,,2027-01-18,,CE124,Critical
+Final Project Report CE124,"Planning restriction for CE124 project, Product Soldering",,2027-01-18,,CE124,Critical
 BJT selection,Planning restriction for CE124 project,Circuit Planning and Simulation,2026-12-17,2N3904,CE124,Deprecated
-Plan restriction for CE437 Lab,,"Lab completion, LAB 3 - 4 Build",2026-12-17 → 2026-12-19,,,Critical
+Plan restriction for CE437 Lab,,Lab 1 build,2026-12-17 → 2026-12-19,,Plan,Critical
 Final CE437 Project Report,"Planning restriction for CE437 project, Project tuning",,2026-12-28,,CE437,Critical
-Planning restriction for CE437 project,,Final CE437 Project Report,2026-12-17,,CE437,High
+Planning restriction for CE437 project,,Final CE437 Project Report,2026-12-17,,Plan,High
 Circuit Planning and Simulation,BJT selection,Product Soldering,2026-12-19,"Đã hoàn thành, còn peer review",CE124,Deprecated
-Product Soldering,Circuit Planning and Simulation,,2026-12-22 → 2026-12-24,,CE124,High
+Product Soldering,Circuit Planning and Simulation,Final Project Report CE124,2026-12-22 → 2026-12-24,,CE124,High
 PPTX Complete,Report Finalize,M5 submit,2026-12-20 → 2026-12-21,,CE224,Deprecated
-M5 submit,"CE201 - M5, Report Finalize, PPTX Complete",,2026-12-20,,CE201,Deprecated
-Lab 1 build,Lab completion,LAB 3 - 4 Build,2026-12-20,Need actual run on hardware for this,CE437,High
-LAB 3 - 4 Build,"Plan restriction for CE437 Lab, Lab 1 build",,2026-12-21 → 2026-12-23,,CE437,High
+M5 submit,PPTX Complete,,2026-12-20,,CE201,Deprecated
+Lab 1 build,Plan restriction for CE437 Lab,LAB 3 - 4 Build,2026-12-20,Need actual run on hardware for this,CE437,High
+LAB 3 - 4 Build,Lab 1 build,Lab completion - P3,2026-12-21 → 2026-12-23,,CE437,High
 Final report submission,Report submission review,,2027-01-07 → 2027-01-08,,CE501,Critical
 Report submission review,"Red mark received, Documentation reviewed",Final report submission,2027-01-02 → 2027-01-03,Done,CE501,Deprecated
 Red mark received,,Report submission review,2026-12-22,,CE501,Deprecated
