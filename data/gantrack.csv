@@ -6,7 +6,7 @@ CE201 - M4 - P2,"CE201 - M4 - P1, CE224 - CE201 - uEDP implementation",CE201 - M
 CE201 - M5 - P1,,CE201 - M5 - P2,2026-12-03 → 2026-12-06,"Tách từ CE201 - M5 (2026-12-03 → 2026-12-17), phần 1/4",CE201,Deprecated
 CE201 - M5 - P2,"CE201 - M5 - P1, CE201 - M4 - P2",CE201 - M5 - P3,2026-12-07 → 2026-12-11,"Tách từ CE201 - M5 (2026-12-03 → 2026-12-17), phần 2/4",CE201,Deprecated
 CE201 - M5 - P3,"CE201 - M5 - P2, CE201 - CE224 - Model training completion, Buy screw",CE201 - M5 - P4,2026-12-12 → 2026-12-15,"Tách từ CE201 - M5 (2026-12-03 → 2026-12-17), phần 3/4",CE201,Deprecated
-CE201 - M5 - P4,"CE201 - M5 - P3, uEDP integration, M5 Documentation",Project,2026-12-16 → 2026-12-17,"Tách từ CE201 - M5 (2026-12-03 → 2026-12-17), phần 4/4",CE201,Deprecated
+CE201 - M5 - P4,"CE201 - M5 - P3, uEDP integration, M5 Documentation","Project, Online report",2026-12-16 → 2026-12-17,"Tách từ CE201 - M5 (2026-12-03 → 2026-12-17), phần 4/4",CE201,Deprecated
 CE224 - Lab 3,,,2026-11-29,,CE224,Deprecated
 CE201 - CE224 - Model training completion,,CE201 - M5 - P3,2026-11-29 → 2026-12-10,,"CE224, CE201",Deprecated
 CE224 - CE201 - uEDP implementation,CE224 - CE201 - I2S implementation config,CE201 - M4 - P2,2026-11-29 → 2026-12-03,Đã hoàn thành,"CE224, CE201",Deprecated
@@ -24,7 +24,7 @@ Mapping P ISR into core API,,Merge window slide for feature in each intergration
 Merge window slide for feature in each intergration,"Mapping P ISR into core API, Bugfix v2 for Rv1.1.7",,2026-12-09 → 2026-12-11,,uEDP,Deprecated
 Update matrxasen,,,2026-12-10 → 2026-12-11,,Tools,Deprecated
 Buy screw,,CE201 - M5 - P3,2026-12-12,,"CE201, CE224",Deprecated
-uEDP integration,,CE201 - M5 - P4,2026-12-13 → 2026-12-14,,"CE201, CE224",High
+uEDP integration,,CE201 - M5 - P4,2026-12-13 → 2026-12-14,Move sang DA2,"CE201, CE224",Deprecated
 SDMMC conversion,,,2026-12-14,,"CE201, CE224",Deprecated
 Update new methodolgy section,,,2026-12-14 → 2026-12-15,,Obsidian,Deprecated
 M5 Documentation,,CE201 - M5 - P4,2026-12-14 → 2026-12-16,,CE201,Deprecated
@@ -36,7 +36,7 @@ Planning restriction for Final Exam,Project,"Final Exam CE224, Final Exam CE437,
 Planning restriction for CE124 project,,"Final Project Report CE124, BJT selection",2026-12-17 → 2026-12-18,,CE124,High
 Lab completion - P1,,Lab completion - P2,2026-12-17 → 2026-12-20,"Tách từ Lab completion (2026-12-17 → 2026-12-31), phần 1/4",CE437,High
 Lab completion - P2,Lab completion - P1,Lab completion - P3,2026-12-21 → 2026-12-23,"Tách từ Lab completion (2026-12-17 → 2026-12-31), phần 2/4",CE437,High
-Lab completion - P3,"Lab completion - P2, LAB 3 - 4 Build",Lab completion - P4,2026-12-24 → 2026-12-28,"Tách từ Lab completion (2026-12-17 → 2026-12-31), phần 3/4",CE437,High
+Lab completion - P3,"Lab completion - P2, LAB 3 - 4 Build",Lab completion - P4,2026-12-24 → 2026-12-28,"Tách từ Lab completion (2026-12-17 → 2026-12-31), phần 3/4, hoàn thành base, chuyển sang 3 yêu cầu",CE437,High
 Lab completion - P4,Lab completion - P3,,2026-12-29 → 2026-12-31,"Tách từ Lab completion (2026-12-17 → 2026-12-31), phần 4/4",CE437,High
 Project tuning,,Final CE437 Project Report,2026-12-18 → 2026-12-19,,CE437,Deprecated
 Final Exam CE224,Planning restriction for Final Exam,Onboarding,2027-01-04,,CE224,Critical
@@ -61,3 +61,6 @@ difpy implementation,,,2026-12-18,,Tools,Deprecated
 Final Report Presentation,Slide preparation,,2027-01-22,,CE501,Critical
 Slide preparation,,Final Report Presentation,2026-12-23 → 2026-12-25,,CE501,Critical
 Onboarding,Final Exam CE224,,2027-01-05,,Work,High
+Online report,CE201 - M5 - P4,Offline report,2026-12-25,,CE201,Critical
+Offline report,Online report,Final submission,2026-12-29,,CE201,Critical
+Final submission,Offline report,,2026-12-31,,CE201,Critical
