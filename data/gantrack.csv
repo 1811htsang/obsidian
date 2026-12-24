@@ -34,9 +34,9 @@ Documentation preparation,BHYT modification,,2026-12-16 → 2026-12-18,"Adding 3
 Report Finalize,Project,"PPTX Complete, Refactor report from CE224",2026-12-17 → 2026-12-19,"Minh đã hoàn thành, Report OK còn thiếu PPTX","CE201, CE224",Deprecated
 Planning restriction for Final Exam,Project,"Final Exam CE224, Final Exam CE437, Final Exam CE124",2026-12-17 → 2026-12-18,,Plan,Critical
 Planning restriction for CE124 project,,"Final Project Report CE124, BJT selection",2026-12-17 → 2026-12-18,,CE124,High
-Lab completion - P1,,Lab completion - P2,2026-12-17 → 2026-12-20,"Tách từ Lab completion (2026-12-17 → 2026-12-31), phần 1/4",CE437,High
+Lab completion - P1,,Lab completion - P2,2026-12-17 → 2026-12-20,"Tách từ Lab completion (2026-12-17 → 2026-12-31), phần 1/4, wait for kt inspection",CE437,High
 Lab completion - P2,Lab completion - P1,Lab completion - P3,2026-12-21 → 2026-12-23,"Tách từ Lab completion (2026-12-17 → 2026-12-31), phần 2/4",CE437,High
-Lab completion - P3,"Lab completion - P2, LAB 3 - 4 Build",Lab completion - P4,2026-12-24 → 2026-12-28,"Tách từ Lab completion (2026-12-17 → 2026-12-31), phần 3/4, hoàn thành base, chuyển sang 3 yêu cầu",CE437,High
+Lab completion - P3,"Lab completion - P2, LAB 3 - 4 Build",Lab completion - P4,2026-12-24 → 2026-12-28,"Tách từ Lab completion (2026-12-17 → 2026-12-31), phần 3/4, hoàn thành base, chuyển sang 3 yêu cầu > Done, chuyển sang lab 4",CE437,High
 Lab completion - P4,Lab completion - P3,,2026-12-29 → 2026-12-31,"Tách từ Lab completion (2026-12-17 → 2026-12-31), phần 4/4",CE437,High
 Project tuning,,Final CE437 Project Report,2026-12-18 → 2026-12-19,,CE437,Deprecated
 Final Exam CE224,Planning restriction for Final Exam,Onboarding,2027-01-04,,CE224,Critical
@@ -51,8 +51,8 @@ Circuit Planning and Simulation,BJT selection,Product Soldering,2026-12-19,"Đã
 Product Soldering,Circuit Planning and Simulation,Final Project Report CE124,2026-12-22 → 2026-12-24,,CE124,High
 PPTX Complete,Report Finalize,M5 submit,2026-12-20 → 2026-12-21,,CE224,Deprecated
 M5 submit,PPTX Complete,,2026-12-20,,CE201,Deprecated
-Lab 1 build,Plan restriction for CE437 Lab,LAB 3 - 4 Build,2026-12-20,Need actual run on hardware for this,CE437,High
-LAB 3 - 4 Build,Lab 1 build,Lab completion - P3,2026-12-21 → 2026-12-23,,CE437,High
+Lab 1 build,"Plan restriction for CE437 Lab, CE437 Kit inspection",LAB 3 - 4 Build,2026-12-20,Need actual run on hardware for this,CE437,High
+LAB 3 - 4 Build,"Lab 1 build, CE437 Kit inspection",Lab completion - P3,2026-12-21 → 2026-12-23,,CE437,High
 Final report submission,"Report submission review, Add insights for CE502 report",,2027-01-07 → 2027-01-08,,CE502,Critical
 Report submission review,"Red mark received, Documentation reviewed",Final report submission,2027-01-02 → 2027-01-03,Done,CE502,Deprecated
 Red mark received,,Report submission review,2026-12-22,,CE502,Deprecated
@@ -68,3 +68,5 @@ CE201 review for CE206 plan,,,2026-12-24,,CE201,High
 Refactor report from CE224,Report Finalize,"Offline report, Add insight for CE201 report",2026-12-26,,CE201,High
 Add insight for CE201 report,Refactor report from CE224,,2026-12-26 → 2026-12-28,,CE201,High
 Add insights for CE502 report,,Final report submission,2026-12-28,,CE502,High
+Mini project submission,,,2026-12-30,,CE224,Critical
+CE437 Kit inspection,,"Lab 1 build, LAB 3 - 4 Build",2026-12-28 → 2026-12-31,,CE437,Medium

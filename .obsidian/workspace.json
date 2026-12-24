@@ -10,6 +10,7 @@
           {
             "id": "b1476028258f9d89",
             "type": "tabs",
+            "dimension": 71.49758454106279,
             "children": [
               {
                 "id": "416e7388ea0334be",
@@ -29,9 +30,9 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "ce224/note/C6-N.md",
+                    "file": "ce124/note/P1-FR4-N.md",
                     "mode": "source",
-                    "source": true,
+                    "source": false,
                     "backlinks": null,
                     "propertiesDisplay": null,
                     "inlineTitle": null,
@@ -46,7 +47,7 @@
                     }
                   },
                   "icon": "lucide-file",
-                  "title": "C6-N"
+                  "title": "P1-FR4-N"
                 }
               }
             ],
@@ -55,6 +56,7 @@
           {
             "id": "864d5a650e0bf709",
             "type": "tabs",
+            "dimension": 28.502415458937197,
             "children": [
               {
                 "id": "cd8d458d79058e00",
@@ -94,9 +96,9 @@
                       },
                       "profileSourceId": "f8f44963-acc7-41c6-afa0-881a9282e02c",
                       "serial": {
-                        "columns": 175,
-                        "data": "Windows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> ",
-                        "rows": 18,
+                        "columns": 125,
+                        "data": "Windows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \r\n * Restored history at Thu Dec 24 2026 20:54:25 GMT+0700 (Indochina Time)\r\n\r\nWindows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nWindows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian>\u001b[1C\u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \r\n\u001b[1A\u001b[38C",
+                        "rows": 8,
                         "scrollLine": -1
                       },
                       "userTitle": ""
@@ -296,17 +298,16 @@
             "state": {
               "type": "git-history-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "git-history-view"
+              "icon": "history",
+              "title": "History"
             }
           }
         ],
-        "currentTab": 8
+        "currentTab": 7
       }
     ],
     "direction": "horizontal",
-    "width": 407.5,
-    "collapsed": true
+    "width": 407.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -324,7 +325,21 @@
   },
   "active": "cd8d458d79058e00",
   "lastOpenFiles": [
+    "ce124/note/P1-FR4-N.md",
     "ce224/note/C6-N.md",
+    "ce124/note/bo_tri_FR4_10x15.md.crdownload",
+    "image/FR4 assignment.png",
+    "ce224/pdf/Quiz 2.pdf",
+    "image/bo_tri_FR4_10x15.png.crdownload",
+    "image/Pasted image 20261219155720.png",
+    "image/Pasted image 20261219155753.png",
+    "image/Pasted image 20261219155806.png",
+    "image/Pasted image 20261219155821.png",
+    "image/Pasted image 20261219155826.png",
+    "image/Pasted image 20261219155832.png",
+    "image/Pasted image 20261219213704.png",
+    "image/Pasted image 20261219220203.png",
+    "image/Specific DC loadline analysis.png",
     "ce224/pdf/C6.pdf",
     "ce224/pdf/C5.pdf",
     "ce224/note/C5-N.md",
@@ -335,21 +350,15 @@
     "pdf/Linux Kernel Driver Training.pdf",
     "pdf/linux-kernel.pdf.crdownload",
     "ce124/pdf/2N3904.PDF",
-    "out.txt",
     "topics/electronic/Phân tích mạch BJT bằng đồ thị đặc tuyến.md",
-    "image/Specific DC loadline analysis.png",
-    "image/CC Thevenin.png",
     "ce124/note/P1-N.md",
-    "ce124/pdf/2N3904.PDF.crdownload",
     "topics/politize/Kiến trúc Vận hành Đa tầng.md",
     "topics/electronic/Độ lợi Av Ai Ap của mạch khuếch đại BJT.md",
     "topics/electronic/Xấp xỉ IE và IC khi phân tích BJT.md",
     "topics/electronic/Vì sao RTH không cộng vào RE khi phân tích AC.md",
     "topics/electronic/Giá trị VBE và VCE khi phân tích BJT.md",
     "topics/electronic/Chứng minh các công thức Av Ai Ap mạch BJT.md",
-    "image/EC Thevenin.png",
     "ce124/note/C4-N.md",
-    "ce437/pdf/STM32_UM1850_API.pdf",
     "ce437/note/L1-N.md",
     "ce437/note/M1-N.md",
     "topics/electronic/Phương pháp giải bài toán Diode.md",
@@ -362,13 +371,6 @@
     "ce124/note/C1-N.md",
     "ce124/note/C3-N.md",
     "topics/electronic/Khuếch đại cùng pha trong mạch Cực nền chung.md",
-    "image/Pasted image 20261219220203.png",
-    "image/Pasted image 20261219213704.png",
-    "image/Pasted image 20261219155832.png",
-    "image/Pasted image 20261219155826.png",
-    "image/Pasted image 20261219155821.png",
-    "image/Pasted image 20261219155806.png",
-    "image/Pasted image 20261219155753.png",
     "Untitled.canvas"
   ]
 }
