@@ -8,3 +8,5 @@
 - Hiện tại thì đã done phần connection giữa server và local
 - Còn thiếu phần tool để hỗ trợ cài đặt firewall nhanh gọn
 - Setup local AI cho máy Linux (Fedora 42) để chạy các model AI offline, không cần internet.
+- Bổ sung tool cho phép model trả về kết quả khi hỏi về dữ liệu ngày tháng trên `data/gantrack.csv` và `data/events.csv`.
+- Thiết lập hạ tầng để thử nghiệm trước trên máy Linux server.
