@@ -1,0 +1,9 @@
+# Fast Note
+
+Đây là file ghi chú nhanh không phụ thuộc, dùng để đánh dấu nhanh các vấn đề cần lưu ý bổ sung trong `data/`.
+
+## 25/12/2026 10:04
+
+- Cài đặt `winscp` để getfile từ server về máy local.
+- Hiện tại thì đã done phần connection giữa server và local
+- Còn thiếu phần tool để hỗ trợ cài đặt firewall nhanh gọn
