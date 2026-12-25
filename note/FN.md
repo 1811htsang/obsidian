@@ -7,3 +7,4 @@
 - Cài đặt `winscp` để getfile từ server về máy local.
 - Hiện tại thì đã done phần connection giữa server và local
 - Còn thiếu phần tool để hỗ trợ cài đặt firewall nhanh gọn
+- Setup local AI cho máy Linux (Fedora 42) để chạy các model AI offline, không cần internet.
