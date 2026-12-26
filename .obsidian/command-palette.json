@@ -1,5 +1,8 @@
 {
   "pinned": [
-    "markdownlint:fix-all-current-file"
+    "markdownlint:fix-all-current-file",
+    "theme:toggle-light-dark",
+    "app:reload",
+    "obsidian-local-file-interface-plugin:local-file-interface-import"
   ]
 }

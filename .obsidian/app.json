@@ -3,7 +3,7 @@
   "showLineNumber": true,
   "tabSize": 2,
   "spellcheck": false,
-  "propertiesInDocument": "source",
+  "propertiesInDocument": "visible",
   "readableLineLength": false,
   "alwaysUpdateLinks": true,
   "showUnsupportedFiles": true,
@@ -15,5 +15,6 @@
     "landscape": false,
     "margin": "0",
     "downscalePercent": 100
-  }
+  },
+  "strictLineBreaks": false
 }

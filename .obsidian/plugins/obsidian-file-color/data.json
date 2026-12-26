@@ -91,6 +91,11 @@
       "id": "zxpw2Qgt3sDhknqqW2Npi",
       "name": "data",
       "value": "#06b6d4"
+    },
+    {
+      "id": "ZnaSjWsiBEiaeV9CVXLJE",
+      "name": "docs",
+      "value": "#3b82f6"
     }
   ],
   "fileColors": [
@@ -177,6 +182,14 @@
     {
       "path": "topics/technical",
       "color": "MuEGrsmZAuUJnXYjmUIVS"
+    },
+    {
+      "path": "docs",
+      "color": "ZnaSjWsiBEiaeV9CVXLJE"
+    },
+    {
+      "path": "note",
+      "color": "mCGT8TXlMKry_N_HyAsUB"
     }
   ]
 }
