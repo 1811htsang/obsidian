@@ -1,0 +1,26 @@
+{
+  "allowSingleClickOpenFolder": false,
+  "allowSingleClickOpenFolderAction": "disabled",
+  "alwaysHideNoteHeaders": false,
+  "defaultSortOrder": "alphabetical",
+  "enableScrollIntoView": true,
+  "enableSmoothScroll": true,
+  "enableTypewriterScroll": true,
+  "excludedNames": [],
+  "extraFileTypes": [],
+  "hideTabBar": false,
+  "includeBlockLinks": false,
+  "includeEmbeddedFiles": false,
+  "includedFileTypes": [
+    "markdown"
+  ],
+  "indexFilesAtTop": true,
+  "maximumItemsToOpen": "10",
+  "navigateInPlace": false,
+  "onlyShowFileName": false,
+  "openFoldersRecursively": false,
+  "tabGroupIds": [
+    "6d3443c70d8dcb22_dc884c35704c0822_@0"
+  ],
+  "warnOnReplace": false
+}

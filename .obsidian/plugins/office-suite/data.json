@@ -1,0 +1,399 @@
+{
+  "pdfAutoSave": false,
+  "pdfDefaultProfileId": "zotero-default",
+  "pdfProfiles": [
+    {
+      "id": "zotero-default",
+      "name": "Zotero Standard",
+      "description": "Standard Zotero palette with versatile academic & research tags",
+      "isBuiltIn": false,
+      "modifiedAt": 1798293113768,
+      "colors": [
+        {
+          "id": "green",
+          "hex": "#5fb236",
+          "name": "Green",
+          "tag": "New Info",
+          "rgb": [
+            0.37,
+            0.7,
+            0.22
+          ]
+        },
+        {
+          "id": "red",
+          "hex": "#ff6666",
+          "name": "Red",
+          "tag": "Important Points",
+          "rgb": [
+            1,
+            0.4,
+            0.4
+          ]
+        },
+        {
+          "id": "yellow",
+          "hex": "#ffd400",
+          "name": "Yellow",
+          "tag": "Processes",
+          "rgb": [
+            1,
+            0.83,
+            0
+          ]
+        },
+        {
+          "id": "blue",
+          "hex": "#2ea8e5",
+          "name": "Blue",
+          "tag": "Definitions & Questions",
+          "rgb": [
+            0.18,
+            0.66,
+            0.9
+          ]
+        },
+        {
+          "id": "purple",
+          "hex": "#a28ae5",
+          "name": "Purple",
+          "tag": "Theories & Claims",
+          "rgb": [
+            0.64,
+            0.54,
+            0.9
+          ]
+        },
+        {
+          "id": "magenta",
+          "hex": "#e56eee",
+          "name": "Magenta",
+          "tag": "Methodology & Proofs",
+          "rgb": [
+            0.9,
+            0.43,
+            0.93
+          ]
+        },
+        {
+          "id": "orange",
+          "hex": "#f19837",
+          "name": "Orange",
+          "tag": "Caveats & Objections",
+          "rgb": [
+            0.95,
+            0.6,
+            0.22
+          ]
+        },
+        {
+          "id": "gray",
+          "hex": "#aaaaaa",
+          "name": "Gray",
+          "tag": "References & Context",
+          "rgb": [
+            0.67,
+            0.67,
+            0.67
+          ]
+        }
+      ]
+    },
+    {
+      "id": "academic-research",
+      "name": "Academic Research",
+      "description": "Tailored for literature review, experimental analysis, and thesis papers",
+      "isBuiltIn": false,
+      "modifiedAt": 1798293113768,
+      "colors": [
+        {
+          "id": "red",
+          "hex": "#ff6666",
+          "name": "Red",
+          "tag": "Core Thesis / Claim",
+          "rgb": [
+            1,
+            0.4,
+            0.4
+          ]
+        },
+        {
+          "id": "green",
+          "hex": "#5fb236",
+          "name": "Green",
+          "tag": "Key Evidence / Finding",
+          "rgb": [
+            0.37,
+            0.7,
+            0.22
+          ]
+        },
+        {
+          "id": "yellow",
+          "hex": "#ffd400",
+          "name": "Yellow",
+          "tag": "Methodology & Setup",
+          "rgb": [
+            1,
+            0.83,
+            0
+          ]
+        },
+        {
+          "id": "blue",
+          "hex": "#2ea8e5",
+          "name": "Blue",
+          "tag": "Related Literature",
+          "rgb": [
+            0.18,
+            0.66,
+            0.9
+          ]
+        },
+        {
+          "id": "purple",
+          "hex": "#a28ae5",
+          "name": "Purple",
+          "tag": "Theoretical Framework",
+          "rgb": [
+            0.64,
+            0.54,
+            0.9
+          ]
+        },
+        {
+          "id": "orange",
+          "hex": "#f19837",
+          "name": "Orange",
+          "tag": "Limitation / Counterargument",
+          "rgb": [
+            0.95,
+            0.6,
+            0.22
+          ]
+        },
+        {
+          "id": "magenta",
+          "hex": "#e56eee",
+          "name": "Magenta",
+          "tag": "Novel Contribution",
+          "rgb": [
+            0.9,
+            0.43,
+            0.93
+          ]
+        },
+        {
+          "id": "gray",
+          "hex": "#aaaaaa",
+          "name": "Gray",
+          "tag": "Future Work & Citation",
+          "rgb": [
+            0.67,
+            0.67,
+            0.67
+          ]
+        }
+      ]
+    },
+    {
+      "id": "literature-review",
+      "name": "Literature & Book Review",
+      "description": "Designed for reading novels, essays, and humanistic analysis",
+      "isBuiltIn": false,
+      "modifiedAt": 1798293113768,
+      "colors": [
+        {
+          "id": "yellow",
+          "hex": "#ffd400",
+          "name": "Yellow",
+          "tag": "Memorable Quote",
+          "rgb": [
+            1,
+            0.83,
+            0
+          ]
+        },
+        {
+          "id": "green",
+          "hex": "#5fb236",
+          "name": "Green",
+          "tag": "Theme & Symbolism",
+          "rgb": [
+            0.37,
+            0.7,
+            0.22
+          ]
+        },
+        {
+          "id": "red",
+          "hex": "#ff6666",
+          "name": "Red",
+          "tag": "Plot Climax & Conflict",
+          "rgb": [
+            1,
+            0.4,
+            0.4
+          ]
+        },
+        {
+          "id": "blue",
+          "hex": "#2ea8e5",
+          "name": "Blue",
+          "tag": "Character Development",
+          "rgb": [
+            0.18,
+            0.66,
+            0.9
+          ]
+        },
+        {
+          "id": "purple",
+          "hex": "#a28ae5",
+          "name": "Purple",
+          "tag": "Historical Context",
+          "rgb": [
+            0.64,
+            0.54,
+            0.9
+          ]
+        },
+        {
+          "id": "orange",
+          "hex": "#f19837",
+          "name": "Orange",
+          "tag": "Author Tone & Voice",
+          "rgb": [
+            0.95,
+            0.6,
+            0.22
+          ]
+        },
+        {
+          "id": "magenta",
+          "hex": "#e56eee",
+          "name": "Magenta",
+          "tag": "Rhetoric & Style",
+          "rgb": [
+            0.9,
+            0.43,
+            0.93
+          ]
+        },
+        {
+          "id": "gray",
+          "hex": "#aaaaaa",
+          "name": "Gray",
+          "tag": "Personal Reflection",
+          "rgb": [
+            0.67,
+            0.67,
+            0.67
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legal-analysis",
+      "name": "Legal & Case Brief",
+      "description": "Optimized for case law, statutes, and jurisprudence briefs",
+      "isBuiltIn": false,
+      "modifiedAt": 1798293113768,
+      "colors": [
+        {
+          "id": "red",
+          "hex": "#ff6666",
+          "name": "Red",
+          "tag": "Holding / Court Ruling",
+          "rgb": [
+            1,
+            0.4,
+            0.4
+          ]
+        },
+        {
+          "id": "green",
+          "hex": "#5fb236",
+          "name": "Green",
+          "tag": "Legal Rule & Statute",
+          "rgb": [
+            0.37,
+            0.7,
+            0.22
+          ]
+        },
+        {
+          "id": "yellow",
+          "hex": "#ffd400",
+          "name": "Yellow",
+          "tag": "Procedural History",
+          "rgb": [
+            1,
+            0.83,
+            0
+          ]
+        },
+        {
+          "id": "blue",
+          "hex": "#2ea8e5",
+          "name": "Blue",
+          "tag": "Material Facts",
+          "rgb": [
+            0.18,
+            0.66,
+            0.9
+          ]
+        },
+        {
+          "id": "purple",
+          "hex": "#a28ae5",
+          "name": "Purple",
+          "tag": "Ratio Decidendi",
+          "rgb": [
+            0.64,
+            0.54,
+            0.9
+          ]
+        },
+        {
+          "id": "orange",
+          "hex": "#f19837",
+          "name": "Orange",
+          "tag": "Dissenting Opinion",
+          "rgb": [
+            0.95,
+            0.6,
+            0.22
+          ]
+        },
+        {
+          "id": "magenta",
+          "hex": "#e56eee",
+          "name": "Magenta",
+          "tag": "Statutory Interpretation",
+          "rgb": [
+            0.9,
+            0.43,
+            0.93
+          ]
+        },
+        {
+          "id": "gray",
+          "hex": "#aaaaaa",
+          "name": "Gray",
+          "tag": "Precedent & Citations",
+          "rgb": [
+            0.67,
+            0.67,
+            0.67
+          ]
+        }
+      ]
+    }
+  ],
+  "pdfFileSchemes": {},
+  "pptxDefaultViewMode": "single",
+  "pptxDefaultTransition": "auto",
+  "pptxShowSlideNumberBadge": true,
+  "pptxTransitionSpeed": "medium"
+}

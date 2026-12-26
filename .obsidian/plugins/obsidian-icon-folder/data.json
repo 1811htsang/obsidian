@@ -38,7 +38,6 @@
   "ce224": "LiNotebook",
   "ce437": "LiNotebook",
   "data": "IbDatabse",
-  "docs": "IbDocument",
   "image": "LiImages",
   "note": "LiNotebook",
   "pdf": "IbDocumentPhoto",
@@ -47,5 +46,6 @@
   "xlsx": "LiTable",
   "README.md": "LiSquareDashedMousePointer",
   "azki": "LiPenBox",
-  "markdownlint-config.json": "LiTableConfig"
+  "markdownlint-config.json": "LiTableConfig",
+  "docx": "IbDocument"
 }

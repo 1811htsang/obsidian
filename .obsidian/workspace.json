@@ -4,20 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "ae941134140f514e",
+        "id": "235d40f55fdde4c7",
         "type": "split",
         "children": [
           {
-            "id": "7a6be733874de025",
+            "id": "c54123129ab17b0a",
             "type": "tabs",
             "children": [
               {
-                "id": "38f81c6aec567b17",
+                "id": "63fd132948130d2e",
                 "type": "leaf",
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "README.md",
+                    "file": "ce224/note/C4-N.md",
                     "mode": "source",
                     "source": true,
                     "backlinks": null,
@@ -34,17 +34,56 @@
                     }
                   },
                   "icon": "lucide-file",
-                  "title": "README"
+                  "title": "C4-N"
+                }
+              },
+              {
+                "id": "644a2cc2da62ef7e",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "ce224/note/C5-N.md",
+                    "mode": "source",
+                    "source": true,
+                    "backlinks": null,
+                    "propertiesDisplay": null,
+                    "inlineTitle": null,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "C5-N"
+                }
+              },
+              {
+                "id": "1aea02f14c367558",
+                "type": "leaf",
+                "state": {
+                  "type": "pdf-editor-view",
+                  "state": {
+                    "file": "ce224/pdf/C8.pdf"
+                  },
+                  "icon": "file-text",
+                  "title": "C8"
                 }
               }
-            ]
+            ],
+            "currentTab": 1
           },
           {
-            "id": "b64d23b3b8572fce",
+            "id": "b8c7ac79c1f726b7",
             "type": "tabs",
             "children": [
               {
-                "id": "901058d6c0bd034d",
+                "id": "561fc081185c01a7",
                 "type": "leaf",
                 "pinned": true,
                 "state": {
@@ -82,7 +121,7 @@
                       "profileSourceId": "f8f44963-acc7-41c6-afa0-881a9282e02c",
                       "serial": {
                         "columns": 118,
-                        "data": "Windows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> ",
+                        "data": "PS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian>\u001b[1C",
                         "rows": 21,
                         "scrollLine": -1
                       },
@@ -126,29 +165,12 @@
             }
           },
           {
-            "id": "1151d9e4ac7c8827",
-            "type": "leaf",
-            "state": {
-              "type": "search",
-              "state": {
-                "query": "tag:#moc",
-                "matchingCase": false,
-                "explainSearch": false,
-                "collapseAll": false,
-                "extraContext": false,
-                "sortOrder": "alphabetical"
-              },
-              "icon": "lucide-search",
-              "title": "Search"
-            }
-          },
-          {
             "id": "1e8febfbb63bbd0a",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
               "state": {
-                "showSearch": false,
+                "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-bookmark",
@@ -286,9 +308,19 @@
               "icon": "history",
               "title": "History"
             }
+          },
+          {
+            "id": "e4e0e28d7cc91ffb",
+            "type": "leaf",
+            "state": {
+              "type": "git-graph",
+              "state": {},
+              "icon": "git-graph",
+              "title": "Git graph"
+            }
           }
         ],
-        "currentTab": 7
+        "currentTab": 9
       }
     ],
     "direction": "horizontal",
@@ -306,40 +338,50 @@
       "templater-obsidian:Templater": false,
       "cmdr:Web viewer": false,
       "obsidian42-brat:BRAT": false,
-      "markdown-table-editor:Open Markdown Table Editor": false
+      "markdown-table-editor:Open Markdown Table Editor": false,
+      "git-graph:Open Git graph": false
     }
   },
-  "active": "38f81c6aec567b17",
+  "active": "561fc081185c01a7",
   "lastOpenFiles": [
+    "ce224/note/C5-N.md",
+    "ce224/note/C4-N.md",
+    "ce224/pdf/C9.pdf",
+    "ce224/note/C9-N.md",
+    "ce224/note/C9-N.md.crdownload",
+    "ce224/note/C8-N.md",
+    "ce224/pdf/C8.pdf",
+    "ce224/note/C8-N.md.crdownload",
+    "ce224/note/C7-N.md",
+    "templates/subj.md",
+    "ce224/pdf/C7.pdf",
+    "ce224/note/C7-N.md.crdownload",
+    "ce224/note/C6-N.md",
+    "templates/topik.md",
+    "templates/lcmt.md",
+    "templates/Template_Chu-de-ngoai.md.crdownload",
+    "templates/Template_Mon-hoc.md.crdownload",
+    "topics/politize/Nguồn lực và Hạ tầng.md",
+    "ce224/note/C2-N.md",
+    "ce224/note/C1-N.md",
+    "topics/politize/Case Study - Chuyển giao Quyền lực và Tha hóa Kỹ trị.md",
+    "README.md",
     "topics/technical/Cheat Sheet llamadcpp.md",
     "icons/icon-brew/Document.svg",
     "icons/icon-brew/Databse.svg",
     "icons/icon-brew.zip",
-    "README.md",
     "markdownlint-config.json",
     "icons/icon-brew/DocumentPhoto.svg",
-    "icons/icon-brew",
-    "icons",
     "icons/abc.svg",
-    "icons/icons",
-    "icons/lucide-icons.zip",
     "icons/readme.svg",
     "icons/react_ts.svg",
     "icons/react.svg",
     "icons/rc.svg",
     "icons/rbxmk.svg",
     "icons/razor.svg",
-    "data/gantrack_sorted.csv.crdownload",
-    "docs/Report CE201.docx",
-    "docs",
-    "pdf/RP-IE105-P21.pdf",
     "ce124/note/P1-FR4-N.md",
-    "ce224/note/C4-N.md",
-    "ce224/note/C1-N.md",
     "Untitled.md",
     "note/FN.md",
-    "ce224/note/C6-N.md",
-    "ce224/note/C5-N.md",
     "ce437/note/M3-N.md",
     "topics/methodology/rule/Rule of Markdownlint.md",
     "topics/electronic/Phân tích mạch BJT bằng đồ thị đặc tuyến.md",
@@ -347,15 +389,6 @@
     "topics/politize/Kiến trúc Vận hành Đa tầng.md",
     "topics/electronic/Độ lợi Av Ai Ap của mạch khuếch đại BJT.md",
     "topics/electronic/Xấp xỉ IE và IC khi phân tích BJT.md",
-    "topics/electronic/Vì sao RTH không cộng vào RE khi phân tích AC.md",
-    "topics/electronic/Giá trị VBE và VCE khi phân tích BJT.md",
-    "topics/electronic/Chứng minh các công thức Av Ai Ap mạch BJT.md",
-    "ce124/note/C4-N.md",
-    "ce437/note/L1-N.md",
-    "ce437/note/M1-N.md",
-    "topics/electronic/Phương pháp giải bài toán Diode.md",
-    "topics/politize/Tân chính cá nhân - Áp lực và Nguồn lực.md",
-    "topics/politize/Quân chủ lập hiến cá nhân - Định hướng.md",
     "Untitled.canvas"
   ]
 }
