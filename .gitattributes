@@ -1,0 +1,25 @@
+# Tự nhận diện file text và chuẩn hóa về LF trong Git
+* text=auto eol=lf
+
+# Khóa cứng các nhóm mã nguồn, cấu hình, tài liệu
+*.c text eol=lf
+*.h text eol=lf
+*.cpp text eol=lf
+*.hpp text eol=lf
+*.py text eol=lf
+*.sh text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.toml text eol=lf
+
+# Ngoại lệ cần CRLF trên Windows
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# File nhị phân không đụng vào EOL
+*.png binary
+*.jpg binary
+*.pdf binary
+*.bin binary
