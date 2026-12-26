@@ -169,9 +169,9 @@ void vSensorTask(void *p) {
 
 ```
 
-- **Các trạng thái:**
+**Các trạng thái:**
+
 - **Mới tạo -> Ready (Sẵn sàng):** có đủ mọi thứ, chỉ thiếu CPU.
-- 
 - **Ready -> Running (Đang chạy):** được bộ lập lịch chọn.
 - **Running -> Ready:** bị chiếm quyền / hết lượt.
 - **Running -> Blocked (Chờ):** đợi sự kiện, mutex, delay. Tác vụ Blocked không tốn CPU (một hệ khỏe có phần lớn tác vụ ở trạng thái Blocked).
@@ -187,7 +187,7 @@ void vSensorTask(void *p) {
 - Bộ lập lịch quyết định tác vụ nào chạy; bộ điều phối thực hiện lưu ngữ cảnh tác vụ cũ vào TCB và nạp ngữ cảnh tác vụ mới.
 - Được gọi khi: có ngắt timer (tick), ngắt I/O đánh thức tác vụ ưu tiên cao hơn, tác vụ gọi dịch vụ OS (delay, gửi/nhận queue), hoặc lấy/nhả mutex, kiểm tra semaphore.
 
-- **Chuyển ngữ cảnh trên ARM Cortex-M:**
+**Chuyển ngữ cảnh trên ARM Cortex-M:**
 
 1. SysTick hoặc API đặt cờ `PendSV` (ưu tiên thấp nhất, chỉ chạy khi mọi ISR khác đã xong).
 2. Phần cứng tự cất 8 thanh ghi (`R0–R3, R12, LR, PC, xPSR`) lên stack của tác vụ.
@@ -195,7 +195,7 @@ void vSensorTask(void *p) {
 4. Chọn TCB mới, nạp `R4–R11` và `PSP`.
 5. Trở về ngắt: phần cứng tự nạp phần còn lại.
 
-- **Chi phí:** vài trăm chu kỳ trên Cortex-M (vài $\mu\text{s}$), cộng chi phí ẩn do nguội cache và bộ dự đoán nhánh.
+**Chi phí:** vài trăm chu kỳ trên Cortex-M (vài $\mu\text{s}$), cộng chi phí ẩn do nguội cache và bộ dự đoán nhánh.
 
 ### 2.5. Chiếm quyền, Hợp tác, Round-Robin và Tickless
 
@@ -231,12 +231,14 @@ Khi nhiều tác vụ dùng chung tài nguyên (biến toàn cục, UART, SPI, f
 | Gán tĩnh | Thiết kế | Lúc chạy | Lúc chạy |
 | Động hoàn toàn (on-line) | Lúc chạy | Lúc chạy | Lúc chạy |
 
-- **Mô hình tác vụ:**
+**Mô hình tác vụ:**
+
 - **Tuần hoàn (periodic):** kích hoạt đều đặn mỗi chu kỳ $p$.
 - **Rời rạc (sporadic):** không đều nhưng có khoảng cách tối thiểu giữa hai lần.
 - **Không tuần hoàn (aperiodic):** kích hoạt bất kỳ lúc nào.
 
-- **Các mốc thời gian của tác vụ $i$:**
+**Các mốc thời gian của tác vụ $i$:**
+
 - $r_i$: thời điểm phát (release time).
 - $s_i$: thời điểm bắt đầu (start time).
 - $f_i$: thời điểm kết thúc (finish time).
@@ -244,7 +246,8 @@ Khi nhiều tác vụ dùng chung tài nguyên (biến toàn cục, UART, SPI, f
 - $e_i$: thời gian thực thi thực sự (execution time, không tính lúc bị chặn/chiếm quyền).
 - $o_i = f_i - r_i$: thời gian đáp ứng (response time).
 
-- **Tiêu chí so sánh bộ lập lịch:**
+**Tiêu chí so sánh bộ lập lịch:**
+
 - Khả thi (feasible): $f_i \le d_i$ với mọi $i$.
 - Tối ưu theo khả thi: tìm được lịch khả thi nếu tồn tại.
 - Hiệu suất sử dụng CPU: $\mu = \sum \frac{e_i}{p_i}$ (nếu $\mu > 1$ thì không lịch nào khả thi).
@@ -292,7 +295,8 @@ $$R_i = e_i + \sum_{j \in hp(i)} \left\lceil \frac{R_i}{p_j} \right\rceil e_j$$
 3. Tại mỗi đơn vị thời gian, chạy tác vụ sẵn sàng có ưu tiên cao nhất.
 4. Kiểm tra mọi lần chạy xong trước hạn chót, tính thời gian đáp ứng.
 
-- **Bài tập:** $\tau_1(e=1, p=4)$, $\tau_2(2, 5)$, $\tau_3(1, 10)$. Hạn chót bằng chu kỳ, cùng phát tại $t = 0$.
+**Bài tập:** $\tau_1(e=1, p=4)$, $\tau_2(2, 5)$, $\tau_3(1, 10)$. Hạn chót bằng chu kỳ, cùng phát tại $t = 0$.
+
 - a) Tính $\mu$ và so sánh với cận RM cho 3 tác vụ. Kết luận được gì?
 - b) Vẽ Gantt chart RM và EDF từ $0$ tới $20$. Có tác vụ nào trễ hạn không?
 - c) Tính thời gian đáp ứng xấu nhất của $\tau_3$ bằng RTA và đối chiếu với Gantt chart.
@@ -358,15 +362,17 @@ portYIELD_FROM_ISR(w);
 
 ### 4.3. Thiết kế phần mềm và An toàn với RTOS
 
-- **Quy tắc thiết kế an toàn:**
+**Quy tắc thiết kế an toàn:**
+
 - ISR thật ngắn, chuyển việc nặng cho tác vụ.
 - Hạn chế biến toàn cục dùng chung, ưu tiên truyền thông điệp.
 - Mọi thao tác chờ đều có timeout; không vòng chờ bận trong tác vụ ưu tiên cao.
 - Gán ưu tiên theo RM, kiểm tra khả thi, đo thời gian chạy thật.
 - Lấy nhiều khóa luôn theo cùng một thứ tự để tránh deadlock.
 
-- **Chia hệ thống thành tác vụ:** tách theo chu kỳ hoặc nguồn sự kiện; gộp các việc cùng chu kỳ/mức quan trọng; một tác vụ sở hữu mỗi ngoại vi dùng chung (UART, SPI) nhận yêu cầu qua queue.
-- **Ví dụ bộ điều khiển động cơ** ($\mu = 0,3 + 0,1 + 0,1 + 0,1 + 0,05 = 0,65 \le 0,743$ với $n=5$ nên chắc chắn khả thi):
+**Chia hệ thống thành tác vụ:** tách theo chu kỳ hoặc nguồn sự kiện; gộp các việc cùng chu kỳ/mức quan trọng; một tác vụ sở hữu mỗi ngoại vi dùng chung (UART, SPI) nhận yêu cầu qua queue.
+
+**Ví dụ bộ điều khiển động cơ** ($\mu = 0,3 + 0,1 + 0,1 + 0,1 + 0,05 = 0,65 \le 0,743$ với $n=5$ nên chắc chắn khả thi):
 
 | Tác vụ | Chu kỳ / hạn | WCET | Ưu tiên (RM) |
 | --- | --- | --- | --- |
@@ -385,8 +391,10 @@ portYIELD_FROM_ISR(w);
 
 ## Định hướng ôn tập và Liên hệ bài thi cuối kỳ
 
-- **Dạng bài thi:** cho tập tác vụ $(e, p)$, yêu cầu lập lịch RM hoặc EDF và vẽ Gantt chart từ $t = 0$ tới bội chung nhỏ nhất của chu kỳ, tính $\mu$, so cận, ghi rõ thời điểm chiếm quyền và thời gian đáp ứng từng lần chạy; có thể kèm câu hỏi đảo ngược ưu tiên với mutex.
-- **Trọng tâm ôn tập:**
+**Dạng bài thi:** cho tập tác vụ $(e, p)$, yêu cầu lập lịch RM hoặc EDF và vẽ Gantt chart từ $t = 0$ tới bội chung nhỏ nhất của chu kỳ, tính $\mu$, so cận, ghi rõ thời điểm chiếm quyền và thời gian đáp ứng từng lần chạy; có thể kèm câu hỏi đảo ngược ưu tiên với mutex.
+
+**Trọng tâm ôn tập:**
+
 - Bốn kiến trúc phần mềm, bốn dòng OS nhúng, cứng/vững/mềm, độ trễ ngắt và lập lịch.
 - Trạng thái tác vụ, TCB, chuyển ngữ cảnh, `PendSV`, chiếm quyền và hợp tác, round-robin.
 - Mốc thời gian $r, s, f, e, d, o$, RM, cận Liu–Layland, RTA, EDD, EDF, $EDF^*$, vẽ Gantt chart.
