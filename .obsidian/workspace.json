@@ -120,8 +120,8 @@
                       },
                       "profileSourceId": "f8f44963-acc7-41c6-afa0-881a9282e02c",
                       "serial": {
-                        "columns": 118,
-                        "data": "PS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian>\u001b[1C",
+                        "columns": 169,
+                        "data": "PS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian>\u001b[1C\u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> ",
                         "rows": 21,
                         "scrollLine": -1
                       },
@@ -319,12 +319,12 @@
               "title": "Git graph"
             }
           }
-        ],
-        "currentTab": 9
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 407.5
+    "width": 407.5,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
