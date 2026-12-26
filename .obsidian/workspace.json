@@ -235,6 +235,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "ce224/note/C5-N.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -249,6 +250,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "ce224/note/C5-N.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -267,6 +269,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "ce224/note/C5-N.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -308,7 +311,9 @@
             "type": "leaf",
             "state": {
               "type": "footnotes",
-              "state": {},
+              "state": {
+                "file": "ce224/note/C5-N.md"
+              },
               "icon": "lucide-file-signature",
               "title": "Footnotes"
             }
@@ -318,13 +323,14 @@
             "type": "leaf",
             "state": {
               "type": "file-properties",
-              "state": {},
+              "state": {
+                "file": "ce224/note/C5-N.md"
+              },
               "icon": "lucide-info",
               "title": "File properties"
             }
           }
-        ],
-        "currentTab": 8
+        ]
       }
     ],
     "direction": "horizontal",
@@ -346,7 +352,7 @@
       "git-graph:Open Git graph": false
     }
   },
-  "active": "561fc081185c01a7",
+  "active": "fd849c386590a3cc",
   "lastOpenFiles": [
     "ce224/note/C5-N.md",
     "ce224/note/C4-N.md",
