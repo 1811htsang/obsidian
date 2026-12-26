@@ -1,0 +1,7 @@
+{
+  "gitPath": "git",
+  "refFilter": "auto",
+  "pageSize": 10,
+  "showDirtyRow": true,
+  "dateFormat": "relative"
+}

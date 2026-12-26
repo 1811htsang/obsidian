@@ -120,8 +120,8 @@
                       },
                       "profileSourceId": "f8f44963-acc7-41c6-afa0-881a9282e02c",
                       "serial": {
-                        "columns": 169,
-                        "data": "PS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian>\u001b[1C\u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> ",
+                        "columns": 118,
+                        "data": "PS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian>\r\n * Restored history at Sat Dec 26 2026 22:55:33 GMT+0700 (Indochina Time)\r\n\r\nWindows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \r\n * Restored history at Sat Dec 26 2026 22:55:53 GMT+0700 (Indochina Time)\r\n\r\nWindows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.   \r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\u001b[15A\u001b[38C",
                         "rows": 21,
                         "scrollLine": -1
                       },
@@ -165,6 +165,23 @@
             }
           },
           {
+            "id": "287a8f4a98c1893a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "[\"cssclasses\"]",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "byRelevance"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
             "id": "1e8febfbb63bbd0a",
             "type": "leaf",
             "state": {
@@ -177,7 +194,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -191,6 +209,40 @@
         "id": "b4810a5e3c5ee3bd",
         "type": "tabs",
         "children": [
+          {
+            "id": "fd849c386590a3cc",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          },
+          {
+            "id": "e4e0e28d7cc91ffb",
+            "type": "leaf",
+            "state": {
+              "type": "git-graph",
+              "state": {},
+              "icon": "git-graph",
+              "title": "Git graph"
+            }
+          },
+          {
+            "id": "e5912b184e457338",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
           {
             "id": "b8f87c2b9d2670d4",
             "type": "leaf",
@@ -229,7 +281,7 @@
               "type": "tag",
               "state": {
                 "sortOrder": "frequency",
-                "useHierarchy": true,
+                "useHierarchy": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -252,27 +304,11 @@
             }
           },
           {
-            "id": "e5912b184e457338",
-            "type": "leaf",
-            "state": {
-              "type": "outline",
-              "state": {
-                "followCursor": false,
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-list",
-              "title": "Outline"
-            }
-          },
-          {
             "id": "0921406bd5ae628b",
             "type": "leaf",
             "state": {
               "type": "footnotes",
-              "state": {
-                "file": "ce224/note/C1N.md"
-              },
+              "state": {},
               "icon": "lucide-file-signature",
               "title": "Footnotes"
             }
@@ -282,49 +318,17 @@
             "type": "leaf",
             "state": {
               "type": "file-properties",
-              "state": {
-                "file": "ce437/pdf/Lab1.pdf"
-              },
+              "state": {},
               "icon": "lucide-info",
               "title": "File properties"
             }
-          },
-          {
-            "id": "fd849c386590a3cc",
-            "type": "leaf",
-            "state": {
-              "type": "git-view",
-              "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
-            }
-          },
-          {
-            "id": "9693377c42b0f0e9",
-            "type": "leaf",
-            "state": {
-              "type": "git-history-view",
-              "state": {},
-              "icon": "history",
-              "title": "History"
-            }
-          },
-          {
-            "id": "e4e0e28d7cc91ffb",
-            "type": "leaf",
-            "state": {
-              "type": "git-graph",
-              "state": {},
-              "icon": "git-graph",
-              "title": "Git graph"
-            }
           }
-        ]
+        ],
+        "currentTab": 8
       }
     ],
     "direction": "horizontal",
-    "width": 407.5,
-    "collapsed": true
+    "width": 407.5
   },
   "left-ribbon": {
     "hiddenItems": {
