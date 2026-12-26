@@ -4,20 +4,100 @@
     "type": "split",
     "children": [
       {
-        "id": "88bd7d0283f41d0a",
-        "type": "tabs",
+        "id": "ae941134140f514e",
+        "type": "split",
         "children": [
           {
-            "id": "6ee96bfc49301a11",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
-            }
+            "id": "7a6be733874de025",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "38f81c6aec567b17",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "README.md",
+                    "mode": "source",
+                    "source": true,
+                    "backlinks": null,
+                    "propertiesDisplay": null,
+                    "inlineTitle": null,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "README"
+                }
+              }
+            ]
+          },
+          {
+            "id": "b64d23b3b8572fce",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "901058d6c0bd034d",
+                "type": "leaf",
+                "pinned": true,
+                "state": {
+                  "type": "terminal:terminal",
+                  "state": {
+                    "terminal:terminal": {
+                      "cwd": "C:\\Users\\ADMIN\\Documents\\obsidian",
+                      "focus": false,
+                      "profile": {
+                        "args": [],
+                        "environment": [],
+                        "executable": "powershell",
+                        "followTheme": true,
+                        "name": "Powershell",
+                        "platforms": {
+                          "darwin": false,
+                          "linux": true,
+                          "win32": true
+                        },
+                        "preset": "powershellIntegrated",
+                        "pythonExecutable": "",
+                        "restoreHistory": true,
+                        "rightClickAction": "copyPaste",
+                        "successExitCodes": [
+                          "0",
+                          "SIGINT",
+                          "SIGTERM"
+                        ],
+                        "terminalOptions": {
+                          "documentOverride": null
+                        },
+                        "type": "integrated",
+                        "win32Backend": "conpty"
+                      },
+                      "profileSourceId": "f8f44963-acc7-41c6-afa0-881a9282e02c",
+                      "serial": {
+                        "columns": 118,
+                        "data": "Windows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> ",
+                        "rows": 21,
+                        "scrollLine": -1
+                      },
+                      "userTitle": ""
+                    }
+                  },
+                  "pinned": true,
+                  "icon": "terminal:tab-bezel",
+                  "title": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"
+                }
+              }
+            ]
           }
-        ]
+        ],
+        "direction": "horizontal"
       }
     ],
     "direction": "vertical"
@@ -226,18 +306,17 @@
       "templater-obsidian:Templater": false,
       "cmdr:Web viewer": false,
       "obsidian42-brat:BRAT": false,
-      "markdown-table-editor:Open Markdown Table Editor": false,
-      "gnome-terminal-loader:Gnome Terminal": false,
-      "gnome-terminal-loader:main.py (Gnome Terminal)": false
+      "markdown-table-editor:Open Markdown Table Editor": false
     }
   },
-  "active": "6ee96bfc49301a11",
+  "active": "38f81c6aec567b17",
   "lastOpenFiles": [
-    "topics/technical/Control Must Be Higher Priority Than Handler.md",
-    "main.py",
+    "topics/technical/Cheat Sheet llamadcpp.md",
     "icons/icon-brew/Document.svg",
     "icons/icon-brew/Databse.svg",
     "icons/icon-brew.zip",
+    "README.md",
+    "markdownlint-config.json",
     "icons/icon-brew/DocumentPhoto.svg",
     "icons/icon-brew",
     "icons",
@@ -277,8 +356,6 @@
     "topics/electronic/Phương pháp giải bài toán Diode.md",
     "topics/politize/Tân chính cá nhân - Áp lực và Nguồn lực.md",
     "topics/politize/Quân chủ lập hiến cá nhân - Định hướng.md",
-    "ce124/note/C2-N.md",
-    "ce124/note/CK1-22-23.md",
     "Untitled.canvas"
   ]
 }
