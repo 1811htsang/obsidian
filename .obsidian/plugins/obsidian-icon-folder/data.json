@@ -1,0 +1,51 @@
+{
+  "settings": {
+    "migrated": 6,
+    "iconPacksPath": "./icons/",
+    "fontSize": 16,
+    "emojiStyle": "native",
+    "iconColor": null,
+    "recentlyUsedIcons": [
+      "LiTableConfig",
+      "LiPenBox",
+      "LiSquareDashedMousePointer",
+      "LiTable",
+      "LiPanelTopInactive"
+    ],
+    "recentlyUsedIconsSize": 5,
+    "rules": [],
+    "extraMargin": {
+      "top": 0,
+      "right": 4,
+      "bottom": 0,
+      "left": 0
+    },
+    "iconInTabsEnabled": false,
+    "iconInTitleEnabled": false,
+    "iconInTitlePosition": "above",
+    "iconInFrontmatterEnabled": false,
+    "iconInFrontmatterFieldName": "icon",
+    "iconColorInFrontmatterFieldName": "iconColor",
+    "iconsBackgroundCheckEnabled": false,
+    "iconsInNotesEnabled": true,
+    "iconsInLinksEnabled": true,
+    "iconIdentifier": ":",
+    "lucideIconPackType": "native",
+    "debugMode": false,
+    "useInternalPlugins": false
+  },
+  "ce124": "LiNotebook",
+  "ce224": "LiNotebook",
+  "ce437": "LiNotebook",
+  "data": "IbDatabse",
+  "docs": "IbDocument",
+  "image": "LiImages",
+  "note": "LiNotebook",
+  "pdf": "IbDocumentPhoto",
+  "templates": "LiBookTemplate",
+  "topics": "LiPanelTopInactive",
+  "xlsx": "LiTable",
+  "README.md": "LiSquareDashedMousePointer",
+  "azki": "LiPenBox",
+  "markdownlint-config.json": "LiTableConfig"
+}

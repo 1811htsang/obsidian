@@ -4,15 +4,15 @@
     "type": "split",
     "children": [
       {
-        "id": "028082c926b4022b",
+        "id": "0772a45adeb52e2f",
         "type": "split",
         "children": [
           {
-            "id": "77cd7cf17fe340f7",
+            "id": "7a6be733874de025",
             "type": "tabs",
             "children": [
               {
-                "id": "3e33383a1bd80e64",
+                "id": "38f81c6aec567b17",
                 "type": "leaf",
                 "state": {
                   "type": "empty",
@@ -24,11 +24,11 @@
             ]
           },
           {
-            "id": "c444e6263773bef1",
+            "id": "6c72f73d6b30636b",
             "type": "tabs",
             "children": [
               {
-                "id": "7a867222f2e5b669",
+                "id": "5411bc77d6d8dfd6",
                 "type": "leaf",
                 "pinned": true,
                 "state": {
@@ -293,35 +293,35 @@
       "markdown-table-editor:Open Markdown Table Editor": false
     }
   },
-  "active": "3e33383a1bd80e64",
+  "active": "5411bc77d6d8dfd6",
   "lastOpenFiles": [
+    "icons/icon-brew/DocumentPhoto.svg",
+    "icons/icon-brew",
+    "icons",
+    "icons/icon-brew/Document.svg",
+    "icons/icon-brew/Databse.svg",
+    "icons/abc.svg",
+    "icons/icons",
+    "icons/icon-brew.zip",
+    "icons/lucide-icons.zip",
+    "icons/readme.svg",
+    "icons/react_ts.svg",
+    "icons/react.svg",
+    "icons/rc.svg",
+    "icons/rbxmk.svg",
+    "icons/razor.svg",
+    "icons/raml.svg",
     "data/gantrack_sorted.csv.crdownload",
     "docs/Report CE201.docx",
     "docs",
     "pdf/RP-IE105-P21.pdf",
     "file:C:/Users/ADMIN/Downloads/[ZIP] - IE105-P21-Huỳnh Thanh Sang.pdf",
-    "ce224/pdf/A Index Exam.pdf",
-    "xlsx/BJT Logic Circuit – Parts List.xlsx",
-    "data/gantrack.csv",
-    "ce224/pdf/B Index Exam.pdf",
-    "ce224/pdf/Revision.pdf",
-    "data/events.csv",
     "ce124/note/P1-FR4-N.md",
-    "image/FR4 assignment.png",
     "ce224/note/C4-N.md",
     "ce224/note/C1-N.md",
     "Untitled.md",
     "note/FN.md",
     "ce224/note/C6-N.md",
-    "image/Pasted image 20261219155720.png",
-    "image/Pasted image 20261219155753.png",
-    "image/Pasted image 20261219155806.png",
-    "image/Pasted image 20261219155821.png",
-    "image/Pasted image 20261219155826.png",
-    "image/Pasted image 20261219155832.png",
-    "image/Pasted image 20261219213704.png",
-    "image/Pasted image 20261219220203.png",
-    "image/Specific DC loadline analysis.png",
     "ce224/note/C5-N.md",
     "ce437/note/M3-N.md",
     "topics/methodology/rule/Rule of Markdownlint.md",
