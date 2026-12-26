@@ -4,84 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "0772a45adeb52e2f",
-        "type": "split",
+        "id": "88bd7d0283f41d0a",
+        "type": "tabs",
         "children": [
           {
-            "id": "7a6be733874de025",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "38f81c6aec567b17",
-                "type": "leaf",
-                "state": {
-                  "type": "empty",
-                  "state": {},
-                  "icon": "lucide-file",
-                  "title": "New tab"
-                }
-              }
-            ]
-          },
-          {
-            "id": "6c72f73d6b30636b",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "5411bc77d6d8dfd6",
-                "type": "leaf",
-                "pinned": true,
-                "state": {
-                  "type": "terminal:terminal",
-                  "state": {
-                    "terminal:terminal": {
-                      "cwd": "C:\\Users\\ADMIN\\Documents\\obsidian",
-                      "focus": false,
-                      "profile": {
-                        "args": [],
-                        "environment": [],
-                        "executable": "powershell",
-                        "followTheme": true,
-                        "name": "Powershell",
-                        "platforms": {
-                          "darwin": false,
-                          "linux": true,
-                          "win32": true
-                        },
-                        "preset": "powershellIntegrated",
-                        "pythonExecutable": "",
-                        "restoreHistory": true,
-                        "rightClickAction": "copyPaste",
-                        "successExitCodes": [
-                          "0",
-                          "SIGINT",
-                          "SIGTERM"
-                        ],
-                        "terminalOptions": {
-                          "documentOverride": null
-                        },
-                        "type": "integrated",
-                        "win32Backend": "conpty"
-                      },
-                      "profileSourceId": "f8f44963-acc7-41c6-afa0-881a9282e02c",
-                      "serial": {
-                        "columns": 118,
-                        "data": "Windows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> ",
-                        "rows": 21,
-                        "scrollLine": -1
-                      },
-                      "userTitle": ""
-                    }
-                  },
-                  "pinned": true,
-                  "icon": "terminal:tab-bezel",
-                  "title": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"
-                }
-              }
-            ]
+            "id": "6ee96bfc49301a11",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
           }
-        ],
-        "direction": "horizontal"
+        ]
       }
     ],
     "direction": "vertical"
@@ -290,19 +226,23 @@
       "templater-obsidian:Templater": false,
       "cmdr:Web viewer": false,
       "obsidian42-brat:BRAT": false,
-      "markdown-table-editor:Open Markdown Table Editor": false
+      "markdown-table-editor:Open Markdown Table Editor": false,
+      "gnome-terminal-loader:Gnome Terminal": false,
+      "gnome-terminal-loader:main.py (Gnome Terminal)": false
     }
   },
-  "active": "5411bc77d6d8dfd6",
+  "active": "6ee96bfc49301a11",
   "lastOpenFiles": [
+    "topics/technical/Control Must Be Higher Priority Than Handler.md",
+    "main.py",
+    "icons/icon-brew/Document.svg",
+    "icons/icon-brew/Databse.svg",
+    "icons/icon-brew.zip",
     "icons/icon-brew/DocumentPhoto.svg",
     "icons/icon-brew",
     "icons",
-    "icons/icon-brew/Document.svg",
-    "icons/icon-brew/Databse.svg",
     "icons/abc.svg",
     "icons/icons",
-    "icons/icon-brew.zip",
     "icons/lucide-icons.zip",
     "icons/readme.svg",
     "icons/react_ts.svg",
@@ -310,12 +250,10 @@
     "icons/rc.svg",
     "icons/rbxmk.svg",
     "icons/razor.svg",
-    "icons/raml.svg",
     "data/gantrack_sorted.csv.crdownload",
     "docs/Report CE201.docx",
     "docs",
     "pdf/RP-IE105-P21.pdf",
-    "file:C:/Users/ADMIN/Downloads/[ZIP] - IE105-P21-Huỳnh Thanh Sang.pdf",
     "ce124/note/P1-FR4-N.md",
     "ce224/note/C4-N.md",
     "ce224/note/C1-N.md",

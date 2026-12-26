@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "IbDocument",
+      "IbDatabse",
       "LiTableConfig",
       "LiPenBox",
-      "LiSquareDashedMousePointer",
-      "LiTable",
-      "LiPanelTopInactive"
+      "LiSquareDashedMousePointer"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
