@@ -12,7 +12,7 @@ Mạch: F = ¬[(A+B)(¬A+C)(B+¬C)] + ¬A·¬B, dùng 2N3904 (chân E-B-C), ngu�
 - **Cầu hàn** chỉ dùng cho cặp lỗ kề nhau được ghi rõ ở mục 4. Các lỗ kề nhau khác (ví dụ chân C và chân B của cùng một BJT) **không được** nối.
 - **Dây cách điện** (dây 30 AWG hoặc dây điện từ có vỏ) đi ở mặt dưới, chéo nhau thoải mái. Dây thiếc trần chỉ dùng cho 8 hàng nguồn.
 
-![Sơ đồ bố trí](bo_tri_FR4_10x15.png)
+![Sơ đồ bố trí](image/FR4%20assignment.png)
 
 ## 2. Vị trí các khối
 
