@@ -7,6 +7,8 @@ cap-nhat: 2026-12-27
 
 # Thiết kế hệ thống nhúng (CE224) — Chương 6: Hệ điều hành
 
+Trước: [[C5-N]] · Tiếp theo: [[C7-N]] · PDF: [C6.pdf](../pdf/C6.pdf)
+
 ## Mục tiêu của Chương 6
 
 - Phân biệt các kiến trúc phần mềm nhúng: super loop, foreground/background, RTOS, OS đa dụng.
