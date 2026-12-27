@@ -1,0 +1,71 @@
+.datafile-source-view.mod-cm6 {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+}
+
+.datafile-source-view.mod-cm6 > .cm-editor {
+	flex: 1;
+	min-height: 0;
+}
+
+.datafile-name {
+	display: flex;
+	align-items: center;
+	gap: var(--size-4-2);
+	padding: var(--size-4-2);
+	font-size: var(--font-ui-small);
+	color: var(--text-muted);
+}
+
+.datafile-name input {
+	flex: 1;
+	min-width: 0;
+}
+
+.datafile-source-view.mod-cm6 .cm-gutters {
+	flex: 0 0 auto;
+	background-color: transparent;
+	color: var(--text-faint) !important;
+	border-right: none !important;
+	margin-inline-end: var(--file-folding-offset);
+	font-size: var(--font-ui-smaller);
+	z-index: 1;
+	font-variant: tabular-nums;
+}
+
+.datafile-source-view.mod-cm6 .cm-gutterElement.cm-activeLineGutter {
+	background-color: var(--background-modifier-hover);
+}
+
+.datafile-source-view.mod-cm6 .datafile-yaml-property {
+	color: var(--code-property, var(--text-normal));
+}
+
+.datafile-source-view.mod-cm6 .datafile-yaml-string {
+	color: var(--code-string, var(--text-normal));
+}
+
+.datafile-source-view.mod-cm6 .datafile-yaml-value {
+	color: var(--code-value, var(--text-normal));
+}
+
+.datafile-source-view.mod-cm6 .datafile-yaml-comment {
+	color: var(--code-comment, var(--text-muted));
+}
+
+.datafile-source-view.mod-cm6 .datafile-yaml-normal {
+	color: var(--code-normal, var(--text-normal));
+}
+
+.datafile-source-view.mod-cm6 .datafile-yaml-keyword {
+	color: var(--code-keyword, var(--text-normal));
+}
+
+.datafile-source-view.mod-cm6 .datafile-yaml-punctuation {
+	color: var(--code-punctuation, var(--text-normal));
+}
+
+.datafile-source-view.mod-cm6 .datafile-yaml-tag {
+	color: var(--code-tag, var(--text-normal));
+}
