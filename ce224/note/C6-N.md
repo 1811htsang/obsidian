@@ -1,3 +1,10 @@
+---
+tags:
+- ce224
+- ghi-chu-mon-hoc
+cap-nhat: 2026-12-27
+---
+
 # Thiết kế hệ thống nhúng (CE224) — Chương 6: Hệ điều hành
 
 ## Mục tiêu của Chương 6

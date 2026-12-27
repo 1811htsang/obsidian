@@ -1,3 +1,10 @@
+---
+tags:
+- ce224
+- ghi-chu-mon-hoc
+cap-nhat: 2026-12-27
+---
+
 # CE224 - Chương 5: Thiết kế chương trình và phân tích
 
 > Trước: [[ce224/note/C4-N]] · Tiếp theo: Chương 6 - Hệ điều hành nhúng và RTOS (chưa có note) · PDF: [C5.pdf](../pdf/C5.pdf)

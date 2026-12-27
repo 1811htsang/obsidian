@@ -1,3 +1,10 @@
+---
+tags:
+- ce224
+- ghi-chu-mon-hoc
+cap-nhat: 2026-12-27
+---
+
 # Tổng hợp kiến thức cần ghi nhớ: Chương 2 - Tổ chức Hệ thống nhúng (C2.pdf)
 
 > Trước: [[ce224/note/C1-N]] · Tiếp theo: [[ce224/note/C3-N]] · PDF: [C2.pdf](../pdf/C2.pdf)

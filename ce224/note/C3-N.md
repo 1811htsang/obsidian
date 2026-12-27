@@ -1,3 +1,10 @@
+---
+tags:
+- ce224
+- ghi-chu-mon-hoc
+cap-nhat: 2026-12-27
+---
+
 # Tổng hợp kiến thức cần ghi nhớ: Chương 3 - Vi xử lý và Bộ nhớ Cache (C3.pdf)
 
 > Trước: [[ce224/note/C2-N]] · Tiếp theo: [[ce224/note/C4-N]] · PDF: [C3.pdf](../pdf/C3.pdf)

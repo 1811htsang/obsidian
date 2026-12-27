@@ -1,3 +1,10 @@
+---
+tags:
+- ce224
+- ghi-chu-mon-hoc
+cap-nhat: 2026-12-27
+---
+
 # Tổng hợp kiến thức cần ghi nhớ: Chương 1 - Giới thiệu Hệ thống tính toán nhúng (C1.pdf)
 
 ## 1. Tổng quan & Định nghĩa cốt lõi
