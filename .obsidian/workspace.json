@@ -4,20 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "091a594713e5e3e0",
+        "id": "151dadbe24f13b0c",
         "type": "split",
         "children": [
           {
-            "id": "c54123129ab17b0a",
+            "id": "e742b6f7cf041a4f",
             "type": "tabs",
             "children": [
               {
-                "id": "556f5edb0cefad1c",
+                "id": "e878351e5c5b21e7",
                 "type": "leaf",
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "ce224/note/C7-N.md",
+                    "file": "note/FN.md",
                     "mode": "source",
                     "source": true,
                     "backlinks": null,
@@ -34,17 +34,28 @@
                     }
                   },
                   "icon": "lucide-file",
-                  "title": "C7-N"
+                  "title": "FN"
+                }
+              },
+              {
+                "id": "3280948b8753a95d",
+                "type": "leaf",
+                "state": {
+                  "type": "graph",
+                  "state": {},
+                  "icon": "lucide-git-fork",
+                  "title": "Graph view"
                 }
               }
-            ]
+            ],
+            "currentTab": 1
           },
           {
-            "id": "f4ac9236a96b2924",
+            "id": "67526c3fe6a7e270",
             "type": "tabs",
             "children": [
               {
-                "id": "01154380c87c6dd6",
+                "id": "74a6fc5c1daacb48",
                 "type": "leaf",
                 "pinned": true,
                 "state": {
@@ -81,8 +92,8 @@
                       },
                       "profileSourceId": "f8f44963-acc7-41c6-afa0-881a9282e02c",
                       "serial": {
-                        "columns": 169,
-                        "data": "Windows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.   \r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> ",
+                        "columns": 118,
+                        "data": "Windows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> ",
                         "rows": 21,
                         "scrollLine": -1
                       },
@@ -117,7 +128,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false,
+                "autoReveal": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -131,7 +142,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "[\"cssclasses\"]",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -287,8 +298,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 407.5,
-    "collapsed": true
+    "width": 407.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -306,32 +316,34 @@
       "git-graph:Open Git graph": false
     }
   },
-  "active": "01154380c87c6dd6",
+  "active": "3280948b8753a95d",
   "lastOpenFiles": [
+    "note/FN.md",
+    "ce437/pdf/Quiz M1-M3-P1 Set 2.pdf",
+    "ce437/pdf/Quiz M1-M3-P1 Set 1.pdf",
+    "ce437/pdf/Quiz M1-M3 Set 1.pdf",
+    "ce437/pdf/AUTOSAR CRC Library.pdf",
+    "ce437/pdf/[DOCS] - OpenX05R-C.pdf",
+    "xlsx/Lab 4 CE437.xlsx",
+    "ce437/pdf/Lab4.pdf",
+    "ce437/pdf/[DOCS] - CE437_CK1_2024_2025.pdf",
+    "docx/CE437 Report Template.docx",
+    "docx/Unconfirmed 165483.crdownload",
+    "ce224/note/C1-N.md",
+    "out.md",
     "ce224/note/C7-N.md",
     "ce437/note/T5-N.md",
-    "ce437/note/T5-N.md.crdownload",
     "ce224/note/C6-N.md",
     "ce224/note/C5-N.md",
     "ce224/note/C4-N.md",
     "ce437/note/T3-N.md",
-    "ce437/note/T3-N.md.crdownload",
     "ce437/note/T2-N.md",
-    "ce437/note/T2-N.md.crdownload",
     "ce437/note/P1-N.md",
     "ce437/note/P2-N.md",
     "ce437/note/P3-N.md",
     "ce437/note/P4-N.md",
     "ce437/note/T1-N.md",
-    "ce437/note/T1-N.md.crdownload",
-    "ce437/note/P4-N.md.crdownload",
-    "ce437/note/P3-N.md.crdownload",
-    "ce437/note/P2-N.md.crdownload",
     "ce437/note/M1-N.md",
-    "ce224/note/C1-N.md",
-    "ce437/pdf/P1_Requirement_Engineering.pdf",
-    "ce437/pdf/[DOCS] - CE437_CK1_2024_2025.pdf",
-    "ce437/note/P1-N.md.crdownload",
     "README.md",
     "ce124/note/C1-N.md",
     "ce224/note/C9-N.md",
@@ -343,8 +355,6 @@
     "templates/subj.md",
     "templates/topik.md",
     "templates/lcmt.md",
-    "topics/politize/Nguồn lực và Hạ tầng.md",
-    "topics/politize/Case Study - Chuyển giao Quyền lực và Tha hóa Kỹ trị.md",
     "icons/icon-brew/Document.svg",
     "icons/icon-brew/Databse.svg",
     "icons/icon-brew/DocumentPhoto.svg",
