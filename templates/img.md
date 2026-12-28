@@ -1,1 +1,1 @@
-| IMG | > <% tp.file.cursor(1) %>
+| IMG | > ![[<% tp.file.cursor(1) %>]]

@@ -76,19 +76,33 @@
                 }
               },
               {
-                "id": "3280948b8753a95d",
+                "id": "2f285724e228278a",
                 "type": "leaf",
                 "state": {
-                  "type": "docx-editor-view",
+                  "type": "markdown",
                   "state": {
-                    "file": "docx/Report CE201.docx"
+                    "file": "ce124/note/C6-N.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": null,
+                    "propertiesDisplay": null,
+                    "inlineTitle": null,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
                   },
-                  "icon": "file-text",
-                  "title": "Report CE201"
+                  "icon": "lucide-file",
+                  "title": "C6-N"
                 }
               }
             ],
-            "currentTab": 2
+            "currentTab": 3
           },
           {
             "id": "67effdd495c75276",
@@ -97,7 +111,6 @@
               {
                 "id": "f5be77e1b3860aa1",
                 "type": "leaf",
-                "pinned": true,
                 "state": {
                   "type": "terminal:terminal",
                   "state": {
@@ -140,12 +153,24 @@
                       "userTitle": ""
                     }
                   },
-                  "pinned": true,
                   "icon": "terminal:tab-bezel",
                   "title": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"
                 }
+              },
+              {
+                "id": "e3f8f0dc39fdf520",
+                "type": "leaf",
+                "state": {
+                  "type": "pdf-editor-view",
+                  "state": {
+                    "file": "ce124/pdf/[DOCS] - Chương 6 - Mạch khuếch đại thuật toán Opamp.pdf"
+                  },
+                  "icon": "file-text",
+                  "title": "[DOCS] - Chương 6 - Mạch khuếch đại thuật toán Opamp"
+                }
               }
-            ]
+            ],
+            "currentTab": 1
           }
         ],
         "direction": "horizontal"
@@ -182,7 +207,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "thevenin",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -246,6 +271,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "ce124/note/C6-N.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -260,6 +286,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "ce124/note/C6-N.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -278,6 +305,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "ce124/note/C6-N.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -319,7 +347,9 @@
             "type": "leaf",
             "state": {
               "type": "footnotes",
-              "state": {},
+              "state": {
+                "file": "ce124/note/C6-N.md"
+              },
               "icon": "lucide-file-signature",
               "title": "Footnotes"
             }
@@ -329,7 +359,9 @@
             "type": "leaf",
             "state": {
               "type": "file-properties",
-              "state": {},
+              "state": {
+                "file": "ce124/note/C6-N.md"
+              },
               "icon": "lucide-info",
               "title": "File properties"
             }
@@ -356,33 +388,37 @@
       "git-graph:Open Git graph": false
     }
   },
-  "active": "f5be77e1b3860aa1",
+  "active": "2f285724e228278a",
   "lastOpenFiles": [
+    "ce124/pdf/[DOCS] - Chương 6 - Mạch khuếch đại thuật toán Opamp.pdf",
+    "ce124/note/C6-N.md",
+    "ce124/note/C6-N.md.crdownload",
+    "ce124/pdf/[DOCS] - Chương 6 - Mạch khuếch đại thuật toán Opamp - next 3.pdf",
+    "ce124/pdf/[DOCS] - Chương 6 - Mạch khuếch đại thuật toán Opamp - next 2.pdf",
+    "ce124/pdf/[DOCS] - Chương 6 - Mạch khuếch đại thuật toán Opamp - next 1.pdf",
     "ce124/note/C5-N.md",
-    "ce124/note/C3-N.md",
     "docx/Report CE201.docx",
-    "markdownlint-config.json",
+    "ce124/pdf/[DOCS] - Chương 05 - Transistor hiệu ứng trường (FET) (tt).pdf",
+    "ce124/pdf/[DOCS] - Chương 05 - Transistor hiệu ứng trường (FET).pdf",
+    "image/JFET VD Bias Thevenin.png",
+    "image/thevenin_cau_chia_ap_jfet.png.crdownload",
+    "image/JFET Self Bias Thevenin.png",
+    "image/thevenin_tu_phan_cuc_jfet.png.crdownload",
+    "image/JFET Fix Bias Thevenin.png",
+    "ce124/note/C3-N.md",
     "templates/img.md",
     "templates/Untitled.md",
     "templates/iurl.md",
-    "ce124/pdf/[DOCS] - Chương 05 - Transistor hiệu ứng trường (FET).pdf",
     "image/JFET VD Bias.png",
-    "image/mach_phan_cuc_cau_chia_ap_jfet.png.crdownload",
     "image/JFET Self Bias.png",
-    "image/mach_tu_phan_cuc_jfet.png.crdownload",
     "image/JFET Fix Bias.png",
-    "image/mach_phan_cuc_co_dinh_jfet.png.crdownload",
     "ce124/note/C4-N.md",
     "ce124/note/C2-N.md",
     "ce124/note/C1-N.md",
-    "ce124/note/C5-N.md.crdownload",
-    "ce124/pdf/[DOCS] - Chương 04 - Transistor tt.pdf",
     "ce124/note/CK1-22-23.md",
     "ce124/note/P1-FR4-N.md",
     "note/Project 1 Commitee Defense.md",
-    "note/chuan-bi-phan-bien-do-an-1.md.crdownload",
     "note/FN.md",
-    "data/deprecated.csv",
     "ce224/note/C1-N.md",
     "out.md",
     "ce224/note/C7-N.md",
@@ -395,14 +431,10 @@
     "ce437/note/P1-N.md",
     "ce437/note/P2-N.md",
     "ce437/note/P3-N.md",
-    "ce437/note/P4-N.md",
     "image/FR4 assignment.png",
     "icons/icon-brew/Document.svg",
     "icons/icon-brew/Databse.svg",
     "icons/icon-brew/DocumentPhoto.svg",
-    "icons/abc.svg",
-    "icons/readme.svg",
-    "icons/react_ts.svg",
     "Untitled.canvas"
   ]
 }
