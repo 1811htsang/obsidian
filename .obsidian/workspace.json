@@ -4,7 +4,7 @@
     "type": "split",
     "children": [
       {
-        "id": "151dadbe24f13b0c",
+        "id": "a2f4a7bd7e243627",
         "type": "split",
         "children": [
           {
@@ -15,9 +15,21 @@
                 "id": "e878351e5c5b21e7",
                 "type": "leaf",
                 "state": {
+                  "type": "json",
+                  "state": {
+                    "file": "markdownlint-config.json"
+                  },
+                  "icon": "lucide-file",
+                  "title": "markdownlint-config"
+                }
+              },
+              {
+                "id": "d703ac836dd426aa",
+                "type": "leaf",
+                "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "note/FN.md",
+                    "file": "templates/img.md",
                     "mode": "source",
                     "source": true,
                     "backlinks": null,
@@ -34,28 +46,56 @@
                     }
                   },
                   "icon": "lucide-file",
-                  "title": "FN"
+                  "title": "img"
+                }
+              },
+              {
+                "id": "0955f478fc1e7ea8",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "ce124/note/C5-N.md",
+                    "mode": "source",
+                    "source": true,
+                    "backlinks": null,
+                    "propertiesDisplay": null,
+                    "inlineTitle": null,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "C5-N"
                 }
               },
               {
                 "id": "3280948b8753a95d",
                 "type": "leaf",
                 "state": {
-                  "type": "graph",
-                  "state": {},
-                  "icon": "lucide-git-fork",
-                  "title": "Graph view"
+                  "type": "docx-editor-view",
+                  "state": {
+                    "file": "docx/Report CE201.docx"
+                  },
+                  "icon": "file-text",
+                  "title": "Report CE201"
                 }
               }
             ],
-            "currentTab": 1
+            "currentTab": 2
           },
           {
-            "id": "67526c3fe6a7e270",
+            "id": "67effdd495c75276",
             "type": "tabs",
             "children": [
               {
-                "id": "74a6fc5c1daacb48",
+                "id": "f5be77e1b3860aa1",
                 "type": "leaf",
                 "pinned": true,
                 "state": {
@@ -93,7 +133,7 @@
                       "profileSourceId": "f8f44963-acc7-41c6-afa0-881a9282e02c",
                       "serial": {
                         "columns": 118,
-                        "data": "Windows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mtree\u001b[4D\u001b[0m",
+                        "data": "Windows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> ",
                         "rows": 21,
                         "scrollLine": -1
                       },
@@ -316,19 +356,33 @@
       "git-graph:Open Git graph": false
     }
   },
-  "active": "74a6fc5c1daacb48",
+  "active": "f5be77e1b3860aa1",
   "lastOpenFiles": [
+    "ce124/note/C5-N.md",
+    "ce124/note/C3-N.md",
+    "docx/Report CE201.docx",
+    "markdownlint-config.json",
+    "templates/img.md",
+    "templates/Untitled.md",
+    "templates/iurl.md",
+    "ce124/pdf/[DOCS] - Chương 05 - Transistor hiệu ứng trường (FET).pdf",
+    "image/JFET VD Bias.png",
+    "image/mach_phan_cuc_cau_chia_ap_jfet.png.crdownload",
+    "image/JFET Self Bias.png",
+    "image/mach_tu_phan_cuc_jfet.png.crdownload",
+    "image/JFET Fix Bias.png",
+    "image/mach_phan_cuc_co_dinh_jfet.png.crdownload",
+    "ce124/note/C4-N.md",
+    "ce124/note/C2-N.md",
+    "ce124/note/C1-N.md",
+    "ce124/note/C5-N.md.crdownload",
+    "ce124/pdf/[DOCS] - Chương 04 - Transistor tt.pdf",
+    "ce124/note/CK1-22-23.md",
+    "ce124/note/P1-FR4-N.md",
+    "note/Project 1 Commitee Defense.md",
+    "note/chuan-bi-phan-bien-do-an-1.md.crdownload",
     "note/FN.md",
-    "ce437/pdf/Quiz M1-M3-P1 Set 2.pdf",
-    "ce437/pdf/Quiz M1-M3-P1 Set 1.pdf",
-    "ce437/pdf/Quiz M1-M3 Set 1.pdf",
-    "ce437/pdf/AUTOSAR CRC Library.pdf",
-    "ce437/pdf/[DOCS] - OpenX05R-C.pdf",
-    "xlsx/Lab 4 CE437.xlsx",
-    "ce437/pdf/Lab4.pdf",
-    "ce437/pdf/[DOCS] - CE437_CK1_2024_2025.pdf",
-    "docx/CE437 Report Template.docx",
-    "docx/Unconfirmed 165483.crdownload",
+    "data/deprecated.csv",
     "ce224/note/C1-N.md",
     "out.md",
     "ce224/note/C7-N.md",
@@ -342,28 +396,13 @@
     "ce437/note/P2-N.md",
     "ce437/note/P3-N.md",
     "ce437/note/P4-N.md",
-    "ce437/note/T1-N.md",
-    "ce437/note/M1-N.md",
-    "README.md",
-    "ce124/note/C1-N.md",
-    "ce224/note/C9-N.md",
-    "ce224/note/C8-N.md",
-    "ce224/note/C3-N.md",
-    "ce224/note/C2-N.md",
-    "ce124/note/P1-FR4-N.md",
     "image/FR4 assignment.png",
-    "templates/subj.md",
-    "templates/topik.md",
-    "templates/lcmt.md",
     "icons/icon-brew/Document.svg",
     "icons/icon-brew/Databse.svg",
     "icons/icon-brew/DocumentPhoto.svg",
     "icons/abc.svg",
     "icons/readme.svg",
     "icons/react_ts.svg",
-    "icons/react.svg",
-    "icons/rc.svg",
-    "icons/rbxmk.svg",
     "Untitled.canvas"
   ]
 }
