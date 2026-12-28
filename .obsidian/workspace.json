@@ -4,113 +4,33 @@
     "type": "split",
     "children": [
       {
-        "id": "a2f4a7bd7e243627",
+        "id": "9df654cfdf3de06b",
         "type": "split",
         "children": [
           {
-            "id": "e742b6f7cf041a4f",
+            "id": "57c170f611d7d86f",
             "type": "tabs",
             "children": [
               {
-                "id": "e878351e5c5b21e7",
+                "id": "7d193fce6237ec9d",
                 "type": "leaf",
                 "state": {
-                  "type": "json",
-                  "state": {
-                    "file": "markdownlint-config.json"
-                  },
+                  "type": "empty",
+                  "state": {},
                   "icon": "lucide-file",
-                  "title": "markdownlint-config"
-                }
-              },
-              {
-                "id": "d703ac836dd426aa",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "templates/img.md",
-                    "mode": "source",
-                    "source": true,
-                    "backlinks": null,
-                    "propertiesDisplay": null,
-                    "inlineTitle": null,
-                    "backlinkOpts": {
-                      "collapseAll": false,
-                      "extraContext": false,
-                      "sortOrder": "alphabetical",
-                      "showSearch": false,
-                      "searchQuery": "",
-                      "backlinkCollapsed": false,
-                      "unlinkedCollapsed": true
-                    }
-                  },
-                  "icon": "lucide-file",
-                  "title": "img"
-                }
-              },
-              {
-                "id": "0955f478fc1e7ea8",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "ce124/note/C5-N.md",
-                    "mode": "source",
-                    "source": true,
-                    "backlinks": null,
-                    "propertiesDisplay": null,
-                    "inlineTitle": null,
-                    "backlinkOpts": {
-                      "collapseAll": false,
-                      "extraContext": false,
-                      "sortOrder": "alphabetical",
-                      "showSearch": false,
-                      "searchQuery": "",
-                      "backlinkCollapsed": false,
-                      "unlinkedCollapsed": true
-                    }
-                  },
-                  "icon": "lucide-file",
-                  "title": "C5-N"
-                }
-              },
-              {
-                "id": "2f285724e228278a",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "ce124/note/C6-N.md",
-                    "mode": "source",
-                    "source": false,
-                    "backlinks": null,
-                    "propertiesDisplay": null,
-                    "inlineTitle": null,
-                    "backlinkOpts": {
-                      "collapseAll": false,
-                      "extraContext": false,
-                      "sortOrder": "alphabetical",
-                      "showSearch": false,
-                      "searchQuery": "",
-                      "backlinkCollapsed": false,
-                      "unlinkedCollapsed": true
-                    }
-                  },
-                  "icon": "lucide-file",
-                  "title": "C6-N"
+                  "title": "New tab"
                 }
               }
-            ],
-            "currentTab": 3
+            ]
           },
           {
-            "id": "67effdd495c75276",
+            "id": "aea5e863f4c2ea0b",
             "type": "tabs",
             "children": [
               {
-                "id": "f5be77e1b3860aa1",
+                "id": "151400df73063bf3",
                 "type": "leaf",
+                "pinned": true,
                 "state": {
                   "type": "terminal:terminal",
                   "state": {
@@ -145,32 +65,20 @@
                       },
                       "profileSourceId": "f8f44963-acc7-41c6-afa0-881a9282e02c",
                       "serial": {
-                        "columns": 118,
+                        "columns": 175,
                         "data": "Windows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> ",
-                        "rows": 21,
+                        "rows": 18,
                         "scrollLine": -1
                       },
                       "userTitle": ""
                     }
                   },
+                  "pinned": true,
                   "icon": "terminal:tab-bezel",
                   "title": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"
                 }
-              },
-              {
-                "id": "e3f8f0dc39fdf520",
-                "type": "leaf",
-                "state": {
-                  "type": "pdf-editor-view",
-                  "state": {
-                    "file": "ce124/pdf/[DOCS] - Chương 6 - Mạch khuếch đại thuật toán Opamp.pdf"
-                  },
-                  "icon": "file-text",
-                  "title": "[DOCS] - Chương 6 - Mạch khuếch đại thuật toán Opamp"
-                }
               }
-            ],
-            "currentTab": 1
+            ]
           }
         ],
         "direction": "horizontal"
@@ -202,23 +110,6 @@
             }
           },
           {
-            "id": "287a8f4a98c1893a",
-            "type": "leaf",
-            "state": {
-              "type": "search",
-              "state": {
-                "query": "thevenin",
-                "matchingCase": false,
-                "explainSearch": false,
-                "collapseAll": false,
-                "extraContext": false,
-                "sortOrder": "byRelevance"
-              },
-              "icon": "lucide-search",
-              "title": "Search"
-            }
-          },
-          {
             "id": "1e8febfbb63bbd0a",
             "type": "leaf",
             "state": {
@@ -229,6 +120,23 @@
               },
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
+            }
+          },
+          {
+            "id": "287a8f4a98c1893a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#anh-xa",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "byRelevance"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
             }
           }
         ]
@@ -246,16 +154,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "fd849c386590a3cc",
-            "type": "leaf",
-            "state": {
-              "type": "git-view",
-              "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
-            }
-          },
-          {
             "id": "e4e0e28d7cc91ffb",
             "type": "leaf",
             "state": {
@@ -266,12 +164,22 @@
             }
           },
           {
+            "id": "fd849c386590a3cc",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          },
+          {
             "id": "e5912b184e457338",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "ce124/note/C6-N.md",
+                "file": "ce437/pdf/Lab3.pdf",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -286,7 +194,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "ce124/note/C6-N.md",
+                "file": "ce437/pdf/Lab3.pdf",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -305,7 +213,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "ce124/note/C6-N.md",
+                "file": "ce437/pdf/Lab3.pdf",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -348,7 +256,7 @@
             "state": {
               "type": "footnotes",
               "state": {
-                "file": "ce124/note/C6-N.md"
+                "file": "ce437/pdf/Lab3.pdf"
               },
               "icon": "lucide-file-signature",
               "title": "Footnotes"
@@ -360,17 +268,19 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "ce124/note/C6-N.md"
+                "file": "ce437/pdf/Lab3.pdf"
               },
               "icon": "lucide-info",
               "title": "File properties"
             }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 407.5
+    "width": 407.5,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -388,25 +298,32 @@
       "git-graph:Open Git graph": false
     }
   },
-  "active": "2f285724e228278a",
+  "active": "151400df73063bf3",
   "lastOpenFiles": [
-    "ce124/pdf/[DOCS] - Chương 6 - Mạch khuếch đại thuật toán Opamp.pdf",
-    "ce124/note/C6-N.md",
-    "ce124/note/C6-N.md.crdownload",
-    "ce124/pdf/[DOCS] - Chương 6 - Mạch khuếch đại thuật toán Opamp - next 3.pdf",
-    "ce124/pdf/[DOCS] - Chương 6 - Mạch khuếch đại thuật toán Opamp - next 2.pdf",
-    "ce124/pdf/[DOCS] - Chương 6 - Mạch khuếch đại thuật toán Opamp - next 1.pdf",
-    "ce124/note/C5-N.md",
+    "prjec/ce201/M0-P.pdf",
     "docx/Report CE201.docx",
-    "ce124/pdf/[DOCS] - Chương 05 - Transistor hiệu ứng trường (FET) (tt).pdf",
-    "ce124/pdf/[DOCS] - Chương 05 - Transistor hiệu ứng trường (FET).pdf",
+    "file:C:/Users/ADMIN/Downloads/result_da1.pdf",
+    "prjec/ce201/M5-P.pdf",
+    "prjec/ce201/M2-P.pdf",
+    "prjec/ce201/M1-P.pdf",
+    "prjec/ce201/M3-P.pdf",
+    "prjec/ce201/M4-P.pdf",
+    "prjec/ce201",
+    "prjec",
+    "prj/ce201/M5-P.pdf",
+    "image/FR4 assignment.png",
+    "topics/politize/Rủi ro hệ thống và Nguyên tắc phòng ngừa.md",
+    "topics/philosophy/Pháp gia - Pháp Thuật Thế.md",
+    "topics/politize/Năng lực thực thi và Phòng vệ.md",
+    "topics/politize/Ánh xạ Quốc gia sang Cá nhân.md",
+    "ce124/note/P1-N.md",
+    "ce124/note/C6-N.md",
+    "ce124/note/C5-N.md",
+    "templates/img.md",
     "image/JFET VD Bias Thevenin.png",
-    "image/thevenin_cau_chia_ap_jfet.png.crdownload",
     "image/JFET Self Bias Thevenin.png",
-    "image/thevenin_tu_phan_cuc_jfet.png.crdownload",
     "image/JFET Fix Bias Thevenin.png",
     "ce124/note/C3-N.md",
-    "templates/img.md",
     "templates/Untitled.md",
     "templates/iurl.md",
     "image/JFET VD Bias.png",
@@ -426,12 +343,6 @@
     "ce224/note/C6-N.md",
     "ce224/note/C5-N.md",
     "ce224/note/C4-N.md",
-    "ce437/note/T3-N.md",
-    "ce437/note/T2-N.md",
-    "ce437/note/P1-N.md",
-    "ce437/note/P2-N.md",
-    "ce437/note/P3-N.md",
-    "image/FR4 assignment.png",
     "icons/icon-brew/Document.svg",
     "icons/icon-brew/Databse.svg",
     "icons/icon-brew/DocumentPhoto.svg",

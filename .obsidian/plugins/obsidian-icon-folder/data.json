@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "LiCalendarDays",
       "IbDocument",
       "IbDatabse",
       "LiTableConfig",
-      "LiPenBox",
-      "LiSquareDashedMousePointer"
+      "LiPenBox"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -47,5 +47,6 @@
   "README.md": "LiSquareDashedMousePointer",
   "azki": "LiPenBox",
   "markdownlint-config.json": "LiTableConfig",
-  "docx": "IbDocument"
+  "docx": "IbDocument",
+  "prjec": "LiCalendarDays"
 }
