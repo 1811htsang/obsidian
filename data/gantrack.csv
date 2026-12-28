@@ -31,11 +31,11 @@ CE201 - M5 - P4,"CE201 - M5 - P3, uEDP integration, M5 Documentation","Project, 
 BHYT modification,,Documentation preparation,2026-12-16 → 2026-12-18,,Adecco,Deprecated
 Documentation preparation,BHYT modification,,2026-12-16 → 2026-12-18,"Adding 3x4 Photocard, Get transcript",Adecco,Deprecated
 BJT selection,Planning restriction for CE124 project,Circuit Planning and Simulation,2026-12-17,2N3904,CE124,Deprecated
-Planning restriction for CE437 project,,Final CE437 Project Report,2026-12-17,,Plan,High
-Planning restriction for Final Exam,Project,"Final Exam CE224, Final Exam CE437, Final Exam CE124, Note completion",2026-12-17 → 2026-12-18,,Plan,Critical
-Planning restriction for CE124 project,,"Final Project Report CE124, BJT selection",2026-12-17 → 2026-12-18,,CE124,High
+Planning restriction for CE437 project,,Final CE437 Project Report,2026-12-17,,Plan,Deprecated
+Planning restriction for Final Exam,Project,"Final Exam CE224, Final Exam CE437, Final Exam CE124, Note completion",2026-12-17 → 2026-12-18,,Plan,Deprecated
+Planning restriction for CE124 project,,"Final Project Report CE124, BJT selection",2026-12-17 → 2026-12-18,,CE124,Deprecated
 Report Finalize,Project,"PPTX Complete, Refactor report from CE224",2026-12-17 → 2026-12-19,"Minh đã hoàn thành, Report OK còn thiếu PPTX","CE201, CE224",Deprecated
-Plan restriction for CE437 Lab,,Lab 1 build,2026-12-17 → 2026-12-19,,Plan,Critical
+Plan restriction for CE437 Lab,,Lab 1 build,2026-12-17 → 2026-12-19,,Plan,Deprecated
 Lab completion - P1,,Lab completion - P2,2026-12-17 → 2026-12-20,"Tách từ Lab completion (2026-12-17 → 2026-12-31), phần 1/4, wait for kt inspection",CE437,Deprecated
 difpy implementation,,,2026-12-18,,Tools,Deprecated
 Project tuning,,Final CE437 Project Report,2026-12-18 → 2026-12-19,,CE437,Deprecated
@@ -43,7 +43,7 @@ Circuit Planning and Simulation,BJT selection,Product Soldering,2026-12-19,"Đã
 M5 submit,PPTX Complete,,2026-12-20,,CE201,Deprecated
 Lab 1 build,"Plan restriction for CE437 Lab, CE437 Kit inspection",LAB 3 - 4 Build,2026-12-20,Need actual run on hardware for this,CE437,Deprecated
 PPTX Complete,Report Finalize,M5 submit,2026-12-20 → 2026-12-21,,CE224,Deprecated
-Lab completion - P2,Lab completion - P1,Lab completion - P3,2026-12-21 → 2026-12-23,"Tách từ Lab completion (2026-12-17 → 2026-12-31), phần 2/4",CE437,High
+Lab completion - P2,Lab completion - P1,Lab completion - P3,2026-12-28 → 2026-12-31,"Tách từ Lab completion (2026-12-17 → 2026-12-31), phần 2/4, update new lab content > xtend",CE437,High
 LAB 3 - 4 Build,"Lab 1 build, CE437 Kit inspection",Lab completion - P3,2026-12-21 → 2026-12-23,,CE437,Deprecated
 Red mark received,,Report submission review,2026-12-22,,CE502,Deprecated
 Documentation reviewed,,Report submission review,2026-12-22,Done in 24/12 with full trademark for internship,CE502,Deprecated
@@ -54,9 +54,9 @@ Lab completion - P3,"Lab completion - P2, LAB 3 - 4 Build",Lab completion - P4,2
 Online report,CE201 - M5 - P4,Offline report,2026-12-25,,CE201,Deprecated
 Refactor report from CE224,Report Finalize,"Offline report, Add insight for CE201 report",2026-12-26,,CE201,Deprecated
 Add insight for CE201 report,Refactor report from CE224,,2026-12-26 → 2026-12-28,"Done, now updated to Minh, Bổ sung thông tin số lượng dataset hiện tại",CE201,Deprecated
-Final CE437 Project Report,"Planning restriction for CE437 project, Project tuning",,2026-12-28,,CE437,Critical
+Final CE437 Project Report,"Planning restriction for CE437 project, Project tuning",,2026-12-28,,CE437,Deprecated
 Add insights for CE502 report,,Final report submission,2026-12-30,,CE502,High
-CE437 Kit inspection,,"Lab 1 build, LAB 3 - 4 Build, Lab completion - P4",2026-12-28 → 2026-12-31,,CE437,Critical
+CE437 Kit inspection,,"Lab 1 build, LAB 3 - 4 Build, Lab completion - P4",2026-12-28 → 2026-12-31,Add xtra effort on this,CE437,Critical
 Offline report,"Online report, Refactor report from CE224, CE201 review for CE206 plan",Final submission,2026-12-29,,CE201,Critical
 Lab completion - P4,"Lab completion - P3, CE437 Kit inspection",,2026-12-29 → 2026-12-31,"Tách từ Lab completion (2026-12-17 → 2026-12-31), phần 4/4 >> Done, chờ nạp kit",CE437,Deprecated
 Mini project submission,,,2026-12-30,,CE224,Deprecated
