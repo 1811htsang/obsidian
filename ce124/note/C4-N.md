@@ -1,3 +1,10 @@
+---
+tags:
+- ce124
+- ghi-chu-mon-hoc
+cap-nhat: 2026-12-28
+---
+
 # Chương 4: Phân tích các mạch khuếch đại BJT
 
 > Trước: [[ce124/note/C3-N]] · Tiếp theo: chưa có note · Xem thêm: [[Xấp xỉ IE và IC khi phân tích BJT]] (khi nào được thay $I_E$ bằng $I_C$)

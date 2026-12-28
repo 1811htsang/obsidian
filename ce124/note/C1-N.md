@@ -1,3 +1,10 @@
+---
+tags:
+- ce124
+- ghi-chu-mon-hoc
+cap-nhat: 2026-12-28
+---
+
 # Các Thiết Bị và Mạch Điện Tử - Chương 1
 
 Tổng hợp nội dung trọng tâm của môn học **Các thiết bị và mạch điện tử** (UIT-HCM) và các kiến thức nền tảng cần thiết để ôn tập.

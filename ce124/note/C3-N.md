@@ -1,3 +1,10 @@
+---
+tags:
+- ce124
+- ghi-chu-mon-hoc
+cap-nhat: 2026-12-28
+---
+
 # Chương 3 - Linh kiện bán dẫn 2 (Transistor BJT)
 
 > Trước: [[ce124/note/C2-N]] · Tiếp theo: Chương 04 Transistor tt (chưa có note) · PDF: [Chương 03 - Transistor](<../pdf/[DOCS] - Chương 03 - Transistor.pdf>)

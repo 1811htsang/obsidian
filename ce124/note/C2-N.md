@@ -1,3 +1,10 @@
+---
+tags:
+- ce124
+- ghi-chu-mon-hoc
+cap-nhat: 2026-12-28
+---
+
 # Chương 2 - Linh kiện bán dẫn 1 (Diode)
 
 Tổng hợp các kiến thức cốt lõi về vật liệu bán dẫn, chuyển tiếp P-N, cấu tạo, đặc tuyến, mô hình, các mạch ứng dụng của Diode thường / Diode Zener và hệ thống câu hỏi, bài tập ôn tập cuối chương.
