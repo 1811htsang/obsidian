@@ -4,118 +4,144 @@
     "type": "split",
     "children": [
       {
-        "id": "c73d6529bd7a4009",
-        "type": "split",
+        "id": "b5d0198d961dee18",
+        "type": "tabs",
         "children": [
           {
-            "id": "1fee5d3cf8b2085c",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "0d11773268b1a7cf",
-                "type": "leaf",
-                "state": {
-                  "type": "image",
-                  "state": {
-                    "file": "image/FR4 assignment.png"
-                  },
-                  "icon": "lucide-image",
-                  "title": "FR4 assignment"
+            "id": "68c71d2d34a9434e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ce224/note/Xtend A0 Index Exam.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
                 }
-              }
-            ]
+              },
+              "icon": "lucide-file",
+              "title": "Xtend A0 Index Exam"
+            }
           },
           {
-            "id": "e5936c695d8cc663",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "759aae3a8b9c2969",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "ce124/note/P1-FR4-N.md",
-                    "mode": "source",
-                    "source": false,
-                    "backlinks": null,
-                    "propertiesDisplay": null,
-                    "inlineTitle": null,
-                    "backlinkOpts": {
-                      "collapseAll": false,
-                      "extraContext": false,
-                      "sortOrder": "alphabetical",
-                      "showSearch": false,
-                      "searchQuery": "",
-                      "backlinkCollapsed": false,
-                      "unlinkedCollapsed": true
-                    }
-                  },
-                  "icon": "lucide-file",
-                  "title": "P1-FR4-N"
-                }
-              }
-            ]
+            "id": "0345c709ec1bb1d4",
+            "type": "leaf",
+            "state": {
+              "type": "pdf-editor-view",
+              "state": {
+                "file": "ce224/pdf/B Index Exam.pdf"
+              },
+              "icon": "file-text",
+              "title": "B Index Exam"
+            }
           },
           {
-            "id": "9448b229ccf9037d",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "80735ff6faa74ec4",
-                "type": "leaf",
-                "pinned": true,
-                "state": {
-                  "type": "terminal:terminal",
-                  "state": {
-                    "terminal:terminal": {
-                      "cwd": "C:\\Users\\ADMIN\\Documents\\obsidian",
-                      "focus": false,
-                      "profile": {
-                        "args": [],
-                        "environment": [],
-                        "executable": "powershell",
-                        "followTheme": true,
-                        "name": "Powershell",
-                        "platforms": {
-                          "darwin": false,
-                          "linux": true,
-                          "win32": true
-                        },
-                        "preset": "powershellIntegrated",
-                        "pythonExecutable": "",
-                        "restoreHistory": true,
-                        "rightClickAction": "copyPaste",
-                        "successExitCodes": [
-                          "0",
-                          "SIGINT",
-                          "SIGTERM"
-                        ],
-                        "terminalOptions": {
-                          "documentOverride": null
-                        },
-                        "type": "integrated",
-                        "win32Backend": "conpty"
-                      },
-                      "profileSourceId": "f8f44963-acc7-41c6-afa0-881a9282e02c",
-                      "serial": {
-                        "columns": 174,
-                        "data": "Windows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.   \r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mcode\u001b[0m . \r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> ",
-                        "rows": 12,
-                        "scrollLine": -1
-                      },
-                      "userTitle": ""
-                    }
-                  },
-                  "pinned": true,
-                  "icon": "terminal:tab-bezel",
-                  "title": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"
+            "id": "3d0fb5d549f9a47f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ce224/note/Xtend B Index Exam.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
                 }
-              }
-            ]
+              },
+              "icon": "lucide-file",
+              "title": "Xtend B Index Exam"
+            }
           }
-        ],
-        "direction": "horizontal"
+        ]
+      },
+      {
+        "id": "7978dcf2d4c816c5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c6e0c130668892ed",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ce224/note/Xtend A0 Index Exam.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Xtend A0 Index Exam"
+            }
+          },
+          {
+            "id": "1840d4d108d81f56",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ce224/note/C7-N.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "C7-N"
+            }
+          },
+          {
+            "id": "45de07c81792f1ff",
+            "type": "leaf",
+            "state": {
+              "type": "pdf-editor-view",
+              "state": {
+                "file": "ce224/pdf/Revision.pdf"
+              },
+              "icon": "file-text",
+              "title": "Revision"
+            }
+          }
+        ]
       }
     ],
     "direction": "vertical"
@@ -333,20 +359,30 @@
       "xiaozhitiao:Export entire note as images or PDF…": false
     }
   },
-  "active": "80735ff6faa74ec4",
+  "active": "68c71d2d34a9434e",
   "lastOpenFiles": [
-    "ce124/note/P1-FR4-N.md",
+    "ce224/note/Xtend A1 Index Exam.md",
+    "ce224/note/Xtend A2 Index Exam.md",
+    "ce224/note/Xtend A0 Index Exam.md",
+    "note/Project 1 Commitee Defense & Planning.md",
+    "ce224/pdf/B Index Exam.pdf",
+    "ce224/note/Xtend B Index Exam.md",
+    "ce224/note/CE224_On_Tap_Co_Ban_Bo_2.md.crdownload",
+    "ce224/note/xA-N.md",
+    "ce224/note/CE224_On_Tap_Co_Ban_Bo_1.md.crdownload",
+    "ce224/note/C7-N.md",
+    "ce224/pdf/Revision.pdf",
+    "ce124/note/CK1-22-23.md",
+    "ce224/pdf/A Index Exam.pdf",
+    "file:C:/Users/ADMIN/Downloads/Xtend A Index Exam.pdf",
+    "ce224/note/Xtend C Index Exam.md",
+    "ce224/note/C9-N.md",
     "image/FR4 assignment.png",
+    "ce124/note/P1-FR4-N.md",
     "prjec/ce201/M0-P.pdf",
     "docx/Report CE201.docx",
     "file:C:/Users/ADMIN/Downloads/result_da1.pdf",
     "prjec/ce201/M5-P.pdf",
-    "prjec/ce201/M2-P.pdf",
-    "prjec/ce201/M1-P.pdf",
-    "prjec/ce201/M3-P.pdf",
-    "prjec/ce201/M4-P.pdf",
-    "prjec/ce201",
-    "prjec",
     "topics/politize/Rủi ro hệ thống và Nguyên tắc phòng ngừa.md",
     "topics/philosophy/Pháp gia - Pháp Thuật Thế.md",
     "topics/politize/Năng lực thực thi và Phòng vệ.md",
@@ -367,16 +403,6 @@
     "ce124/note/C4-N.md",
     "ce124/note/C2-N.md",
     "ce124/note/C1-N.md",
-    "ce124/note/CK1-22-23.md",
-    "note/Project 1 Commitee Defense.md",
-    "note/FN.md",
-    "ce224/note/C1-N.md",
-    "out.md",
-    "ce224/note/C7-N.md",
-    "ce437/note/T5-N.md",
-    "ce224/note/C6-N.md",
-    "ce224/note/C5-N.md",
-    "ce224/note/C4-N.md",
     "icons/icon-brew/Document.svg",
     "icons/icon-brew/Databse.svg",
     "icons/icon-brew/DocumentPhoto.svg",
