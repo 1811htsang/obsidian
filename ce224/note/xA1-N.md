@@ -1,0 +1,32 @@
+# 1st Track for Extend A1 Index Exam - 30/12/2026 - 1937
+
+- 1B
+- 2B
+- 3A
+- 4A
+- 5A
+- 6A (37 mod 32 = 1R5, xét quay vòng thì R5 < 8 nằm ở 0)
+- 7A (8N1 là tính cả STR + STP, $4 \times 10 \div 19200$)
+- 8A (I2C là 9 xung nên $(x + 1)\times n$ bit)
+- 9A
+- 10A
+- 11A
+- 12B
+- 13C
+- 14C
+- 15B
+- 16A
+- 17C
+- 18A
+- 19B
+- 20D $\to$ 20A (32 - (8 + 4) = 20, kích thước khối chính là block offset)
+- 21B
+- 22B
+- 23B
+- 24A <!-- Tạm dừng ở đây -->
+- 25A
+- 26A (mức 0 luôn thắng)
+- 27B $\to$ 27A (ID nhỏ hơn, không phải dựa vào bên nào có bit 0 đầu tiên)
+- 28A
+- 29B
+- 30B
