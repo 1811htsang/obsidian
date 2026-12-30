@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "LiFileMinusCorner",
+      "LiFilter",
       "LiCalendarDays",
       "IbDocument",
-      "IbDatabse",
-      "LiTableConfig",
-      "LiPenBox"
+      "IbDatabse"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -48,5 +48,6 @@
   "azki": "LiPenBox",
   "markdownlint-config.json": "LiTableConfig",
   "docx": "IbDocument",
-  "prjec": "LiCalendarDays"
+  "prjec": "LiCalendarDays",
+  "icons": "LiFileMinusCorner"
 }

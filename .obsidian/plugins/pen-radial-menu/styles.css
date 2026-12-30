@@ -1,0 +1,164 @@
+.pen-radial-menu {
+  position: fixed;
+  inset: 0;
+  z-index: var(--layer-menu);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  cursor: default;
+}
+
+.pen-radial-menu-disc {
+  position: absolute;
+  width: 0;
+  height: 0;
+  color: var(--text-normal);
+  font-family: var(--font-interface);
+}
+
+.pen-radial-menu-disc::before {
+  content: "";
+  position: absolute;
+  width: var(--prm-outer);
+  height: var(--prm-outer);
+  transform: translate(-50%, -50%);
+  box-sizing: border-box;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 50%;
+  background: var(--background-primary);
+  box-shadow: var(--shadow-s);
+}
+
+.pen-radial-menu-hub,
+.pen-radial-menu-item {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.pen-radial-menu-hub {
+  width: var(--prm-hub);
+  height: var(--prm-hub);
+  background: var(--background-secondary);
+  color: var(--text-muted);
+}
+
+.pen-radial-menu-item {
+  width: var(--prm-item);
+  height: var(--prm-item);
+  flex-direction: column;
+  gap: calc(var(--prm-item) * 0.03);
+}
+
+.pen-radial-menu-item.is-marked {
+  background: var(--background-modifier-hover);
+  outline: 2px solid var(--interactive-accent);
+  outline-offset: -2px;
+}
+
+.pen-radial-menu-item.is-blocked {
+  opacity: 0.35;
+}
+
+.pen-radial-menu-icon {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(var(--prm-item) * 0.4);
+  height: calc(var(--prm-item) * 0.4);
+  --icon-size: calc(var(--prm-item) * 0.32);
+  --icon-stroke: 2px;
+}
+
+.pen-radial-menu-icon.has-color {
+  --icon-size: calc(var(--prm-item) * 0.24);
+  border-radius: 50%;
+  border: 1px solid var(--background-modifier-border-hover);
+  background: var(--prm-color);
+}
+
+.pen-radial-menu-icon.is-light {
+  color: #fff;
+}
+
+.pen-radial-menu-icon.is-dark {
+  color: #000;
+}
+
+.pen-radial-menu-name {
+  max-width: 94%;
+  max-height: 2.3em;
+  overflow: hidden;
+  font-size: calc(var(--prm-item) * 0.155);
+  line-height: 1.15;
+  text-align: center;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+
+.pen-radial-menu-item.has-menu .pen-radial-menu-name::after {
+  content: " ▸";
+  color: var(--text-accent);
+}
+
+.pen-radial-menu-json {
+  width: 100%;
+  height: 40vh;
+  font-family: var(--font-monospace);
+  font-size: var(--font-ui-smaller);
+}
+
+.pen-radial-menu-row-icon {
+  display: inline-flex;
+  vertical-align: middle;
+  min-width: var(--icon-size);
+  margin-inline-end: var(--size-4-2);
+}
+
+/* The button at the edge of a drawing. Its colors come from the drawing, which can be light while the app is dark. */
+.pen-radial-menu-edge-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.pen-radial-menu-edge-layer .pen-radial-menu-edge {
+  position: absolute;
+  top: var(--prm-at);
+  width: 30px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid color-mix(in srgb, var(--prm-text, var(--text-normal)) 18%, transparent);
+  background: var(--prm-bg, var(--background-primary));
+  color: var(--prm-text, var(--text-normal));
+  --icon-color: var(--prm-text, var(--text-normal));
+  --icon-opacity: 1;
+  box-shadow: none;
+  opacity: 0.75;
+  pointer-events: auto;
+  touch-action: manipulation;
+}
+
+.pen-radial-menu-edge-layer .pen-radial-menu-edge[data-edge="left"] {
+  left: 0;
+  border-left: none;
+  border-radius: 0 16px 16px 0;
+}
+
+.pen-radial-menu-edge-layer .pen-radial-menu-edge[data-edge="right"] {
+  right: 0;
+  border-right: none;
+  border-radius: 16px 0 0 16px;
+}
+
+.pen-radial-menu-host {
+  position: relative;
+}

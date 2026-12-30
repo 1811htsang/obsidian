@@ -61,5 +61,13 @@
       ],
       "key": "H"
     }
+  ],
+  "pen-radial-menu:open-main": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "O"
+    }
   ]
 }

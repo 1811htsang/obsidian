@@ -96,6 +96,11 @@
       "id": "ZnaSjWsiBEiaeV9CVXLJE",
       "name": "docs",
       "value": "#3b82f6"
+    },
+    {
+      "id": "u_W5X8gZjkdRLiS2yMUxO",
+      "name": "Project",
+      "value": "#fb923c"
     }
   ],
   "fileColors": [
@@ -194,6 +199,10 @@
     {
       "path": "icons",
       "color": "tF6s9N0aIIdOe7fdYLmCj"
+    },
+    {
+      "path": "prjec",
+      "color": "u_W5X8gZjkdRLiS2yMUxO"
     }
   ]
 }
