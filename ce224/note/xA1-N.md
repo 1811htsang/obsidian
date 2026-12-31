@@ -23,7 +23,7 @@
 - 21B
 - 22B
 - 23B
-- 24A <!-- Tạm dừng ở đây -->
+- 24A
 - 25A
 - 26A (mức 0 luôn thắng)
 - 27B $\to$ 27A (ID nhỏ hơn, không phải dựa vào bên nào có bit 0 đầu tiên)

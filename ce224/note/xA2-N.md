@@ -1,0 +1,32 @@
+# 1st Track for Extend A2 Index Exam - 31/12/2026 - 0935
+
+- 1B
+- 2A
+- 3A
+- 4A
+- 5A $\to$ 5B (Xét vị trí ghi trên các địa chỉ, nếu nằm khác ô thì xét là 1 lần trượt do cache rỗng)
+- 6C (STR + 8-bits DATA + STP)
+- 7A (8N1 là tính cả STR + STP, $7 \times 10 \div 9600$)
+- 8A
+- 9A (tổng chu kỳ SPI là bytes / xung)
+- 10A
+- 11A
+- 12A
+- 13A
+- 14A (10 + 8)
+- 15A (Tổng tải dựa trên tổng của thời gian dùng CPU (C) thật sự chia cho tổng thời gian tác vụ)
+- 16A
+- 17B $\to$ 17A (tổng thgian ra kq đầu tiên là tổng toàn bộ pipeline 5 + 3)
+- 18A (tổng thgian là tổng số lượng / (gửi - nhận))
+- 19A
+- 20A
+- 21A
+- 22A (phép nhân)
+- 23B
+- 24B
+- 25B
+- 26A (n lõi thì $S(N)=1/((1-p)+p/n)$)
+- 27A
+- 28B
+- 29B (Mod - Exc - Share - Inv)
+- 30B
