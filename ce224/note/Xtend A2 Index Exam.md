@@ -116,35 +116,35 @@ D. Gửi qua UART
 
 ## Đáp án và nguồn đối chiếu
 
-| Câu | Đáp án | Cách tính / lý do | Nguồn |
-| --- | --- | --- | --- |
-| 1 | B | 2^10 = 1024 | Revision tr.4 |
-| 2 | A | 5 / 1024 ≈ 4,88 mV | Revision tr.4 |
-| 3 | A | q = 5/1024 ≈ 4,883 mV; 1,955 / 0,0048828 ≈ 400,4 → phần nguyên 400 | Revision tr.5 |
-| 4 | A | 0 − 1 mod 256 = 255 | Revision tr.6 |
-| 5 | B | 0 (trượt), 4 (trượt), 32 (cùng dòng 0, trượt), 36 (cùng dòng 1, trượt) | Revision tr.8–9 |
-| 6 | C | Start + 8 data + stop | Revision tr.10 |
-| 7 | A | 70 bit / 9600 ≈ 7,29 ms | Revision tr.10–11 |
-| 8 | A | 2 × 9 = 18 xung / 400 kHz = 45 µs | Chương 8, mục 4 |
-| 9 | A | 8 xung / 1 MHz = 8 µs | Revision tr.10 |
-| 10 | A | T = 500 µs; f = 2 kHz | Revision tr.6 |
-| 11 | A | 150/500 = 30% | Revision tr.6 |
-| 12 | A | (3 − 250) mod 256 = 9 | Revision tr.6 |
-| 13 | A | 12 − 5 = 7 | Revision tr.14 |
-| 14 | A | 10 + 8 = 18 | Revision tr.14 |
-| 15 | A | 1/4 + 2/10 = 0,45 | Revision tr.14 |
-| 16 | A | Khoảng ra = max(5, 3) = 5 | Revision tr.18 |
-| 17 | A | 5 + 3 = 8 | Revision tr.18 |
-| 18 | A | 100 / (6 − 1) = 20 s | Revision tr.20 |
-| 19 | A | 30 × 4 = 120 | Revision tr.20 |
-| 20 | A | 500/5 = 100 h | Revision tr.22 |
-| 21 | B | Watchdog phải phản ánh luồng chính | Chương 9 / Đề A câu 27 |
-| 22 | A | 2 × 2 = 4 | Chương 9, mục 4 |
-| 23 | B | Cửa kho tiền: fail-secure | Chương 9, mục 7 |
-| 24 | B | Soft real-time | Chương 1, mục 3 |
-| 25 | B | Physical: cảm biến, cơ cấu chấp hành | Chương 1, mục 2 |
-| 26 | A | 1/(0,1 + 0,9/10) ≈ 5,26 | Chương 7, mục 1 |
-| 27 | A | Chu trình chờ hai khóa | Chương 2, mục 5 |
-| 28 | B | ID nhỏ hơn thắng | Chương 8, mục 5 |
-| 29 | B | M → S khi nhận BusRd (flush) | Chương 7, mục 5 |
-| 30 | B | Dirty block phải ghi xuống RAM | Chương 3, mục 6 |
+| Câu | Đáp án | Cách tính / lý do                                                      | Nguồn                  |
+| --- | ------ | ---------------------------------------------------------------------- | ---------------------- |
+| 1   | B      | 2^10 = 1024                                                            | Revision tr.4          |
+| 2   | A      | 5 / 1024 ≈ 4,88 mV                                                     | Revision tr.4          |
+| 3   | A      | q = 5/1024 ≈ 4,883 mV; 1,955 / 0,0048828 ≈ 400,4 → phần nguyên 400     | Revision tr.5          |
+| 4   | A      | 0 − 1 mod 256 = 255                                                    | Revision tr.6          |
+| 5   | B      | 0 (trượt), 4 (trượt), 32 (cùng dòng 0, trượt), 36 (cùng dòng 1, trượt) | Revision tr.8–9        |
+| 6   | C      | Start + 8 data + stop                                                  | Revision tr.10         |
+| 7   | A      | 70 bit / 9600 ≈ 7,29 ms                                                | Revision tr.10–11      |
+| 8   | A      | 2 × 9 = 18 xung / 400 kHz = 45 µs                                      | Chương 8, mục 4        |
+| 9   | A      | 8 xung / 1 MHz = 8 µs                                                  | Revision tr.10         |
+| 10  | A      | T = 500 µs; f = 2 kHz                                                  | Revision tr.6          |
+| 11  | A      | 150/500 = 30%                                                          | Revision tr.6          |
+| 12  | A      | (3 − 250) mod 256 = 9                                                  | Revision tr.6          |
+| 13  | A      | 12 − 5 = 7                                                             | Revision tr.14         |
+| 14  | A      | 10 + 8 = 18                                                            | Revision tr.14         |
+| 15  | A      | 1/4 + 2/10 = 0,45                                                      | Revision tr.14         |
+| 16  | A      | Khoảng ra = max(5, 3) = 5                                              | Revision tr.18         |
+| 17  | A      | 5 + 3 = 8                                                              | Revision tr.18         |
+| 18  | A      | 100 / (6 − 1) = 20 s                                                   | Revision tr.20         |
+| 19  | A      | 30 × 4 = 120                                                           | Revision tr.20         |
+| 20  | A      | 500/5 = 100 h                                                          | Revision tr.22         |
+| 21  | B      | Watchdog phải phản ánh luồng chính                                     | Chương 9 / Đề A câu 27 |
+| 22  | A      | 2 × 2 = 4                                                              | Chương 9, mục 4        |
+| 23  | B      | Cửa kho tiền: fail-secure                                              | Chương 9, mục 7        |
+| 24  | B      | Soft real-time                                                         | Chương 1, mục 3        |
+| 25  | B      | Physical: cảm biến, cơ cấu chấp hành                                   | Chương 1, mục 2        |
+| 26  | A      | 1/(0,1 + 0,9/10) ≈ 5,26                                                | Chương 7, mục 1        |
+| 27  | A      | Chu trình chờ hai khóa                                                 | Chương 2, mục 5        |
+| 28  | B      | ID nhỏ hơn thắng                                                       | Chương 8, mục 5        |
+| 29  | B      | M → S khi nhận BusRd (flush)                                           | Chương 7, mục 5        |
+| 30  | B      | Dirty block phải ghi xuống RAM                                         | Chương 3, mục 6        |
