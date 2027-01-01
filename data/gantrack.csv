@@ -43,11 +43,11 @@ Circuit Planning and Simulation,BJT selection,Product Soldering,2026-12-19,"Đã
 M5 submit,PPTX Complete,,2026-12-20,,CE201,Deprecated
 Lab 1 build,"Plan restriction for CE437 Lab, CE437 Kit inspection",LAB 3 - 4 Build,2026-12-20,Need actual run on hardware for this,CE437,Deprecated
 PPTX Complete,Report Finalize,M5 submit,2026-12-20 → 2026-12-21,,CE224,Deprecated
-Lab completion - P2,Lab completion - P1,Lab completion - P3,2026-12-28 → 2026-12-31,"Tách từ Lab completion (2026-12-17 → 2026-12-31), phần 2/4, update new lab content > xtend",CE437,High
+Lab completion - P2,Lab completion - P1,Lab completion - P3,2026-12-28 → 2026-12-31,"Tách từ Lab completion (2026-12-17 → 2026-12-31), phần 2/4, update new lab content > xtend",CE437,Deprecated
 LAB 3 - 4 Build,"Lab 1 build, CE437 Kit inspection",Lab completion - P3,2026-12-21 → 2026-12-23,,CE437,Deprecated
 Red mark received,,Report submission review,2026-12-22,,CE502,Deprecated
 Documentation reviewed,,Report submission review,2026-12-22,Done in 24/12 with full trademark for internship,CE502,Deprecated
-Product Soldering,Circuit Planning and Simulation,Final Project Report CE124,2026-12-22 → 2026-12-30,"Bổ sung wiring, xtend thời gian",CE124,High
+Product Soldering,Circuit Planning and Simulation,Final Project Report CE124,2026-12-22 → 2027-01-01,"Bổ sung wiring, xtend thời gian",CE124,High
 Slide preparation,,Final Report Presentation,2026-12-23 → 2026-12-25,Done in 24/12,CE502,Deprecated
 CE201 review for CE206 plan,,Offline report,2026-12-24,Stick to plan 1,CE201,Deprecated
 Lab completion - P3,"Lab completion - P2, LAB 3 - 4 Build",Lab completion - P4,2026-12-24 → 2026-12-28,"Tách từ Lab completion (2026-12-17 → 2026-12-31), phần 3/4, hoàn thành base, chuyển sang 3 yêu cầu > Done, chuyển sang lab 4, chờ nạp kit",CE437,Deprecated
@@ -56,7 +56,7 @@ Refactor report from CE224,Report Finalize,"Offline report, Add insight for CE20
 Add insight for CE201 report,Refactor report from CE224,,2026-12-26 → 2026-12-28,"Done, now updated to Minh, Bổ sung thông tin số lượng dataset hiện tại",CE201,Deprecated
 Final CE437 Project Report,"Planning restriction for CE437 project, Project tuning",,2026-12-28,,CE437,Deprecated
 Add insights for CE502 report,,Final report submission,2026-12-30,,CE502,High
-CE437 Kit inspection,,"Lab 1 build, LAB 3 - 4 Build, Lab completion - P4",2026-12-28 → 2026-12-31,Add xtra effort on this,CE437,Critical
+CE437 Kit inspection,,"Lab 1 build, LAB 3 - 4 Build, Lab completion - P4",2026-12-28 → 2026-12-31,Add xtra effort on this,CE437,Deprecated
 Offline report,"Online report, Refactor report from CE224, CE201 review for CE206 plan",Final submission,2026-12-29,,CE201,Deprecated
 Lab completion - P4,"Lab completion - P3, CE437 Kit inspection",,2026-12-29 → 2026-12-31,"Tách từ Lab completion (2026-12-17 → 2026-12-31), phần 4/4 >> Done, chờ nạp kit",CE437,Deprecated
 Mini project submission,,,2026-12-30,,CE224,Deprecated
