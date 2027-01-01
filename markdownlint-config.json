@@ -5,6 +5,8 @@
   },
   "MD010": true,
   "MD013": false,
+  "MD018": false,
+  "MD041": false,
   "MD042": false,
   "hr-style": {
     "style": "---"
