@@ -30,3 +30,26 @@
 - 28A $\to$ 28B (Công thức $(30 \times 2 + 5 \times 8)/10$)
 - 29B (dùng khoảng chậm nhất)
 - 30C
+
+a) Sơ đồ khối:
+
+```ascii
+┌──────────────┐    ┌───┐    ┌───┐    ┌───┐
+│Cảm biến nhiệt├───▶│ADC├───▶│MCU├───▶│RAM├
+└──────────────┘    └───┘    └───┘    └───┘
+```
+
+- Cảm biến nhiệt điện áp 0-2.5V
+- ADC 10-bits
+- RAM 500 mẫu 2 bytes
+
+b) Tính toán:
+
+- Bước lượng tử q là $3.3 \div 2^{10} = 3.22$ mV
+- Khi Vin = 1.2 V, giá trị ADC là 372
+- Tổng dung lượng là $500 \times 2 = 1000$ bytes
+
+c) Đề xuất:
+
+- Khi Vin = 0V, kỳ vọng là 0
+- Khi Vin = 2.5V, kỳ vọng đo được giá trị là 776
