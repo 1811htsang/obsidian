@@ -1,0 +1,14 @@
+{
+  "prismatica@@pz-dark-flavor": "pz-dark-oled",
+  "prismatica@@pz-high-contrast": false,
+  "prismatica@@pz-colorful-frame": false,
+  "prismatica@@pz-active-line": true,
+  "prismatica@@pz-card-layout": false,
+  "prismatica@@pz-dim-inactive": true,
+  "prismatica@@pz-tab-style": "pz-tabs-default",
+  "prismatica@@pz-hide-scrollbars": true,
+  "prismatica@@pz-hide-statusbar": false,
+  "prismatica@@pz-tag-style": "pz-tags-square",
+  "prismatica@@pz-striped-tables": false,
+  "prismatica@@pz-folder-files-tint": false
+}

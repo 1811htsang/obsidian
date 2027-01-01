@@ -1,0 +1,462 @@
+{
+  "settings": {
+    "tag": "flashcards",
+    "folders": "",
+    "calloutCards": true,
+    "clozeCards": true,
+    "readingView": true,
+    "newPerDay": 20,
+    "reviewsPerDay": 200,
+    "newOrder": "note",
+    "showStatusBar": true,
+    "learningSteps": "1 10",
+    "relearningSteps": "10",
+    "graduatingInterval": 1,
+    "easyInterval": 4,
+    "startingEase": 250,
+    "lastFolder": "deck/ce437"
+  },
+  "cards": {
+    "deck/ce224/CE224-C1-D.md#queue1": {
+      "state": "learning",
+      "due": 1798816213723,
+      "ivl": 0,
+      "ease": 2.5,
+      "step": 1,
+      "reps": 1,
+      "lapses": 0,
+      "last": 1798815613723
+    },
+    "deck/ce224/CE224-C1-D.md#17zlzqo": {
+      "state": "review",
+      "due": 1799161222332,
+      "ivl": 4,
+      "ease": 2.5,
+      "step": 0,
+      "reps": 1,
+      "lapses": 0,
+      "last": 1798815622332
+    },
+    "deck/ce224/CE224-C1-D.md#dyrt1o": {
+      "state": "learning",
+      "due": 1798816739180,
+      "ivl": 0,
+      "ease": 2.5,
+      "step": 1,
+      "reps": 2,
+      "lapses": 0,
+      "last": 1798816139180
+    },
+    "deck/ce224/CE224-C1-D.md#ipt0zc": {
+      "state": "learning",
+      "due": 1798816417037,
+      "ivl": 0,
+      "ease": 2.5,
+      "step": 1,
+      "reps": 3,
+      "lapses": 0,
+      "last": 1798815817037
+    },
+    "deck/ce224/CE224-C1-D.md#shzb7g": {
+      "state": "learning",
+      "due": 1798816073402,
+      "ivl": 0,
+      "ease": 2.5,
+      "step": 0,
+      "reps": 2,
+      "lapses": 0,
+      "last": 1798815743402
+    },
+    "deck/ce224/CE224-C1-D.md#har4o7": {
+      "state": "learning",
+      "due": 1798816091184,
+      "ivl": 0,
+      "ease": 2.5,
+      "step": 0,
+      "reps": 1,
+      "lapses": 0,
+      "last": 1798815761184
+    },
+    "deck/ce224/CE224-C1-D.md#1o18ia7": {
+      "state": "learning",
+      "due": 1798816370257,
+      "ivl": 0,
+      "ease": 2.5,
+      "step": 1,
+      "reps": 1,
+      "lapses": 0,
+      "last": 1798815770257
+    },
+    "deck/ce224/CE224-C1-D.md#19m1yse": {
+      "state": "learning",
+      "due": 1798816186918,
+      "ivl": 0,
+      "ease": 2.5,
+      "step": 0,
+      "reps": 2,
+      "lapses": 0,
+      "last": 1798815856918
+    },
+    "deck/ce224/CE224-C1-D.md#imejby": {
+      "state": "learning",
+      "due": 1798816461936,
+      "ivl": 0,
+      "ease": 2.5,
+      "step": 1,
+      "reps": 2,
+      "lapses": 0,
+      "last": 1798815861936
+    },
+    "deck/ce224/CE224-C1-D.md#1yebzzh": {
+      "state": "learning",
+      "due": 1798816134265,
+      "ivl": 0,
+      "ease": 2.5,
+      "step": 0,
+      "reps": 1,
+      "lapses": 0,
+      "last": 1798815804265
+    },
+    "deck/ce224/CE224-C1-D.md#2htjm3": {
+      "state": "learning",
+      "due": 1798816729789,
+      "ivl": 0,
+      "ease": 2.5,
+      "step": 1,
+      "reps": 2,
+      "lapses": 0,
+      "last": 1798816129789
+    },
+    "deck/ce224/CE224-C1-D.md#enk9rg": {
+      "state": "review",
+      "due": 1799161434316,
+      "ivl": 4,
+      "ease": 2.5,
+      "step": 0,
+      "reps": 1,
+      "lapses": 0,
+      "last": 1798815834316
+    },
+    "deck/ce224/CE224-C1-D.md#incdkc": {
+      "state": "learning",
+      "due": 1798816448163,
+      "ivl": 0,
+      "ease": 2.5,
+      "step": 1,
+      "reps": 1,
+      "lapses": 0,
+      "last": 1798815848163
+    },
+    "deck/ce224/CE224-C1-D.md#49z9fz": {
+      "state": "learning",
+      "due": 1798816474274,
+      "ivl": 0,
+      "ease": 2.5,
+      "step": 1,
+      "reps": 1,
+      "lapses": 0,
+      "last": 1798815874274
+    },
+    "deck/ce224/CE224-C1-D.md#13ji3kh": {
+      "state": "learning",
+      "due": 1798816479991,
+      "ivl": 0,
+      "ease": 2.5,
+      "step": 1,
+      "reps": 1,
+      "lapses": 0,
+      "last": 1798815879991
+    },
+    "deck/ce224/CE224-C1-D.md#10cghb6": {
+      "state": "learning",
+      "due": 1798816484675,
+      "ivl": 0,
+      "ease": 2.5,
+      "step": 1,
+      "reps": 1,
+      "lapses": 0,
+      "last": 1798815884675
+    },
+    "deck/ce437/CE437-P2-D.md#q62z91": {
+      "state": "learning",
+      "due": 1798818561550,
+      "ivl": 0,
+      "ease": 2.5,
+      "step": 0,
+      "reps": 2,
+      "lapses": 0,
+      "last": 1798818231550
+    },
+    "deck/ce437/CE437-P2-D.md#zv3gl0": {
+      "state": "learning",
+      "due": 1798818299268,
+      "ivl": 0,
+      "ease": 2.5,
+      "step": 0,
+      "reps": 2,
+      "lapses": 0,
+      "last": 1798818239268
+    },
+    "deck/ce437/CE437-P2-D.md#1xgtgxd": {
+      "state": "learning",
+      "due": 1798818272715,
+      "ivl": 0,
+      "ease": 2.5,
+      "step": 0,
+      "reps": 1,
+      "lapses": 0,
+      "last": 1798818212715
+    },
+    "deck/ce437/CE437-P2-D.md#73surx": {
+      "state": "learning",
+      "due": 1798818282382,
+      "ivl": 0,
+      "ease": 2.5,
+      "step": 0,
+      "reps": 1,
+      "lapses": 0,
+      "last": 1798818222382
+    }
+  },
+  "days": {
+    "2027-01-01": {
+      "new": 20,
+      "reviews": 9,
+      "time": 296
+    }
+  },
+  "log": [
+    {
+      "t": 1798815613723,
+      "id": "deck/CE224-C1-N.md#queue1",
+      "r": 3,
+      "k": "new",
+      "ivl": 0,
+      "s": 17
+    },
+    {
+      "t": 1798815622332,
+      "id": "deck/CE224-C1-N.md#17zlzqo",
+      "r": 4,
+      "k": "new",
+      "ivl": 4,
+      "s": 9
+    },
+    {
+      "t": 1798815635112,
+      "id": "deck/CE224-C1-N.md#dyrt1o",
+      "r": 2,
+      "k": "new",
+      "ivl": 0,
+      "s": 13
+    },
+    {
+      "t": 1798815644371,
+      "id": "deck/CE224-C1-N.md#ipt0zc",
+      "r": 1,
+      "k": "new",
+      "ivl": 0,
+      "s": 9
+    },
+    {
+      "t": 1798815660653,
+      "id": "deck/CE224-C1-N.md#shzb7g",
+      "r": 1,
+      "k": "new",
+      "ivl": 0,
+      "s": 16
+    },
+    {
+      "t": 1798815737070,
+      "id": "deck/CE224-C1-N.md#ipt0zc",
+      "r": 1,
+      "k": "learning",
+      "ivl": 0,
+      "s": 16
+    },
+    {
+      "t": 1798815743402,
+      "id": "deck/CE224-C1-N.md#shzb7g",
+      "r": 2,
+      "k": "learning",
+      "ivl": 0,
+      "s": 6
+    },
+    {
+      "t": 1798815761184,
+      "id": "deck/CE224-C1-N.md#har4o7",
+      "r": 2,
+      "k": "new",
+      "ivl": 0,
+      "s": 18
+    },
+    {
+      "t": 1798815770257,
+      "id": "deck/CE224-C1-N.md#1o18ia7",
+      "r": 3,
+      "k": "new",
+      "ivl": 0,
+      "s": 9
+    },
+    {
+      "t": 1798815780424,
+      "id": "deck/CE224-C1-N.md#19m1yse",
+      "r": 1,
+      "k": "new",
+      "ivl": 0,
+      "s": 10
+    },
+    {
+      "t": 1798815790635,
+      "id": "deck/CE224-C1-N.md#imejby",
+      "r": 1,
+      "k": "new",
+      "ivl": 0,
+      "s": 10
+    },
+    {
+      "t": 1798815804265,
+      "id": "deck/CE224-C1-N.md#1yebzzh",
+      "r": 2,
+      "k": "new",
+      "ivl": 0,
+      "s": 14
+    },
+    {
+      "t": 1798815817037,
+      "id": "deck/CE224-C1-N.md#ipt0zc",
+      "r": 3,
+      "k": "learning",
+      "ivl": 0,
+      "s": 13
+    },
+    {
+      "t": 1798815826911,
+      "id": "deck/CE224-C1-N.md#2htjm3",
+      "r": 1,
+      "k": "new",
+      "ivl": 0,
+      "s": 10
+    },
+    {
+      "t": 1798815834316,
+      "id": "deck/CE224-C1-N.md#enk9rg",
+      "r": 4,
+      "k": "new",
+      "ivl": 4,
+      "s": 7
+    },
+    {
+      "t": 1798815848163,
+      "id": "deck/CE224-C1-N.md#incdkc",
+      "r": 3,
+      "k": "new",
+      "ivl": 0,
+      "s": 14
+    },
+    {
+      "t": 1798815856918,
+      "id": "deck/CE224-C1-N.md#19m1yse",
+      "r": 2,
+      "k": "learning",
+      "ivl": 0,
+      "s": 9
+    },
+    {
+      "t": 1798815861936,
+      "id": "deck/CE224-C1-N.md#imejby",
+      "r": 3,
+      "k": "learning",
+      "ivl": 0,
+      "s": 5
+    },
+    {
+      "t": 1798815874274,
+      "id": "deck/CE224-C1-N.md#49z9fz",
+      "r": 3,
+      "k": "new",
+      "ivl": 0,
+      "s": 12
+    },
+    {
+      "t": 1798815879991,
+      "id": "deck/CE224-C1-N.md#13ji3kh",
+      "r": 3,
+      "k": "new",
+      "ivl": 0,
+      "s": 6
+    },
+    {
+      "t": 1798815884675,
+      "id": "deck/CE224-C1-N.md#10cghb6",
+      "r": 3,
+      "k": "new",
+      "ivl": 0,
+      "s": 5
+    },
+    {
+      "t": 1798816129789,
+      "id": "deck/CE224-C1-D.md#2htjm3",
+      "r": 3,
+      "k": "learning",
+      "ivl": 0,
+      "s": 8
+    },
+    {
+      "t": 1798816139180,
+      "id": "deck/CE224-C1-D.md#dyrt1o",
+      "r": 3,
+      "k": "learning",
+      "ivl": 0,
+      "s": 9
+    },
+    {
+      "t": 1798818198446,
+      "id": "deck/ce437/CE437-P2-D.md#q62z91",
+      "r": 1,
+      "k": "new",
+      "ivl": 0,
+      "s": 10
+    },
+    {
+      "t": 1798818208732,
+      "id": "deck/ce437/CE437-P2-D.md#zv3gl0",
+      "r": 1,
+      "k": "new",
+      "ivl": 0,
+      "s": 10
+    },
+    {
+      "t": 1798818212715,
+      "id": "deck/ce437/CE437-P2-D.md#1xgtgxd",
+      "r": 1,
+      "k": "new",
+      "ivl": 0,
+      "s": 4
+    },
+    {
+      "t": 1798818222382,
+      "id": "deck/ce437/CE437-P2-D.md#73surx",
+      "r": 1,
+      "k": "new",
+      "ivl": 0,
+      "s": 10
+    },
+    {
+      "t": 1798818231550,
+      "id": "deck/ce437/CE437-P2-D.md#q62z91",
+      "r": 2,
+      "k": "learning",
+      "ivl": 0,
+      "s": 9
+    },
+    {
+      "t": 1798818239268,
+      "id": "deck/ce437/CE437-P2-D.md#zv3gl0",
+      "r": 1,
+      "k": "learning",
+      "ivl": 0,
+      "s": 8
+    }
+  ]
+}

@@ -4,36 +4,153 @@
     "type": "split",
     "children": [
       {
-        "id": "7465aaeb37a03f61",
-        "type": "tabs",
+        "id": "493fd026d60af9d0",
+        "type": "split",
         "children": [
           {
-            "id": "5ef44bb551653c3c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ce224/note/Xtend AR Index Exam.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
+            "id": "7465aaeb37a03f61",
+            "type": "tabs",
+            "dimension": 59.707724425887264,
+            "children": [
+              {
+                "id": "ac254a3e8c2b7c8c",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "deck/ce437/CE437-T1-D.md",
+                    "mode": "source",
+                    "source": true,
+                    "backlinks": null,
+                    "propertiesDisplay": null,
+                    "inlineTitle": null,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "CE437-T1-D"
                 }
               },
-              "icon": "lucide-file",
-              "title": "Xtend AR Index Exam"
-            }
+              {
+                "id": "f878e3d7463d0456",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "deck/ce437/CE437-T2-D.md",
+                    "mode": "source",
+                    "source": true,
+                    "backlinks": null,
+                    "propertiesDisplay": null,
+                    "inlineTitle": null,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "CE437-T2-D"
+                }
+              },
+              {
+                "id": "64c27f375000f243",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "deck/ce437/CE437-T3-D.md",
+                    "mode": "source",
+                    "source": true,
+                    "backlinks": null,
+                    "propertiesDisplay": null,
+                    "inlineTitle": null,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "CE437-T3-D"
+                }
+              }
+            ],
+            "currentTab": 2
+          },
+          {
+            "id": "b1360d30526cef41",
+            "type": "tabs",
+            "dimension": 40.292275574112736,
+            "children": [
+              {
+                "id": "3b1c84e2e776711e",
+                "type": "leaf",
+                "state": {
+                  "type": "terminal:terminal",
+                  "state": {
+                    "terminal:terminal": {
+                      "cwd": "C:\\Users\\ADMIN\\Documents\\obsidian",
+                      "focus": false,
+                      "profile": {
+                        "args": [],
+                        "environment": [],
+                        "executable": "powershell",
+                        "followTheme": true,
+                        "name": "Powershell",
+                        "platforms": {
+                          "darwin": false,
+                          "linux": true,
+                          "win32": true
+                        },
+                        "preset": "powershellIntegrated",
+                        "pythonExecutable": "",
+                        "restoreHistory": true,
+                        "rightClickAction": "copyPaste",
+                        "successExitCodes": [
+                          "0",
+                          "SIGINT",
+                          "SIGTERM"
+                        ],
+                        "terminalOptions": {
+                          "documentOverride": null
+                        },
+                        "type": "integrated",
+                        "win32Backend": "conpty"
+                      },
+                      "profileSourceId": "f8f44963-acc7-41c6-afa0-881a9282e02c",
+                      "serial": {
+                        "columns": 169,
+                        "data": "Windows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\nWindows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian>\r\n * Restored history at Fri Jan 01 2027 21:59:10 GMT+0700 (Indochina Time)\r\n\r\nWindows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \r\n * Restored history at Fri Jan 01 2027 21:59:38 GMT+0700 (Indochina Time)\r\n\r\nWindows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian>\u001b[1C\u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \r\n\r\n\r\n\r\n\r\n\r\n\r\n\u001b[7A\u001b[38C",
+                        "rows": 14,
+                        "scrollLine": -1
+                      },
+                      "userTitle": ""
+                    }
+                  },
+                  "icon": "terminal:tab-bezel",
+                  "title": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"
+                }
+              }
+            ]
           }
-        ]
+        ],
+        "direction": "horizontal"
       }
     ],
     "direction": "vertical"
@@ -80,7 +197,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Gustafson",
+                "query": "tag:#flashcards/ce224/c2",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -248,13 +365,40 @@
       "obsidian42-brat:BRAT": false,
       "markdown-table-editor:Open Markdown Table Editor": false,
       "git-graph:Open Git graph": false,
-      "xiaozhitiao:Export entire note as images or PDF…": false
+      "xiaozhitiao:Export entire note as images or PDF…": false,
+      "prismatica-recall:Prismatica Recall: review flashcards": false
     }
   },
-  "active": "5ef44bb551653c3c",
+  "active": "3b1c84e2e776711e",
   "lastOpenFiles": [
-    "ce224/pdf/B Index Exam.pdf",
+    "deck/ce437/CE437-T3-D.md",
+    "deck/ce437/CE437-T2-D.md",
+    "deck/ce437/CE437-T1-D.md",
+    "deck/ce437/CE437-M1-D.md",
+    "deck/ce437/CE437-P3-D.md",
+    "deck/ce437/CE437-P2-D.md",
+    "deck/ce437/CE437-P4-D.md",
+    "deck/ce437/CE437-P1-D.md",
+    "deck/ce224/CE224-C4-D.md",
+    "ce437/note/M1-N.md",
+    "deck/ce224/CE224-C3-D.md",
+    "deck/ce224/CE224-C1-D.md",
+    "markdownlint-config.json",
+    "ce224/note/C1-N.md",
     "ce224/note/Xtend AR Index Exam.md",
+    "deck/ce224/CE224-C2-D.md",
+    "deck/ce437/CE437-M3-D.md",
+    "deck/ce437",
+    "deck/ce224",
+    "ce437/note/L1-N.md",
+    "README.md",
+    "note/Project 1 Commitee Defense & Planning.md",
+    "icons/icon-brew/CreditCard.svg",
+    "note/FN.md",
+    "note/Flashcard.md",
+    "note/huong-dan-flashcard.md.crdownload",
+    "deck",
+    "ce224/pdf/B Index Exam.pdf",
     "ce224/note/CE224-tu-luyen-dap-so.md.crdownload",
     "ce224/note/Xtend D Index Exam.md",
     "ce224/note/CE224_Bo_Tu_Luan_15_Cau.md.crdownload",
@@ -264,32 +408,8 @@
     "ce224/note/Xtend B3 Index Exam.md",
     "ce224/note/CE224_Bo_Van_Dung_Chuyen_Sau_1.md.crdownload",
     "ce224/note/A-N.md",
-    "ce224/note/xB0-N.md",
-    "ce224/pdf/Revision.pdf",
-    "ce224/pdf/A Index Exam.pdf",
-    "ce224/note/Xtend B0 Index Exam.md",
-    "ce224/note/xA1-N.md",
-    "ce224/note/Xtend A1 Index Exam.md",
-    "ce224/note/Xtend A0 Index Exam.md",
-    "ce224/note/xA0-N.md",
-    "ce437/pdf/Lab4.pdf",
-    "ce437/pdf/Lab3.pdf",
-    "ce437/pdf/Lab1.pdf",
-    "ce437/note/L1-N.md",
-    "ce224/note/Xtend B1 Index Exam.md",
-    "ce224/note/Xtend B2 Index Exam.md",
     "image/Pasted image 20261231130443.png",
     "image/Pasted image 20261231122245.png",
-    "ce224/note/xA2-N.md",
-    "ce224/note/C7-N.md",
-    "ce224/note/Xtend A2 Index Exam.md",
-    "README.md",
-    "Untitled.md",
-    "ce224/note/C2-N.md",
-    "note/Project 1 Commitee Defense & Planning.md",
-    "ce124/note/CK1-22-23.md",
-    "ce224/note/Xtend C Index Exam.md",
-    "ce224/note/C9-N.md",
     "image/FR4 assignment.png",
     "image/JFET VD Bias Thevenin.png",
     "image/JFET Self Bias Thevenin.png",
@@ -297,7 +417,6 @@
     "image/JFET VD Bias.png",
     "image/JFET Self Bias.png",
     "image/JFET Fix Bias.png",
-    "icons/icon-brew/Document.svg",
     "Untitled.canvas"
   ]
 }

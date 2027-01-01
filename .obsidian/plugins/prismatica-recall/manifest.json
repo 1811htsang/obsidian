@@ -1,0 +1,10 @@
+{
+  "id": "prismatica-recall",
+  "name": "Prismatica Recall",
+  "version": "1.0.3",
+  "minAppVersion": "1.5.0",
+  "description": "Spaced-repetition flashcards written right in your notes.",
+  "author": "br1ghtburn",
+  "authorUrl": "https://github.com/br1ghtburn",
+  "isDesktopOnly": false
+}

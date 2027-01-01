@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "IbCreditCard",
       "LiFileMinusCorner",
       "LiFilter",
       "LiCalendarDays",
-      "IbDocument",
-      "IbDatabse"
+      "IbDocument"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -49,5 +49,6 @@
   "markdownlint-config.json": "LiTableConfig",
   "docx": "IbDocument",
   "prjec": "LiCalendarDays",
-  "icons": "LiFileMinusCorner"
+  "icons": "LiFileMinusCorner",
+  "deck": "IbCreditCard"
 }
