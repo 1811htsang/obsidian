@@ -2,7 +2,7 @@
   "hideSidebars": true,
   "hideProperties": true,
   "hideNoteTitle": false,
-  "hideStatusBar": true,
+  "hideStatusBar": false,
   "hideTabBar": true,
   "hideBaseToolbar": true,
   "hideViewHeader": false,
