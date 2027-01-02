@@ -18,7 +18,7 @@ Câu 8: Cache ban đầu rỗng, ánh xạ trực tiếp 4 dòng, mỗi khối 8
 
 Câu 9: UART 8E1 (11 bit mỗi byte) truyền 10 byte ở 19200 bit/s. Bỏ qua phụ phí, thời gian là bao nhiêu? A. 5,21 ms · B. 5,73 ms · C. 4,17 ms · D. 10,4 ms::B. 5,73 ms, vì 10 × 11 = 110 bit; 110 / 19200 ≈ 5,73 ms
 
-Câu 10: I2C 100 kHz, đọc 2 byte dữ liệu theo trình tự: địa chỉ ghi, byte thanh ghi, địa chỉ đọc, 2 byte dữ liệu (mỗi byte có ACK). Bỏ qua START/STOP, thời gian các xung SCL là bao nhiêu? A. 180 µs · B. 90 µs · C. 360 µs · D. 450 µs::D. 450 µs, vì 5 byte × 9 xung = 45 xung; 45 / 100 kHz = 450 µs
+Câu 10: I2C 100 kHz, đọc 2 byte dữ liệu theo trình tự: 1-byte địa chỉ ghi, 1-byte thanh ghi, 1-byte địa chỉ đọc, 2-bytes dữ liệu (mỗi byte có ACK). Bỏ qua START/STOP, thời gian các xung SCL là bao nhiêu? A. 180 µs · B. 90 µs · C. 360 µs · D. 450 µs::D. 450 µs, vì 5 byte × 9 xung = 45 xung; 45 / 100 kHz = 450 µs
 
 Câu 11: SPI song công, truyền 3 byte mỗi chiều ở xung clock 2 MHz. Thời gian là bao nhiêu? A. 6 µs · B. 24 µs · C. 12 µs · D. 1,5 µs::C. 12 µs, vì 3 byte × 8 xung = 24 xung; 24 / 2 MHz = 12 µs
 

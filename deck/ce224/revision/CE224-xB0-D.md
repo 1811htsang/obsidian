@@ -16,7 +16,7 @@ Câu 6: Timer 8 bit (M = 256). Lần chụp đầu là 200, lần chụp sau là
 
 Câu 7: UART 8N1, bản tin 20 byte ở 9600 bit/s, bỏ qua phụ phí. Thời gian truyền là bao nhiêu? A. 20,83 ms · B. 16,67 ms · C. 2,08 ms · D. 200 ms::A. 20,83 ms, vì 20 × 10 = 200 bit; 200 / 9600 ≈ 20,83 ms
 
-Câu 8: Bản tin 20 byte gửi mỗi 500 ms (thời gian truyền ở câu 7). Tỷ lệ đường truyền bận là bao nhiêu? A. 4,17% · B. 0,42% · C. 10% · D. 2,08%::A. 4,17%, vì 20,83 / 500 ≈ 4,17%
+Câu 8: Thời gian truyền là ≈ 20,83 ms. Bản tin 20 byte gửi mỗi 500 ms. Tỷ lệ đường truyền bận là bao nhiêu? A. 4,17% · B. 0,42% · C. 10% · D. 2,08%::A. 4,17%, vì 20,83 / 500 ≈ 4,17%
 
 Câu 9: I2C ở 400 kHz, một giao dịch gồm 1 byte địa chỉ, 1 byte thanh ghi và 2 byte dữ liệu, mỗi byte kèm ACK. Bỏ qua START/STOP, thời gian là bao nhiêu? A. 90 µs · B. 72 µs · C. 36 µs · D. 100 µs::A. 90 µs, vì 4 × 9 = 36 xung; 36 / 400 kHz = 90 µs
 
