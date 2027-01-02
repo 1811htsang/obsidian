@@ -99,6 +99,8 @@ B. 135 µs
 C. 240 µs
 D. 16 µs
 
+<!-- NOTE - 135-bits nghĩa là tổng số lượng bit trên khung CAN, 8-bytes chỉ là nội dung payload -->
+
 **Câu 16.** Định luật Amdahl với p = 0,5 và số lõi tiến tới vô hạn. Tốc độ tăng tối đa là bao nhiêu?
 A. 2
 B. 0,5

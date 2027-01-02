@@ -134,6 +134,8 @@ B. 3 ms
 C. 2 ms
 D. 12 ms
 
+<!-- NOTE - không tính tổng mà tìm max giữa các lần delay -->
+
 **Câu 22.** Pipeline 3 tầng mất 2, 5 và 3 ms. Khoảng cách giữa hai kết quả liên tiếp khi pipeline đã đầy là bao nhiêu?
 A. 5 ms
 B. 10 ms
