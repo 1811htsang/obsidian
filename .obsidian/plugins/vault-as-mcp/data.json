@@ -1,0 +1,14 @@
+{
+  "serverPort": 8765,
+  "serverHost": "127.0.0.1",
+  "autoStart": false,
+  "debug": false,
+  "logPermissionMessages": true,
+  "normalizeQuotes": true,
+  "pathACL": {
+    "forbidden": [],
+    "readOnly": [],
+    "writable": []
+  },
+  "tlsEnabled": false
+}

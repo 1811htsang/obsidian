@@ -4,153 +4,115 @@
     "type": "split",
     "children": [
       {
-        "id": "493fd026d60af9d0",
-        "type": "split",
+        "id": "7465aaeb37a03f61",
+        "type": "tabs",
         "children": [
           {
-            "id": "7465aaeb37a03f61",
-            "type": "tabs",
-            "dimension": 59.707724425887264,
-            "children": [
-              {
-                "id": "ac254a3e8c2b7c8c",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "deck/ce437/CE437-T1-D.md",
-                    "mode": "source",
-                    "source": true,
-                    "backlinks": null,
-                    "propertiesDisplay": null,
-                    "inlineTitle": null,
-                    "backlinkOpts": {
-                      "collapseAll": false,
-                      "extraContext": false,
-                      "sortOrder": "alphabetical",
-                      "showSearch": false,
-                      "searchQuery": "",
-                      "backlinkCollapsed": false,
-                      "unlinkedCollapsed": true
-                    }
-                  },
-                  "icon": "lucide-file",
-                  "title": "CE437-T1-D"
+            "id": "ac254a3e8c2b7c8c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "deck/ce224/revision/CE224-xB3-D.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
                 }
               },
-              {
-                "id": "f878e3d7463d0456",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "deck/ce437/CE437-T2-D.md",
-                    "mode": "source",
-                    "source": true,
-                    "backlinks": null,
-                    "propertiesDisplay": null,
-                    "inlineTitle": null,
-                    "backlinkOpts": {
-                      "collapseAll": false,
-                      "extraContext": false,
-                      "sortOrder": "alphabetical",
-                      "showSearch": false,
-                      "searchQuery": "",
-                      "backlinkCollapsed": false,
-                      "unlinkedCollapsed": true
-                    }
-                  },
-                  "icon": "lucide-file",
-                  "title": "CE437-T2-D"
-                }
-              },
-              {
-                "id": "64c27f375000f243",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "deck/ce437/CE437-T3-D.md",
-                    "mode": "source",
-                    "source": true,
-                    "backlinks": null,
-                    "propertiesDisplay": null,
-                    "inlineTitle": null,
-                    "backlinkOpts": {
-                      "collapseAll": false,
-                      "extraContext": false,
-                      "sortOrder": "alphabetical",
-                      "showSearch": false,
-                      "searchQuery": "",
-                      "backlinkCollapsed": false,
-                      "unlinkedCollapsed": true
-                    }
-                  },
-                  "icon": "lucide-file",
-                  "title": "CE437-T3-D"
-                }
-              }
-            ],
-            "currentTab": 2
+              "icon": "lucide-file",
+              "title": "CE224-xB3-D"
+            }
           },
           {
-            "id": "b1360d30526cef41",
-            "type": "tabs",
-            "dimension": 40.292275574112736,
-            "children": [
-              {
-                "id": "3b1c84e2e776711e",
-                "type": "leaf",
-                "state": {
-                  "type": "terminal:terminal",
-                  "state": {
-                    "terminal:terminal": {
-                      "cwd": "C:\\Users\\ADMIN\\Documents\\obsidian",
-                      "focus": false,
-                      "profile": {
-                        "args": [],
-                        "environment": [],
-                        "executable": "powershell",
-                        "followTheme": true,
-                        "name": "Powershell",
-                        "platforms": {
-                          "darwin": false,
-                          "linux": true,
-                          "win32": true
-                        },
-                        "preset": "powershellIntegrated",
-                        "pythonExecutable": "",
-                        "restoreHistory": true,
-                        "rightClickAction": "copyPaste",
-                        "successExitCodes": [
-                          "0",
-                          "SIGINT",
-                          "SIGTERM"
-                        ],
-                        "terminalOptions": {
-                          "documentOverride": null
-                        },
-                        "type": "integrated",
-                        "win32Backend": "conpty"
-                      },
-                      "profileSourceId": "f8f44963-acc7-41c6-afa0-881a9282e02c",
-                      "serial": {
-                        "columns": 169,
-                        "data": "Windows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\nWindows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian>\r\n * Restored history at Fri Jan 01 2027 21:59:10 GMT+0700 (Indochina Time)\r\n\r\nWindows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \r\n * Restored history at Fri Jan 01 2027 21:59:38 GMT+0700 (Indochina Time)\r\n\r\nWindows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\r\n\r\nTry the new cross-platform PowerShell https://aka.ms/pscore6\r\n\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian>\u001b[1C\u001b[93mcode\u001b[0m .\r\nPS C:\\Users\\ADMIN\\Documents\\obsidian> \r\n\r\n\r\n\r\n\r\n\r\n\r\n\u001b[7A\u001b[38C",
-                        "rows": 14,
-                        "scrollLine": -1
-                      },
-                      "userTitle": ""
-                    }
-                  },
-                  "icon": "terminal:tab-bezel",
-                  "title": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"
+            "id": "c7d0d1ea65844a55",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "deck/ce437/CE437-T1-D.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
                 }
-              }
-            ]
+              },
+              "icon": "lucide-file",
+              "title": "CE437-T1-D"
+            }
+          },
+          {
+            "id": "4fb87c420c71e6bf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ce437/note/Xtend B Index Exam.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Xtend B Index Exam"
+            }
+          },
+          {
+            "id": "3b1c84e2e776711e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "deck/ce437/CE437-T5-D.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "CE437-T5-D"
+            }
           }
         ],
-        "direction": "horizontal"
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -170,7 +132,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": true,
+                "autoReveal": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -212,7 +174,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 350.5
+    "width": 200
   },
   "right": {
     "id": "c651174154ae47d8",
@@ -248,7 +210,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "ce224/pdf/Revision.pdf",
+                "file": "deck/ce437/CE437-T5-D.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -263,7 +225,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "ce224/pdf/Revision.pdf",
+                "file": "deck/ce437/CE437-T5-D.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -282,7 +244,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "ce224/pdf/Revision.pdf",
+                "file": "deck/ce437/CE437-T5-D.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -325,7 +287,7 @@
             "state": {
               "type": "footnotes",
               "state": {
-                "file": "ce224/pdf/Revision.pdf"
+                "file": "deck/ce437/CE437-T5-D.md"
               },
               "icon": "lucide-file-signature",
               "title": "Footnotes"
@@ -337,19 +299,17 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "ce224/pdf/Revision.pdf"
+                "file": "deck/ce437/CE437-T5-D.md"
               },
               "icon": "lucide-info",
               "title": "File properties"
             }
           }
-        ],
-        "currentTab": 5
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 407.5,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -366,48 +326,48 @@
       "markdown-table-editor:Open Markdown Table Editor": false,
       "git-graph:Open Git graph": false,
       "xiaozhitiao:Export entire note as images or PDF…": false,
-      "prismatica-recall:Prismatica Recall: review flashcards": false
+      "prismatica-recall:Prismatica Recall: review flashcards": false,
+      "ultra-zen-mode:Toggle Ultra Zen Mode": false
     }
   },
   "active": "3b1c84e2e776711e",
   "lastOpenFiles": [
-    "deck/ce437/CE437-T3-D.md",
-    "deck/ce437/CE437-T2-D.md",
+    "deck/ce224/revision/CE224-xB3-D.md",
     "deck/ce437/CE437-T1-D.md",
+    "ce437/note/Xtend B Index Exam.md",
+    "ce437/note/Xtend A Index Exam.md",
+    "ce437/pdf/[DOCS] - CE437_CK1_2024_2025.pdf",
+    "ce437/note/de-on-tap-CE437-2.md.crdownload",
+    "ce437/note/de-on-tap-CE437-1.md.crdownload",
+    "ce437/pdf/[DOCS] - CE437_CK1_2023_2024.pdf",
+    "deck/ce437/CE437-T2-D.md",
+    "deck/ce437/CE437-T5-D.md",
+    "ce224/note/Xtend B3 Index Exam.md",
+    "ce224/note/Xtend C Index Exam.md",
+    "note/Flashcard.md",
+    "deck/ce224/revision/CE224-xA0-D.md",
+    "deck/ce224/revision/CE224-xB2-D.md",
+    "deck/ce224/revision/CE224-xB4-D.md",
+    "deck/ce224/revision/CE224-xB1-D.md",
+    "deck/ce224/revision/CE224-xB0-D.md",
+    "ce224/note/Xtend A1 Index Exam.md",
+    "deck/ce224/revision/CE224-xA2-D.md",
+    "deck/ce224/revision/CE224-xA1-D.md",
+    "deck/ce224/revision/CE224-xC-D.md",
+    "ce224/note/Xtend D Index Exam.md",
+    "ce224/note/Xtend B4 Index Exam.md",
+    "deck/ce224/revision/CE224-xAR-D.md",
+    "deck/ce437/CE437-T3-D.md",
+    "ce224/note/Xtend A0 Index Exam.md",
+    "deck/ce224/lecture/CE224-C1-D.md",
+    "deck/ce224/revision",
+    "deck/ce224/lecture",
+    "file:C:/Users/ADMIN/Downloads/23521341-BCTT.pdf",
     "deck/ce437/CE437-M1-D.md",
-    "deck/ce437/CE437-P3-D.md",
-    "deck/ce437/CE437-P2-D.md",
-    "deck/ce437/CE437-P4-D.md",
-    "deck/ce437/CE437-P1-D.md",
-    "deck/ce224/CE224-C4-D.md",
-    "ce437/note/M1-N.md",
-    "deck/ce224/CE224-C3-D.md",
-    "deck/ce224/CE224-C1-D.md",
     "markdownlint-config.json",
-    "ce224/note/C1-N.md",
-    "ce224/note/Xtend AR Index Exam.md",
-    "deck/ce224/CE224-C2-D.md",
-    "deck/ce437/CE437-M3-D.md",
     "deck/ce437",
     "deck/ce224",
-    "ce437/note/L1-N.md",
-    "README.md",
-    "note/Project 1 Commitee Defense & Planning.md",
     "icons/icon-brew/CreditCard.svg",
-    "note/FN.md",
-    "note/Flashcard.md",
-    "note/huong-dan-flashcard.md.crdownload",
-    "deck",
-    "ce224/pdf/B Index Exam.pdf",
-    "ce224/note/CE224-tu-luyen-dap-so.md.crdownload",
-    "ce224/note/Xtend D Index Exam.md",
-    "ce224/note/CE224_Bo_Tu_Luan_15_Cau.md.crdownload",
-    "ce224/note/B-N.md",
-    "ce224/note/Xtend B4 Index Exam.md",
-    "ce224/note/CE224_Bo_Van_Dung_Chuyen_Sau_2.md.crdownload",
-    "ce224/note/Xtend B3 Index Exam.md",
-    "ce224/note/CE224_Bo_Van_Dung_Chuyen_Sau_1.md.crdownload",
-    "ce224/note/A-N.md",
     "image/Pasted image 20261231130443.png",
     "image/Pasted image 20261231122245.png",
     "image/FR4 assignment.png",

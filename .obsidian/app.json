@@ -17,5 +17,6 @@
     "downscalePercent": 100
   },
   "strictLineBreaks": false,
-  "promptDelete": false
+  "promptDelete": false,
+  "swipeToOpenDrawers": false
 }
