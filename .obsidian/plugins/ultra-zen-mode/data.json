@@ -1,0 +1,18 @@
+{
+  "hideSidebars": true,
+  "hideProperties": true,
+  "hideNoteTitle": false,
+  "hideStatusBar": true,
+  "hideTabBar": true,
+  "hideBaseToolbar": true,
+  "hideViewHeader": false,
+  "hidePdfToolbar": false,
+  "switchToReadingMode": false,
+  "lockNote": false,
+  "exitOnNoteClose": true,
+  "fullScreenOnActivate": false,
+  "headerPadding": "medium",
+  "zenTheme": "",
+  "hideOpenDocuments": false,
+  "limitLineLength": false
+}

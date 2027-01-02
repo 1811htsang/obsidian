@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "size": 72,
+  "drawing": {
+    "menu": "",
+    "hold": true,
+    "holdTime": 400,
+    "holdMove": 5,
+    "button": true,
+    "buttonEdge": "left",
+    "buttonAt": 50
+  },
+  "menus": [
+    {
+      "id": "main",
+      "name": "Main",
+      "items": [
+        {
+          "name": "Export File to PDF",
+          "icon": "lucide-file-output",
+          "action": {
+            "type": "command",
+            "id": "workspace:export-pdf"
+          },
+          "color": "red"
+        },
+        {
+          "name": "Fix",
+          "icon": "lucide-locate-fixed",
+          "action": {
+            "type": "command",
+            "id": "markdownlint:fix-all-current-file"
+          },
+          "color": "orange"
+        },
+        {
+          "name": "Reload",
+          "icon": "lucide-loader",
+          "action": {
+            "type": "command",
+            "id": "app:reload"
+          },
+          "color": "yellow"
+        },
+        {
+          "name": "Import File",
+          "icon": "lucide-import",
+          "action": {
+            "type": "command",
+            "id": "obsidian-local-file-interface-plugin:local-file-interface-import"
+          },
+          "color": "green"
+        },
+        {
+          "name": "Toggle Theme",
+          "icon": "sidebar-toggle-button-icon",
+          "action": {
+            "type": "command",
+            "id": "theme:toggle-light-dark"
+          },
+          "color": "cyan"
+        },
+        {
+          "name": "Add file property",
+          "icon": "lucide-table-properties",
+          "action": {
+            "type": "command",
+            "id": "markdown:add-metadata-property"
+          },
+          "color": "blue"
+        },
+        {
+          "name": "Copy as PDF",
+          "action": {
+            "type": "command",
+            "id": "xiaozhitiao:copy"
+          },
+          "icon": "lucide-clipboard-copy",
+          "color": "purple"
+        },
+        {
+          "name": "Zen mode",
+          "action": {
+            "type": "command",
+            "id": "ultra-zen-mode:toggle-zen-mode"
+          },
+          "icon": "zoom-to-selection",
+          "color": "pink"
+        }
+      ]
+    }
+  ]
+}
